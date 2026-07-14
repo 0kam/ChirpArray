@@ -3,13 +3,19 @@
 ## Overview
 `ChirpArray` is a microphone array for outdoor recording projects.  
 It utilizes Sony's Spresense microcontroller as a processing module.
-See https://doi.org/10.1111/2041-210X.14474 for more detail.
+See https://doi.org/10.1111/2041-210X.14474 for more detail. Please also read the localization limitations below before building or using the array.
 
 ![](Figures/overview.jpg)
 
+## Important limitations for sound-source localization
+Before using `ChirpArray` for localization, please note the following limitations:
+
+- **Sampling rate and channel synchronization:** 4-channel recording is possible at 48 kHz, but the channels may not be synchronized well enough for localization. Localization performance has only been confirmed up to 16 kHz.
+- **Spatial-aliasing limit of the 8 cm microphone layout:** The largest spacing, between opposite microphones, is 0.08 m. Using the half-wavelength criterion (`d <= lambda / 2`) and a sound speed of 343 m/s at 20 C gives `f_alias = 343 / (2 * 0.08) = 2,143.75 Hz`. Therefore, about **2.14 kHz** is a conservative theoretical upper limit when phase differences from all microphone pairs are used. For reference, adjacent microphones are 0.0566 m apart, giving a corresponding limit of about 3.03 kHz.
+
 ## Features
 - **Up to 4ch recording:**  
-    `ChirpArray` has 4 microphones to enable sound source localization.
+    `ChirpArray` has 4 microphones to enable sound source localization. Localization has been confirmed up to 16 kHz recording; 48 kHz 4-channel recordings may not have channel synchronization sufficient for localization.
 - **Flexible recording setting and scheduling:**  
     Plenty of options for various research projects:
     * Sampling rate (16 kHz ~ 192 kHz)
@@ -54,7 +60,7 @@ First, choose a case to house the Spresense. While we have published 3D models o
 ![](Figures/cases.jpg)
 
 ### Placing microphones
-Next, arrange each microphone at equal intervals around the circumference of an 8cm diameter circle. If you are using a printable case, attach the microphones as shown in the picture below, and route the wires inside the case. Seal the wire entry points with adhesive. If you are using a commercially available case, drill holes in the case to attach the microphones directly. We also provide a 3D model for a microphone mounting plate, which you can print and use with any cases (in `3Dprintables/off_the_shelf_cases/MicrophoneAdaptor.stl`). To avoid rain damage, please install the microphones on the underside of the case.
+Next, arrange each microphone at equal intervals around the circumference of an 8cm diameter circle. Note that the conservative spatial-aliasing limit of this layout is about 2.14 kHz when all microphone pairs are used; see [Important limitations for sound-source localization](#important-limitations-for-sound-source-localization) for the calculation. If you are using a printable case, attach the microphones as shown in the picture below, and route the wires inside the case. Seal the wire entry points with adhesive. If you are using a commercially available case, drill holes in the case to attach the microphones directly. We also provide a 3D model for a microphone mounting plate, which you can print and use with any cases (in `3Dprintables/off_the_shelf_cases/MicrophoneAdaptor.stl`). To avoid rain damage, please install the microphones on the underside of the case.
 
 <img src = "Figures/mic2.jpg" width=300><img src = "Figures/mic1.jpg" width=300>
 
