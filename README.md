@@ -87,6 +87,21 @@ The 3D models were designed using Onshape and free to use and modify. See [the O
 See [the Arduino Sketch](Arduino/timelapse_recorder/timelapse_recorder.ino) for more detail.    
 You can set recording schedule, channels of recordings, sampling rate, and audio codec.
 
+### GNSS RTC synchronization
+
+Time-lapse mode corrects the RTC between recordings. The daily reception timeout is **180 seconds** (`daily_sync_timeout_ms = 180000`). It uses the following rules:
+
+- **Power-on or invalid RTC:** wait for a fresh GNSS fix before recording starts. This initial acquisition has no timeout; the 180-second limit applies only to daily correction. A successful initial synchronization counts for that local date.
+- **Deep-sleep wakeup or watchdog reset with a valid RTC:** reuse the RTC without waiting for GNSS before recording.
+- **Daily attempt:** after closing a recording file, use the first gap with at least **185 seconds before the next scheduled wakeup** (180 seconds for reception plus `sync_cleanup_seconds = 5`). The wakeup remains `boot_to_record_delay = 15` seconds before recording, so this requires at least **200 seconds before the next recording start**. A valid fix ends the wait early.
+- **Insufficient time:** defer to a later gap without consuming that day's attempt. If no suitable gap occurs that day, no daily correction is attempted.
+- **Reception failure or timeout:** keep the existing RTC and next recording slot. The attempt counts for that day; retry on the next eligible local date, not repeatedly on the same day. Dates use `MY_TIMEZONE_IN_SECONDS` (JST by default), including for overnight recording schedules.
+- **State across sleep/restarts:** `RTC_SYNC.DAT` on the SD card stores the last attempted date. If the file cannot be read or written, skip daily correction and print a serial message.
+
+A fresh GNSS 2D/3D fix is required and fractional seconds are preserved. Corrections that would cross the previous recording start or the next wakeup guard are rejected. After correction, the sleep duration is recalculated against the already selected next recording slot. GNSS is stopped and ended after the attempt. Continuous mode does not use GNSS correction.
+
+Run `python3 Arduino/tests/test_daily_rtc_sync.py` to check timeout, insufficient-gap, date-rollover, repeated-attempt, SD-error, and forward/backward correction behavior with simulated hardware. The sketch compiles with Spresense Arduino core 3.4.7 (MainCore, 1024 KB). GNSS acquisition/cleanup time, recording continuity, and timing differences between physical units still require hardware validation; RTC correction does not guarantee sample-level synchronization.
+
 ## How can I choose batteries and micro-SD cards?
 ![](Figures/consumption.png)
 

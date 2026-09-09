@@ -3,7 +3,7 @@
 Name: timelapse_recorder.ino
 Author: Ryotaro Okamoto
 Started: 2023/1/30
-Last Modified: 2025/07/15
+Last Modified: 2026/09/09
 Purpose: To perform time-lapse audio recordings using Sony Spresense
 Reference: https://doi.org/10.1111/2041-210X.14474
 ---------------------
@@ -13,9 +13,9 @@ You can record a given length of audio and write it to .wav or .mp3 file.
 This script performs an interval recording with a given schedule (the starting time, ending time, and interval).
 
 The overview of the recording process is:
-1. Recieving GNSS signals and set RTC time (Only at the first boot).
+1. Receive GNSS signals and set RTC time at power-on.
 2. Recording and saving an audio.
-3. Calculate the next booting time.
+3. Calculate the next booting time and attempt daily GNSS correction between recordings.
 4. Going to deep sleep.
 
 You must install DSP files in your SD card before starting. Follow the instruction below.
@@ -127,7 +127,11 @@ static const uint8_t  recoding_bit_length = 16; // Bitrate of wav recording. 16 
 // Define when to start recording
 static const int recording_start_second = 0; // start recording at 0 sec of each minutes
 // Wating time between boot and recording
-static const int boot_to_record_delay = 15; // boot 10 sec earlier than the recording time
+static const int boot_to_record_delay = 15; // boot 15 sec earlier than the recording time
+// Daily correction needs this entire window before the next scheduled wakeup.
+static const uint32_t daily_sync_timeout_ms = 180000;
+static const int sync_cleanup_seconds = 5;
+static const char *sync_day_file = "RTC_SYNC.DAT"; // last attempt (local date), retained across deep sleep
 
 const char* boot_cause_strings[] = {
   "Power On Reset with Power Supplied",
@@ -185,7 +189,7 @@ int continuous_index = continuous_start_index;
 
 String printClock(RtcTime &rtc)
 {
-  char buf [13];
+  char buf [14];
   sprintf(buf,
           "%04d%02d%02d_%02d%02d",
           rtc.year(), rtc.month(), rtc.day(),
@@ -202,71 +206,74 @@ String printSequenceNumber(int index)
   return String(buf);
 }
 
-void setRTC()
+// timeout_ms == 0 is reserved for initial acquisition before recording starts.
+// Daily updates must stay between the completed recording and the next wakeup.
+bool setRTC(uint32_t timeout_ms, uint32_t earliest_time, uint32_t latest_time)
 {
-  // Initialize RTC at first
-  RTC.begin();
-
-  // Initialize and start GNSS library
-  int ret;
-  ret = Gnss.begin();
-  assert(ret == 0);
-  
-  Gnss.select(GPS); // GPS
-  Gnss.select(QZ_L1CA); // QZSS  
-  Gnss.select(QZ_L1S);
-
-  ret = Gnss.start();
-  assert(ret == 0);
-
-    // Wait for GNSS data
-  int led_state = 0;
-  while (true)
+  uint32_t started = millis();
+  if (Gnss.begin() != 0)
   {
-    if (Gnss.waitUpdate()) {
-      SpNavData  NavData;
-  
-      // Get the UTC time
-      Gnss.getNavData(&NavData);
-      SpGnssTime *time = &NavData.time;
-  
-      // Check if the acquired UTC time is accurate
-      Serial.println(time->year);
-      if (time->year > 2000 && time->year < 2100) {
-        RtcTime now = RTC.getTime();
-        // Convert SpGnssTime to RtcTime
-        RtcTime gps(time->year, time->month, time->day,
-                    time->hour, time->minute, time->sec, time->usec * 1000);
-        // Set the time difference
-        gps += MY_TIMEZONE_IN_SECONDS;
-        int diff = now - gps;
-        if (abs(diff) >= 1) {
-          RTC.setTime(gps);
-        }
-        if (Gnss.stop() != 0)                
-        {
-          Serial.println("Gnss stop error!!");
-        }
-        else if (Gnss.end() != 0)            
-        {
-          Serial.println("Gnss end error!!");
-        }
-        ledOff(LED0);
-        break;        
-      }      
-    }
-    Serial.println("Waiting for GNSS signals...");
-    if (led_state == 0)
-    {
-      ledOn(LED0);
-      led_state = 1;
-    }
-    else
-    {
-      ledOff(LED0);
-      led_state = 0;
-    }
+    Serial.println("GNSS begin failed; RTC unchanged.");
+    return false;
   }
+  Gnss.select(GPS);
+  Gnss.select(QZ_L1CA);
+  Gnss.select(QZ_L1S);
+  if (Gnss.start() != 0)
+  {
+    Serial.println("GNSS start failed; RTC unchanged.");
+    Gnss.end();
+    return false;
+  }
+
+  bool synced = false;
+  ledOn(LED0);
+  while (timeout_ms == 0 || (uint32_t)(millis() - started) < timeout_ms)
+  {
+    if (timeout_ms != 0)
+    {
+      Watchdog.kick();
+      if (RTC.getTime().unixtime() >= latest_time) break;
+    }
+    if (Gnss.isUpdate()) // Non-blocking: no indefinite wait at the recording deadline.
+    {
+      SpNavData nav = {};
+      Gnss.getNavData(&nav);
+      SpGnssTime *time = &nav.time;
+      // Reject the receiver's estimated/previous time before a fresh GNSS fix.
+      if (nav.type == 1 && nav.posDataExist &&
+          (nav.posFixMode == 2 || nav.posFixMode == 3) &&
+          time->year > 2000 && time->year < 2100 &&
+          time->month >= 1 && time->month <= 12 &&
+          time->day >= 1 && time->day <= 31 &&
+          time->hour < 24 && time->minute < 60 && time->sec < 60 &&
+          time->usec < 1000000)
+      {
+        RtcTime utc(time->year, time->month, time->day,
+                    time->hour, time->minute, time->sec, time->usec * 1000);
+        // RtcTime::operator+= drops subseconds; preserve them explicitly.
+        RtcTime gps(utc.unixtime() + MY_TIMEZONE_IN_SECONDS, utc.nsec());
+        if (timeout_ms != 0 &&
+            ((uint32_t)(millis() - started) >= timeout_ms ||
+             RTC.getTime().unixtime() >= latest_time ||
+             gps.unixtime() <= earliest_time || gps.unixtime() >= latest_time))
+        {
+          Serial.println("GNSS correction would cross recording window; RTC unchanged.");
+          break;
+        }
+        RTC.setTime(gps); // Correct fractional-second drift as well.
+        synced = true;
+        Serial.println("RTC synchronized with GNSS.");
+        break;
+      }
+    }
+    delay(10);
+  }
+  if (Gnss.stop() != 0) Serial.println("GNSS stop error.");
+  if (Gnss.end() != 0) Serial.println("GNSS end error.");
+  ledOff(LED0);
+  if (!synced) Serial.println("GNSS sync failed or timed out; keeping RTC and recording schedule.");
+  return synced;
 }
 
 void setLowPower()
@@ -407,6 +414,63 @@ AudioClass *theAudio;
 File myFile;
 
 bool ErrEnd = false;
+
+uint32_t localDate(RtcTime rtc)
+{
+  return rtc.year() * 10000UL + rtc.month() * 100UL + rtc.day();
+}
+
+bool rememberSyncDay(uint32_t day)
+{
+  File state = theSD.open(sync_day_file, FILE_WRITE);
+  if (!state) return false;
+  bool saved = state.seek(0) &&
+               state.write((const uint8_t *)&day, sizeof(day)) == sizeof(day);
+  state.flush();
+  state.close();
+  return saved;
+}
+
+void syncRTCOncePerDay(uint32_t recording_started, uint32_t next_wakeup)
+{
+  RtcTime now = RTC.getTime();
+  uint32_t day = localDate(now);
+  uint32_t last_day = 0;
+  if (theSD.exists(sync_day_file))
+  {
+    File state = theSD.open(sync_day_file, FILE_READ);
+    bool valid = state && state.read(&last_day, sizeof(last_day)) == sizeof(last_day);
+    state.close();
+    if (!valid || last_day < 20010101 || last_day > 20991231)
+    {
+      Serial.println("Cannot read RTC_SYNC.DAT; skipping daily GNSS sync.");
+      return;
+    }
+  }
+  if (last_day >= day) return;
+  // Defer to a later gap without using today's attempt if the full window won't fit.
+  if ((int64_t)next_wakeup - now.unixtime() <
+      daily_sync_timeout_ms / 1000 + sync_cleanup_seconds) return;
+  // Record attempts, including timeouts, so poor reception cannot trigger repeated waits.
+  if (!rememberSyncDay(day))
+  {
+    Serial.println("Cannot save RTC_SYNC.DAT; skipping daily GNSS sync.");
+    return;
+  }
+  Watchdog.kick();
+  uint32_t deadline = next_wakeup - sync_cleanup_seconds;
+  now = RTC.getTime();
+  if (now.unixtime() >= deadline) return;
+  uint32_t budget_ms = (deadline - now.unixtime()) * 1000UL;
+  if (budget_ms > daily_sync_timeout_ms) budget_ms = daily_sync_timeout_ms;
+  Serial.println("Attempting daily GNSS sync between recordings.");
+  if (setRTC(budget_ms, recording_started, deadline))
+  {
+    uint32_t corrected_day = localDate(RTC.getTime());
+    if (corrected_day > day && !rememberSyncDay(corrected_day))
+      Serial.println("Could not save corrected sync date.");
+  }
+}
 
 String getContinuousFileName()
 {
@@ -632,10 +696,20 @@ void setup()
   Serial.begin(115200);
   delay(1000);
   Serial.println("Starting!");
+  bool initial_sync = false;
   if (operation_mode == MODE_TIMELAPSE)
   {
-    setRTC();
+    LowPower.begin();
+    RTC.begin();
     setLowPower();
+    bootcause_e bc = LowPower.bootCause();
+    RtcTime rtc = RTC.getTime();
+    if (bc == POR_SUPPLY || bc == POR_NORMAL || rtc.year() <= 2000 || rtc.year() >= 2100)
+    {
+      // Deep-sleep wakeups and watchdog resets with a valid RTC must not wait for GNSS.
+      while (!setRTC(0, 0, 0)) delay(1000);
+      initial_sync = true;
+    }
   }
   else
   {
@@ -644,6 +718,8 @@ void setup()
   /* For audio recording
   ---------------------------------------------*/  
   initAudio();
+  if (initial_sync && !rememberSyncDay(localDate(RTC.getTime())))
+    Serial.println("Could not save initial GNSS sync date.");
   Watchdog.begin();
   Watchdog.start(wd_time);
 }
@@ -652,6 +728,7 @@ bool rec_ok = true;
 String file_name;
 int sleep_sec;
 RtcTime now;
+uint32_t recording_started;
 
 void loop()
 {
@@ -667,6 +744,7 @@ void loop()
     
     // 録音開始
     RtcTime now = RTC.getTime();
+    recording_started = now.unixtime();
     String str_now = printClock(now);
     file_name = out_dir + String("/") + str_now + ext;
     rec_ok = rec(file_name);
@@ -688,7 +766,13 @@ void loop()
   {
     now = RTC.getTime();
     sleep_sec = getNextAlarm(s, now);
-    
+    // Keep this exact next slot even if correction moves RTC forward or backward.
+    uint32_t next_wakeup = now.unixtime() + sleep_sec;
+    syncRTCOncePerDay(recording_started, next_wakeup);
+    now = RTC.getTime();
+    sleep_sec = (int64_t)next_wakeup - now.unixtime();
+    Watchdog.kick();
+
     if (sleep_sec > 0)
     {
       Serial.print("Go to deep sleep...");
