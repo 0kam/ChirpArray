@@ -1,0 +1,39 @@
+{
+  "date": "2026-09-23",
+  "downloaded_manufacturer_sources": {
+    "E73_manual": {
+      "url": "https://www.cdebyte.com/pdf-down.aspx?id=2984",
+      "sha256": "ac1544fbdc8008445aad4518809c229502df2d9b65b048578a33be97bce6ba43"
+    },
+    "E73_circuit": {
+      "url": "https://www.ebyte.com/pdf-down/2316.html",
+      "sha256": "10e64f5df7a680f068ade4cc6cfb3cb355f8c15952a0e941fff88c184a266fa0"
+    },
+    "E73_antenna": {
+      "url": "https://www.ebyte.com/pdf-down/2484.html",
+      "sha256": "09029ec9c9f9273aafda94a0a71ba7d1db62ba86971c2af5a8d67a15a767cf28"
+    },
+    "PCF85063A": {
+      "url": "https://www.nxp.com/docs/en/data-sheet/PCF85063A.pdf",
+      "sha256": "c1caa777a329021d764cb3d5db73434544267434ca6d05209f00c02d8f16e0ae"
+    }
+  },
+  "stock_observed_JST": "2026-09-23T10:41:16.984398+09:00",
+  "stock_is_not_allocation": true,
+  "parts": [
+    {
+      "mpn": "E73-2G4M04S1B",
+      "jlc": "C411306",
+      "in_stock": 157,
+      "available_order_qty": 122,
+      "price_1plus_usd": 6.1835
+    },
+    {
+      "mpn": "PCF85063ATT/AJ",
+      "jlc": "C165608",
+      "in_stock": 5567,
+      "available_order_qty": 5496,
+      "price_1plus_usd": 0.8086
+    }
+  ]
+}

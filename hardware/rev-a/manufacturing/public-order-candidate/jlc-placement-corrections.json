@@ -1,0 +1,166 @@
+{
+  "review_complete": false,
+  "basis": "JLCPCB placement preview 2026-09-24; corrected CPLs re-uploaded for all six boards. Per-part evidence and remaining checks are in placement-review.md. Local offsets use KiCad x-right/y-down before native footprint rotation.",
+  "parts": {
+    "E73-2G4M04S1B": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 3.315
+    },
+    "AO3400A": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "BAT54S,215": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "BM04B-GHS-TBT(LF)(SN)": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "BM06B-GHS-TBT(LF)(SN)": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "JS102011SAQN": {
+      "rotation_ccw": 0,
+      "local_x_mm": 0,
+      "local_y_mm": -2.75
+    },
+    "SN74AUP1G126DBVR": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "SN74AUP1G14DBVR": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "SN74AUP1G17DBVR": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "SN74AUP1G74DCUR": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "SN74AUP1G97DCKR": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "SN74LVC2G125DCTR": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "TPS22918DBVR": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "TPS3839K33DBZR": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "TXU0202DCUR": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "LM66100DCKR": {
+      "rotation_ccw": 270,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "PCF85063ATT/AJ": {
+      "rotation_ccw": 270,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "TMUX1574PWR": {
+      "rotation_ccw": 270,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "TPS62840DLCR": {
+      "rotation_ccw": 270,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "B2B-PH-K-S(LF)(SN)": {
+      "rotation_ccw": 180,
+      "local_x_mm": 1,
+      "local_y_mm": 0
+    },
+    "B4B-PH-K-S(LF)(SN)": {
+      "rotation_ccw": 180,
+      "local_x_mm": 3,
+      "local_y_mm": 0
+    },
+    "TPS7A2018PDBVR": {
+      "rotation_ccw": 270,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "LT8606EMSE#PBF": {
+      "rotation_ccw": 270,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "TPS3808EG01DBVRQ1": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "TPS62932DRLR": {
+      "rotation_ccw": 270,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "AO3407A": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "B2P-VH(LF)(SN)": {
+      "rotation_ccw": 0,
+      "local_x_mm": 1.98,
+      "local_y_mm": 0
+    },
+    "OPA376AIDBVR": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "TPS7A2033PDBVR": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "TPS7A2030PDBVR": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "IM73D122V01XTMA1": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    },
+    "TPS7A0220PDBVR": {
+      "rotation_ccw": 180,
+      "local_x_mm": 0,
+      "local_y_mm": 0
+    }
+  }
+}

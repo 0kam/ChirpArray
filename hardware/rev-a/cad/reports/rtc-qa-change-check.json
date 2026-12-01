@@ -1,0 +1,38 @@
+{
+  "carrier": {
+    "manufacturing_artwork_unchanged_except_creation_timestamps": true,
+    "CPL_byte_identical": true,
+    "manifest_hashes_verified": true,
+    "gerber_files": 12
+  },
+  "PWR12": {
+    "manufacturing_artwork_unchanged_except_creation_timestamps": true,
+    "CPL_byte_identical": true,
+    "manifest_hashes_verified": true,
+    "gerber_files": 12
+  },
+  "PDM-mic": {
+    "manufacturing_artwork_unchanged_except_creation_timestamps": true,
+    "CPL_byte_identical": true,
+    "manifest_hashes_verified": true,
+    "gerber_files": 10
+  },
+  "A-PUI": {
+    "manufacturing_artwork_unchanged_except_creation_timestamps": true,
+    "CPL_byte_identical": true,
+    "manifest_hashes_verified": true,
+    "gerber_files": 10
+  },
+  "A-CMC": {
+    "manufacturing_artwork_unchanged_except_creation_timestamps": true,
+    "CPL_byte_identical": true,
+    "manifest_hashes_verified": true,
+    "gerber_files": 10
+  },
+  "A-EM272": {
+    "manufacturing_artwork_unchanged_except_creation_timestamps": true,
+    "CPL_byte_identical": true,
+    "manifest_hashes_verified": true,
+    "gerber_files": 10
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "revision": "A15-COST-DFM",
+  "baseline_sha256": {
+    "public-order-candidate/recording-nets.csv": "40ce4ada59e250d323c9aeb5dad4bf7f053e0e2655c9672218e4ec1900be297e",
+    "public-order-candidate/carrier_sd_power.kicad_sch": "14dda1e8aa7eca2b843bead35a1500be1110837d304c0332bfe27e458dc8c39f",
+    "public-order-candidate/carrier.kicad_pro": "12238c459f528fff027d18c6b634f100d21ad40e3f39e4da8303dae0885df08c",
+    "public-order-candidate/ChirpArray.kicad_sym": "72181f28b43f2823b2a620b4a55f4e886036a6dabc2044bf9836fba9dd7a31a1",
+    "public-order-candidate/recording-bom.csv": "7aaad4f41daa10f5f08ad5ec3110f479fd8f4084567d69ebc8892bfb01bca443",
+    "analog-unity-candidate/A-CMC.kicad_sch": "9517bb230ae1242cbeadd10922136874a410aa96287ca22b9e37a16bf7869b10",
+    "public-order-candidate/carrier_mic_guard.kicad_sch": "5ab234e93ddefb23aff92988b46aca9990deffceca2bfff6392d410e0a170dba",
+    "public-order-candidate/PDM-mic.kicad_pro": "945775438199718f19601287ca5c3d896c5f2b6ed35af9ac66f657a284e3840a",
+    "analog-unity-candidate/A-EM272.kicad_pro": "9e7c7fbef18478ae2623022815ca6c1b65e2552e955a0f8dbb56fae5f5a46ded",
+    "public-order-candidate/PDM-mic.kicad_sch": "151598f61d9a1ebd88dcf8e628ed28b5b43813b2a59d33ed20922c0d6d79a7e7",
+    "analog-unity-candidate/A-PUI.kicad_pcb": "469db3c066f60ba9104d55c1b1e2051d86166d93a49cdbb0ce071530de5bc621",
+    "public-order-candidate/carrier_spresense.kicad_sch": "9c4122f7b6847195503b8d0c799223634347a9a0d75355c025a23c4ac7b1b6bc",
+    "public-order-candidate/fp-lib-table": "4226546a5bd2910cd64618f43bca5f7f4cedce5d6500afa3276308cb2a22fcbf",
+    "public-order-candidate/LICENSE-KICAD-LIBRARY.txt": "285b027a721577d0bc0198f36e948c6c282ddaa4b58fef8ed826749576eb0aef",
+    "analog-unity-candidate/A-EM272.kicad_sch": "b9fb83352e4512a24b56be293eac254fe07f1b130f800f2e425c75f7911c6bb4",
+    "public-order-candidate/PWR12.kicad_pcb": "0960c1c4d0e60809f5346bfb9bf7463658a4ed88e488491e89aaf4f87fc45b2b",
+    "public-order-candidate/carrier.kicad_sch": "9bfd3bd570dc34ae640f493435377cce12b3b07c75eac29bce89ed31b4084957",
+    "analog-unity-candidate/A-CMC.kicad_pro": "16b4e725d7f3714160e66a7465b5649bf32f1c3d95cd5e9c0227a521de95d066",
+    "public-order-candidate/carrier_pdm.kicad_sch": "ec2fb30c3fd1936c45144693b2db92216733198fb3ae6e493efe25c47d5079cd",
+    "public-order-candidate/carrier_mic_mode.kicad_sch": "7b347245088df34bc93ede727845482f1e612b6d9bcaf1fe94501ad3dbd15e8f",
+    "public-order-candidate/placement.csv": "b37c061c48370946cb3a64ee17eef523cc748906dcbd299905780c13da707588",
+    "analog-unity-candidate/A-PUI.kicad_sch": "d5e0cefc9d5f57a7914c0e58f2173fcb82b57406d31310435c87d98e16f260cb",
+    "public-order-candidate/carrier_control.kicad_sch": "49e329ec8e319d7010fe6df8bae8347b9639d4f0a5b2995aab4f32d8641e939e",
+    "public-order-candidate/PDM-mic.kicad_pcb": "237be9e7c17c38e7988f0d9e6329d8038df95c976c9fb4849694ffd3427189b5",
+    "analog-unity-candidate/A-EM272.kicad_pcb": "3b0e4031f0b2b519c2a942fb1cd85c54da31d405fba292dc5fdbcdb6e93c766c",
+    "public-order-candidate/carrier_analog.kicad_sch": "abd494ef0710f1af4deba8cdbd21ed81b454209da30230ef8f75e323aa7701ed",
+    "public-order-candidate/PWR12.kicad_sch": "1e8365459bab581d4f795f166c59c48407e6ce445b099a37559e0108cd9db195",
+    "public-order-candidate/carrier_sd_bus.kicad_sch": "283d3646cdcd501db5cba827bcc845ed16628c1c5350ca737e9ee80c4afa2c22",
+    "public-order-candidate/carrier.kicad_pcb": "699965d3b68f13a26297be1e4e92de1b567a04c759312c351fba17f87390a8c6",
+    "public-order-candidate/PWR12.kicad_pro": "48bdae24c13a3286387b69a4c4472a327c5da61c759d239d539e0e79739fef24",
+    "analog-unity-candidate/A-CMC.kicad_pcb": "38e17966e2819d09334beb8a49c5fbaf93283589a4249ec047af1d13b62df01e",
+    "public-order-candidate/sym-lib-table": "56992a303fb11dbba7730e43eb8005950dd9802f1518c32cc2302825cfb77795",
+    "analog-unity-candidate/A-PUI.kicad_pro": "6e9e3e43c60e2b75c98621d0bb1a8afd2c43517ccf757cbee2a189a8ba412ea0"
+  },
+  "basic_substitutions": [
+    {
+      "board": "carrier",
+      "references": "R140,R141,R142,R143,R148,R15,R16,R17,R18,R20,R4,R5,R7,R8,R9",
+      "old_mpn": "RC0603FR-07100KL",
+      "new_mpn": "0603WAF1003T5E",
+      "jlc_id": "C25803",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C25803"
+    },
+    {
+      "board": "carrier",
+      "references": "R144,R145,R6,RB1,RB2,RB3,RB4",
+      "old_mpn": "RC0603FR-071ML",
+      "new_mpn": "0603WAF1004T5E",
+      "jlc_id": "C22935",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C22935"
+    },
+    {
+      "board": "carrier",
+      "references": "R19",
+      "old_mpn": "RC0603FR-07330KL",
+      "new_mpn": "0603WAF3303T5E",
+      "jlc_id": "C23137",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C23137"
+    },
+    {
+      "board": "carrier",
+      "references": "RD1,RD2,RD3,RD4,RD5,RD6,RD7,RD8",
+      "old_mpn": "RC0603FR-0733RL",
+      "new_mpn": "0603WAF330JT5E",
+      "jlc_id": "C23140",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C23140"
+    },
+    {
+      "board": "carrier",
+      "references": "R146,R147",
+      "old_mpn": "RC0603FR-074K7L",
+      "new_mpn": "0603WAF4701T5E",
+      "jlc_id": "C23162",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C23162"
+    },
+    {
+      "board": "carrier",
+      "references": "R151",
+      "old_mpn": "RC0805FR-071KL",
+      "new_mpn": "0805W8F1001T5E",
+      "jlc_id": "C17513",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C17513"
+    },
+    {
+      "board": "carrier",
+      "references": "R150",
+      "old_mpn": "RC0805FR-07470RL",
+      "new_mpn": "0805W8F4700T5E",
+      "jlc_id": "C17710",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C17710"
+    },
+    {
+      "board": "PWR12",
+      "references": "R106,R120",
+      "old_mpn": "RC0603FR-07100KL",
+      "new_mpn": "0603WAF1003T5E",
+      "jlc_id": "C25803",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C25803"
+    },
+    {
+      "board": "PWR12",
+      "references": "R103",
+      "old_mpn": "RC0603FR-071ML",
+      "new_mpn": "0603WAF1004T5E",
+      "jlc_id": "C22935",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C22935"
+    },
+    {
+      "board": "PDM-mic",
+      "references": "RD0",
+      "old_mpn": "RC0603FR-07100RL",
+      "new_mpn": "0603WAF1000T5E",
+      "jlc_id": "C22775",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C22775"
+    },
+    {
+      "board": "A-PUI",
+      "references": "R2",
+      "old_mpn": "RC0603FR-07100KL",
+      "new_mpn": "0603WAF1003T5E",
+      "jlc_id": "C25803",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C25803"
+    },
+    {
+      "board": "A-PUI",
+      "references": "R1,R3",
+      "old_mpn": "RC0603FR-07100RL",
+      "new_mpn": "0603WAF1000T5E",
+      "jlc_id": "C22775",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C22775"
+    },
+    {
+      "board": "A-PUI",
+      "references": "R4,R5,R6",
+      "old_mpn": "RC0603FR-0710KL",
+      "new_mpn": "0603WAF1002T5E",
+      "jlc_id": "C25804",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C25804"
+    },
+    {
+      "board": "A-PUI",
+      "references": "RL1",
+      "old_mpn": "RC0603FR-072K2L",
+      "new_mpn": "0603WAF2201T5E",
+      "jlc_id": "C4190",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C4190"
+    },
+    {
+      "board": "A-CMC",
+      "references": "R2",
+      "old_mpn": "RC0603FR-07100KL",
+      "new_mpn": "0603WAF1003T5E",
+      "jlc_id": "C25803",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C25803"
+    },
+    {
+      "board": "A-CMC",
+      "references": "R1,R3",
+      "old_mpn": "RC0603FR-07100RL",
+      "new_mpn": "0603WAF1000T5E",
+      "jlc_id": "C22775",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C22775"
+    },
+    {
+      "board": "A-CMC",
+      "references": "R4,R5,R6",
+      "old_mpn": "RC0603FR-0710KL",
+      "new_mpn": "0603WAF1002T5E",
+      "jlc_id": "C25804",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C25804"
+    },
+    {
+      "board": "A-CMC",
+      "references": "RL1",
+      "old_mpn": "RC0603FR-072K2L",
+      "new_mpn": "0603WAF2201T5E",
+      "jlc_id": "C4190",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C4190"
+    },
+    {
+      "board": "A-EM272",
+      "references": "R2",
+      "old_mpn": "RC0603FR-07100KL",
+      "new_mpn": "0603WAF1003T5E",
+      "jlc_id": "C25803",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C25803"
+    },
+    {
+      "board": "A-EM272",
+      "references": "R1,R3",
+      "old_mpn": "RC0603FR-07100RL",
+      "new_mpn": "0603WAF1000T5E",
+      "jlc_id": "C22775",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C22775"
+    },
+    {
+      "board": "A-EM272",
+      "references": "R4,R5,R6",
+      "old_mpn": "RC0603FR-0710KL",
+      "new_mpn": "0603WAF1002T5E",
+      "jlc_id": "C25804",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C25804"
+    },
+    {
+      "board": "A-EM272",
+      "references": "RL1",
+      "old_mpn": "RC0603FR-073K9L",
+      "new_mpn": "0603WAF3901T5E",
+      "jlc_id": "C23018",
+      "library_class_checked": "Basic",
+      "source": "https://jlcpcb.com/partdetail/C23018"
+    }
+  ],
+  "via_moves": [
+    {
+      "uuid": "e05763a2-15b9-4346-800d-e287005bd451",
+      "from_mm": [
+        20.0,
+        20.0
+      ],
+      "to_mm": [
+        20.0,
+        20.2
+      ]
+    },
+    {
+      "uuid": "efe9d6d5-f422-4dc2-9fda-a3beb4204bf1",
+      "from_mm": [
+        10.0,
+        20.0
+      ],
+      "to_mm": [
+        10.0,
+        20.2
+      ]
+    }
+  ],
+  "analog_via_changes": {
+    "A-PUI": [
+      {
+        "uuid": "c95d814f-3e21-4c8e-982b-bd0cc02c5e29",
+        "from_mm": [
+          13.6,
+          7.5
+        ],
+        "to_mm": [
+          13.64,
+          7.5
+        ]
+      },
+      {
+        "uuid": "19f4d51d-fb36-4b08-876a-762dbcc9cd56",
+        "from_mm": [
+          7.0,
+          18.0
+        ],
+        "to_mm": [
+          6.94,
+          18.0
+        ]
+      },
+      {
+        "uuid": "3d321bf5-b1fe-42cc-bab7-c136bd45d1e4",
+        "from_mm": [
+          12.3,
+          17.3
+        ],
+        "to_mm": [
+          12.265,
+          17.3
+        ]
+      },
+      {
+        "uuid": "8a565807-b7ee-4e43-b913-318124105efe",
+        "from_mm": [
+          21.7,
+          4.3
+        ],
+        "to_mm": [
+          21.735,
+          4.3
+        ]
+      },
+      {
+        "uuid": "bc832a51-6829-4994-8e10-6eb2aa028e8e",
+        "from_mm": [
+          5.8,
+          10.4
+        ],
+        "to_mm": [
+          5.8,
+          10.39
+        ]
+      },
+      {
+        "uuid": "c0f70bd0-73fa-48e2-af2d-ff5893278818",
+        "from_mm": [
+          15.7,
+          8.6
+        ],
+        "to_mm": [
+          15.7,
+          8.61
+        ]
+      },
+      {
+        "uuid": "afbc31e0-52be-4cc5-be74-60c048014b77",
+        "from_mm": [
+          17.3,
+          11.3
+        ],
+        "to_mm": [
+          17.3,
+          11.265
+        ]
+      },
+      {
+        "uuid": "8a565807-b7ee-4e43-b913-318124105efe",
+        "from_mm": [
+          21.735,
+          4.3
+        ],
+        "to_mm": [
+          21.735,
+          4.26
+        ]
+      }
+    ],
+    "A-CMC": [
+      {
+        "uuid": "0d744ec0-e446-474a-968c-a146d1840532",
+        "from_mm": [
+          13.4,
+          7.5
+        ],
+        "to_mm": [
+          13.4,
+          7.49
+        ]
+      },
+      {
+        "uuid": "7e939771-ccb0-4bb4-b7aa-968758c2ab5c",
+        "from_mm": [
+          17.3,
+          11.3
+        ],
+        "to_mm": [
+          17.3,
+          11.265
+        ]
+      },
+      {
+        "uuid": "1cd564ff-13d4-4d76-b6d0-f50bb5af6fa4",
+        "from_mm": [
+          7.0,
+          18.0
+        ],
+        "to_mm": [
+          6.94,
+          18.0
+        ]
+      },
+      {
+        "uuid": "b29c75bd-36b8-41b1-a396-047b1e1eb22f",
+        "from_mm": [
+          12.3,
+          17.3
+        ],
+        "to_mm": [
+          12.265,
+          17.3
+        ]
+      },
+      {
+        "uuid": "91827942-86c1-44f8-87c9-16b0560fba32",
+        "from_mm": [
+          16.0,
+          8.4
+        ],
+        "to_mm": [
+          16.05224,
+          8.41306
+        ]
+      }
+    ],
+    "A-EM272": [
+      {
+        "uuid": "fe5e2cbb-fe87-4b26-81f1-e9a23536a9f8",
+        "from_mm": [
+          13.6,
+          7.5
+        ],
+        "to_mm": [
+          13.64,
+          7.5
+        ]
+      },
+      {
+        "uuid": "4106827a-2ff3-4654-a220-1ea877b1c461",
+        "from_mm": [
+          14.0,
+          10.1
+        ],
+        "to_mm": [
+          14.0,
+          10.16
+        ]
+      },
+      {
+        "uuid": "64b4531e-0bac-4589-87ec-49026c6df6c0",
+        "from_mm": [
+          15.3,
+          9.2
+        ],
+        "to_mm": [
+          15.26,
+          9.2
+        ]
+      },
+      {
+        "uuid": "26011434-14ea-4d3e-bf4d-3f88097fd2cc",
+        "from_mm": [
+          15.7,
+          8.6
+        ],
+        "to_mm": [
+          15.7,
+          8.61
+        ]
+      },
+      {
+        "uuid": "edd92a8f-30f5-45e3-a0e3-1321c1ccf091",
+        "from_mm": [
+          17.3,
+          11.3
+        ],
+        "to_mm": [
+          17.3,
+          11.265
+        ]
+      },
+      {
+        "uuid": "b16f15c1-5a6d-4519-bcc7-a163b048d5ad",
+        "from_mm": [
+          23.4,
+          6.5
+        ],
+        "to_mm": [
+          23.4,
+          6.51
+        ]
+      },
+      {
+        "uuid": "0c50925d-0a8f-4cf3-b63b-f7e200d28b14",
+        "from_mm": [
+          28.0,
+          17.8
+        ],
+        "to_mm": [
+          27.965,
+          17.8
+        ]
+      },
+      {
+        "uuid": "cd39a5c5-08e8-4c58-9ec4-e4fabbcb8824",
+        "from_mm": [
+          5.8,
+          10.4
+        ],
+        "to_mm": [
+          5.8,
+          10.39
+        ]
+      },
+      {
+        "uuid": "da266adf-f429-430f-b7fe-1ffe98c18692",
+        "from_mm": [
+          18.2,
+          16.3
+        ],
+        "to_mm": [
+          18.165,
+          16.3
+        ]
+      },
+      {
+        "uuid": "f98a2e5e-b8a3-48e6-8552-7de808147222",
+        "from_mm": [
+          21.7,
+          4.3
+        ],
+        "to_mm": [
+          21.735,
+          4.3
+        ]
+      },
+      {
+        "uuid": "f98a2e5e-b8a3-48e6-8552-7de808147222",
+        "from_mm": [
+          21.735,
+          4.3
+        ],
+        "to_mm": [
+          21.735,
+          4.26
+        ]
+      }
+    ]
+  },
+  "analog_vias_diameter_drill_mm": [
+    0.6,
+    0.3
+  ],
+  "manual_connectors_total": 0,
+  "manufacturing_ready": false,
+  "uploaded": false,
+  "order_placed": false,
+  "connector_decision": {
+    "date": "2026-09-24",
+    "pcba_retained": {
+      "carrier": [
+        "J2",
+        "J4"
+      ],
+      "PWR12": [
+        "J101",
+        "J102",
+        "J103"
+      ]
+    },
+    "reason": "Small gross savings; THT Extended labels must not be treated as feeder fees. See connector-and-16khz-review.md."
+  }
+}

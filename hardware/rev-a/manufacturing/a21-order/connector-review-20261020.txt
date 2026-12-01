@@ -1,0 +1,38 @@
+A21 発注版コネクタ確認（2026-10-20）
+
+結論
+7種類の基板にある25か所のコネクタ／SDソケットについて、提出BOM、JLC注文部品表、設計側の端子配置・接続、既に取得した工場配置画像を再確認した。新たな部品違い・基板間ピン割当の不一致・目視できる配置不一致は見つからなかった。メイン基板U12/U13の修正待ちは継続する。今回、新たなメール送信や製造承認はしていない。
+
+J1（Spresense、Hirose DF40HC(3.0)-100DS-0.4V(51)）
+メーカー図面EDC3-315881-01の100極欄で長さ22.6 mm、接点列の端間19.6 mm、ピッチ0.4 mm、幅3.38 mm、部品高さ2.9 mm、嵌合高さ3.0 mmを確認した。推薦ランドの外側間3.78 mm・内側間2.38 mm・幅0.20 mmから、ランド長0.70 mm・列中心間3.08 mmとなり、現CADと一致する。基板の1番ランドは(13.44,68.90)、2番は(10.36,68.90)。Sony主基板との相対位置・ピン対応は既存Claudeレビューでも照合済み。
+メーカー図面に個別の1番接点指定はなく、対称に並ぶ独立接点の構造である。部品自身の画像に1番印がないことだけを、ICと同様の極性未確認事項として扱うのは適切ではない。基板全体を逆向きに取り付けてよいという意味ではない。実物の嵌合・取り付け公差は受領後に確認する。
+
+J5（BLE書き込み、Harwin M50-3600542）
+1.27 mmピッチの2×5非シュラウド・独立接点ヘッダー。メーカー推薦ランド2.62×0.80 mm、外側間6.50 mm、ランド列中心±1.94 mmが現CADと一致する。部品自身の180度向きにICのような極性はなく、ケーブルの挿し向きは基板上の1番マークで決める。
+1=3V3_AON/VTREF、2=SWDIO、3/5/9=GND、4=SWCLK、6/7/8=未接続、10=BLE_RESET_N。7番にも金属ピンがあるため、7番穴を塞いだ9ピン用ケーブルは使わない。全10穴が開いた2×5・1.27 mmケーブルを使用する。VTREFはプローブの電圧参照で、給電出力を接続する端子ではない。
+
+GHマイク用コネクタ
+BM04B-GHS-TBT/BM06B-GHS-TBTの縦挿し品で、4極と6極を区別した。JST図面の1.25 mmピッチ、0.60 mmランド幅、接点側と固定金具側の非対称性・1番位置をCADと照合した。主基板のPDM8口は端子が下側・1番が左、アナログ4口は端子が右側・1番が下。子基板側も各配置図に一致する。
+完成ケーブルは端子番号1→1の接続が必要。見た目の線色や「ストレート」という商品説明だけで判断せず、通電前に導通を確認する。
+
+電源系・SDソケット
+carrier J2/PWR12 J102はPH2極、carrier J4/PWR12 J103はPH4極、PWR12 J101はVH2極。MAINの1=5V_EXT/2=GND、AONの1=3V3_AON/2=GND/3=MAIN_RUN/4=INPUT_OKは両基板で一致する。
+J3はDM3AT-SF-PEJM5で、型番・基板端に向いたカード挿入口・非対称端子配置が提出データと工場画像で一致する。実物のカード挿抜と電気的動作は受領後確認。
+
+見つかった資料の更新漏れ
+旧interfaces.csvと旧ハーネス表には、ANA3番=GND、J5=独自6極という旧回路の記載が残っていた。発注基板ではANA3番=AN_LDO_ENで、本体と全3種類のアナログ基板が一致する。J5は上記10極。基板の修正が必要な不一致ではなく、組立時に参照する資料の版違いだった。
+今回の発注基板からconnector-pinout.csvを生成し、harnesses.mdのANA3番・SWD・正本リンクを更新した。旧回路生成に使われるinterfaces.csv、Gerber、BOM、CPLは変更していない。
+
+確認範囲
+これは製造前の図面・注文部品表・配置画像の照合である。実装後のはんだ接合、ケーブル実物の配線、コネクタ嵌合、電源・録音の実動作を確認済みとするものではない。今回新たにJLCへ求める工程条件はない。
+
+証跡
+private/factory-review-20261020/connector-cad-audit.json
+private/factory-review-20261020/all-board-parts-reconciliation.json
+private/factory-review-20261020/carrier-all-placement-checks.json
+private/factory-review-20261020/DF40HC-100-drawing.pdf
+メーカー資料:
+https://www.hirose.com/en/product/p/CL0684-4151-0-51
+https://www.harwin.com/api/download?document=https://content.harwin.com/m/4c910fda83b492b9/original/DRG-00656-Technical-Drawing-Datasheet-M50-360-pdf.pdf
+https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+https://www.jst-mfg.com/product/pdf/eng/ePH.pdf

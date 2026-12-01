@@ -1,0 +1,270 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-09T23:13:44",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "PDM-mic.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "パッド 2 [/1V8_PDM] - UD1 ( F.Cu 上)",
+                    "pos": {
+                        "x": 8.15,
+                        "y": 5.8
+                    },
+                    "uuid": "2d8dfae6-35f2-4993-b909-9305e5cb9efa"
+                },
+                {
+                    "description": "パッド 1 [/1V8_PDM] - JD0 ( F.Cu 上)",
+                    "pos": {
+                        "x": 5.875,
+                        "y": 14.95
+                    },
+                    "uuid": "734f8c96-cbae-41c3-b033-cb951da94165"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "パッド 1 [/1V8_PDM] - CD1 ( F.Cu 上)",
+                    "pos": {
+                        "x": 13.5,
+                        "y": 7.275
+                    },
+                    "uuid": "799d3f33-2a28-4feb-afe3-b735ec8bbd03"
+                },
+                {
+                    "description": "パッド 2 [/1V8_PDM] - UD1 ( F.Cu 上)",
+                    "pos": {
+                        "x": 8.15,
+                        "y": 5.8
+                    },
+                    "uuid": "2d8dfae6-35f2-4993-b909-9305e5cb9efa"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "パッド MP [/GND] - JD0 ( F.Cu 上)",
+                    "pos": {
+                        "x": 4.025,
+                        "y": 11.6
+                    },
+                    "uuid": "b76e791a-ffeb-4d3f-ac6d-1fa38fbe1ac0"
+                },
+                {
+                    "description": "パッド 2 [/GND] - JD0 ( F.Cu 上)",
+                    "pos": {
+                        "x": 7.125,
+                        "y": 14.95
+                    },
+                    "uuid": "431f0337-d553-482f-8677-88e038afb3b0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "パッド 2 [/GND] - JD0 ( F.Cu 上)",
+                    "pos": {
+                        "x": 7.125,
+                        "y": 14.95
+                    },
+                    "uuid": "431f0337-d553-482f-8677-88e038afb3b0"
+                },
+                {
+                    "description": "パッド 4 [/GND] - JD0 ( F.Cu 上)",
+                    "pos": {
+                        "x": 9.625,
+                        "y": 14.95
+                    },
+                    "uuid": "d707d593-3bf2-41ef-b69b-d5377838a9d7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "パッド 4 [/GND] - JD0 ( F.Cu 上)",
+                    "pos": {
+                        "x": 9.625,
+                        "y": 14.95
+                    },
+                    "uuid": "d707d593-3bf2-41ef-b69b-d5377838a9d7"
+                },
+                {
+                    "description": "パッド MP [/GND] - JD0 ( F.Cu 上)",
+                    "pos": {
+                        "x": 13.975,
+                        "y": 11.6
+                    },
+                    "uuid": "7b9b0813-3066-433e-9ec9-c40499ef5bf2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "パッド 2 [/GND] - CD1 ( F.Cu 上)",
+                    "pos": {
+                        "x": 13.5,
+                        "y": 5.725
+                    },
+                    "uuid": "66b75c59-3049-414b-b60a-f9aaf28a0824"
+                },
+                {
+                    "description": "パッド 5 [/GND] - UD1 ( F.Cu 上)",
+                    "pos": {
+                        "x": 9.81,
+                        "y": 4.32
+                    },
+                    "uuid": "435b0b75-5efa-49de-8220-6e89f7d49111"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "パッド MP [/GND] - JD0 ( F.Cu 上)",
+                    "pos": {
+                        "x": 13.975,
+                        "y": 11.6
+                    },
+                    "uuid": "7b9b0813-3066-433e-9ec9-c40499ef5bf2"
+                },
+                {
+                    "description": "パッド 2 [/GND] - CD1 ( F.Cu 上)",
+                    "pos": {
+                        "x": 13.5,
+                        "y": 5.725
+                    },
+                    "uuid": "66b75c59-3049-414b-b60a-f9aaf28a0824"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "パッド 3 [/PDM_CLK] - JD0 ( F.Cu 上)",
+                    "pos": {
+                        "x": 8.375,
+                        "y": 14.95
+                    },
+                    "uuid": "f94e377e-4231-4c87-8edc-018bd3d3090b"
+                },
+                {
+                    "description": "パッド 3 [/PDM_CLK] - UD1 ( F.Cu 上)",
+                    "pos": {
+                        "x": 9.85,
+                        "y": 6.5
+                    },
+                    "uuid": "bb0d0140-c071-4d73-b032-cf3de6a5585d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "パッド 2 [/PDM_DATA] - RD0 ( F.Cu 上)",
+                    "pos": {
+                        "x": 4.5,
+                        "y": 5.675
+                    },
+                    "uuid": "fe977c48-bcc8-48fe-8891-377af49347c2"
+                },
+                {
+                    "description": "パッド 5 [/PDM_DATA] - JD0 ( F.Cu 上)",
+                    "pos": {
+                        "x": 10.875,
+                        "y": 14.95
+                    },
+                    "uuid": "aca59a83-283a-4352-ba9e-2964896b5dd1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "パッド 4 [/LR_SEL] - UD1 ( F.Cu 上)",
+                    "pos": {
+                        "x": 9.85,
+                        "y": 5.8
+                    },
+                    "uuid": "552c3ee8-4f74-4556-9577-f397382fedee"
+                },
+                {
+                    "description": "パッド 6 [/LR_SEL] - JD0 ( F.Cu 上)",
+                    "pos": {
+                        "x": 12.125,
+                        "y": 14.95
+                    },
+                    "uuid": "d73b4e85-2312-4a42-84e5-48b9dcfc384c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "パッド 1 [/MIC_DATA] - RD0 ( F.Cu 上)",
+                    "pos": {
+                        "x": 4.5,
+                        "y": 7.325
+                    },
+                    "uuid": "f0e56c2f-c709-49d3-90f6-9ab1838de5b0"
+                },
+                {
+                    "description": "パッド 1 [/MIC_DATA] - UD1 ( F.Cu 上)",
+                    "pos": {
+                        "x": 8.15,
+                        "y": 6.5
+                    },
+                    "uuid": "6d854922-6cf0-4e1a-93ea-a359f07ec6c0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": []
+}

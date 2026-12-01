@@ -1,0 +1,12 @@
+{
+  "date": "2026-09-20",
+  "source_url": "https://raw.githubusercontent.com/sonydevworld/spresense-hw-design-files/master/CXD5602PWBMAIN1/schematics/CXD5602PWBMAIN1_schematics_en.pdf",
+  "sha256": "d7e672fe6b378dc3bb957184fd7918bd950c2949ff6fab545d81c94263922f98",
+  "pages_visually_reviewed": [
+    4,
+    5,
+    7
+  ],
+  "finding": "CN4.79 is 1.8V_SPR_IO; audio DVDD is 1.8V_ACP from SW_18_OUT2, not the same net.",
+  "manufacturing_release": false
+}

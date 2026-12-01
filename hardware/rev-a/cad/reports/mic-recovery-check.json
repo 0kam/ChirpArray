@@ -1,0 +1,55 @@
+{
+  "status": "STATIC_PIN_AND_LOGIC_CHECK_PASSED",
+  "columns": [
+    "INPUT_OK",
+    "MCU_request_N",
+    "armed_Q",
+    "isolated"
+  ],
+  "trace": [
+    [
+      1,
+      1,
+      1,
+      true
+    ],
+    [
+      1,
+      0,
+      1,
+      false
+    ],
+    [
+      0,
+      0,
+      0,
+      true
+    ],
+    [
+      1,
+      0,
+      0,
+      true
+    ],
+    [
+      1,
+      1,
+      0,
+      true
+    ],
+    [
+      1,
+      0,
+      1,
+      false
+    ],
+    [
+      1,
+      1,
+      1,
+      true
+    ]
+  ],
+  "startup_Q_0_and_1_checked": true,
+  "scope": "Stable logic states only. Clock/clear timing, glitches, power ramp, partial power and hold-up untested."
+}

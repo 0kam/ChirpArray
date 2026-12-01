@@ -1,0 +1,53 @@
+{
+  "revision": "A21-CLAUDE-RESPONSE-MP34",
+  "native_checks": "PASS",
+  "erc": 0,
+  "drc": 0,
+  "unconnected": 0,
+  "parity": 0,
+  "manufacturing_ready": false,
+  "hardware_tested": false,
+  "jlc_rotation_verified": false,
+  "footprint_reference": "ST DS12698 Rev3 Fig1 (bottom view), Fig11, Fig12 (PCB top view)",
+  "geometry": {
+    "via_count": 8,
+    "via_sizes_diameter_drill_mm": {
+      "0.600/0.300": 8
+    },
+    "all_vias_tented_top_bottom": true,
+    "minimum_mask_bbox_to_via_hole_mm": 0.4,
+    "contact_or_overlap_count": 0,
+    "less_than_0_10_mm": [],
+    "footprints_back_side": 0
+  },
+  "copper": {
+    "connected_physical_pads_per_net": {
+      "/1V8_PDM": 4,
+      "/GND": 10,
+      "/LR_SEL": 2,
+      "/MIC_DATA": 2,
+      "/PDM_CLK": 2,
+      "/PDM_DATA": 2
+    },
+    "scope": "Native copper connectivity only; no electrical or timing validation."
+  },
+  "nominal_size_mm": [
+    18,
+    18
+  ],
+  "limitations": [
+    "A16 AXC input has zero specified DC noise margin with MP34.",
+    "Routed clock/DATA, shared-bus loading and channel mapping require prototype measurement.",
+    "Standard PCBA, MSL3, top-port picking and stencil inspection pending.",
+    "No upload, quote, order or manufacturing approval."
+  ],
+  "sha256": {
+    "BOM-candidate/PDM-MP34-BOM.csv": "022389c0e816395b7a64cdb40cc76a538c566e33122f654292b330531dd9edaa",
+    "BOM-candidate/PDM-MP34-CPL-UNCONFIRMED.csv": "b5834cb77ba0c4c490b12f25d0b5ea2a4781868e0503425322e69ed61534af6b",
+    "ChirpArray.pretty/MP34DT06J_ST_Fig12.kicad_mod": "74e88e4f226048d3cc60419ec47f5b5444004ff7fc366197f7712e73e085f09c",
+    "PDM-MP34.kicad_pcb": "2eab8b6cb80e14811941c99701f072a0b1e1340b58a600c1228c5bca1205c6d3",
+    "PDM-MP34.kicad_sch": "9821f0539f4791861ff2313b5a1f4193d6b6c2c0d79ae5c3a784e74230551870",
+    "recording-bom.csv": "7e9d8acea5e5f9a46fa0ad93c22fad64b2cdb39c91b272a13140c28c326a5e2e",
+    "recording-nets.csv": "5803fbc1e07e3c30511c21e498753e3bcfb49e5d13c28948b79f5607ac680d54"
+  }
+}

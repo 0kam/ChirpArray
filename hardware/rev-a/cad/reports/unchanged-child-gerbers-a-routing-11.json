@@ -1,0 +1,55 @@
+{
+  "baseline": "A-routing-10 before substitution archive",
+  "current": "A-routing-11",
+  "comparison": "All ZIP contents; ignored only Gerber/Excellon/job creation timestamps",
+  "results": {
+    "PDM-mic": {
+      "PDM-mic-B_Cu.gbl": true,
+      "PDM-mic-B_Mask.gbs": true,
+      "PDM-mic-B_Silkscreen.gbo": true,
+      "PDM-mic-Edge_Cuts.gm1": true,
+      "PDM-mic-F_Cu.gtl": true,
+      "PDM-mic-F_Mask.gts": true,
+      "PDM-mic-F_Silkscreen.gto": true,
+      "PDM-mic-NPTH.drl": true,
+      "PDM-mic-PTH.drl": true,
+      "PDM-mic-job.gbrjob": true
+    },
+    "A-PUI": {
+      "A-PUI-B_Cu.gbl": true,
+      "A-PUI-B_Mask.gbs": true,
+      "A-PUI-B_Silkscreen.gbo": true,
+      "A-PUI-Edge_Cuts.gm1": true,
+      "A-PUI-F_Cu.gtl": true,
+      "A-PUI-F_Mask.gts": true,
+      "A-PUI-F_Silkscreen.gto": true,
+      "A-PUI-NPTH.drl": true,
+      "A-PUI-PTH.drl": true,
+      "A-PUI-job.gbrjob": true
+    },
+    "A-CMC": {
+      "A-CMC-B_Cu.gbl": true,
+      "A-CMC-B_Mask.gbs": true,
+      "A-CMC-B_Silkscreen.gbo": true,
+      "A-CMC-Edge_Cuts.gm1": true,
+      "A-CMC-F_Cu.gtl": true,
+      "A-CMC-F_Mask.gts": true,
+      "A-CMC-F_Silkscreen.gto": true,
+      "A-CMC-NPTH.drl": true,
+      "A-CMC-PTH.drl": true,
+      "A-CMC-job.gbrjob": true
+    },
+    "A-EM272": {
+      "A-EM272-B_Cu.gbl": true,
+      "A-EM272-B_Mask.gbs": true,
+      "A-EM272-B_Silkscreen.gbo": true,
+      "A-EM272-Edge_Cuts.gm1": true,
+      "A-EM272-F_Cu.gtl": true,
+      "A-EM272-F_Mask.gts": true,
+      "A-EM272-F_Silkscreen.gto": true,
+      "A-EM272-NPTH.drl": true,
+      "A-EM272-PTH.drl": true,
+      "A-EM272-job.gbrjob": true
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "kicad_version": "10.0.5",
+  "scope_pins": 931,
+  "bom_rows": 251,
+  "major_bom_matches": 88,
+  "interface_pins_checked": 154,
+  "electrical_behavior": "NOT TESTED",
+  "boards": {
+    "PWR12": {
+      "erc_violations": 0,
+      "extracted_pins_checked": 126,
+      "nets": 26
+    },
+    "carrier": {
+      "erc_violations": 0,
+      "extracted_pins_checked": 611,
+      "nets": 212
+    },
+    "PDM-mic": {
+      "erc_violations": 0,
+      "extracted_pins_checked": 16,
+      "nets": 6
+    },
+    "A-PUI": {
+      "erc_violations": 0,
+      "extracted_pins_checked": 56,
+      "nets": 13
+    },
+    "A-CMC": {
+      "erc_violations": 0,
+      "extracted_pins_checked": 56,
+      "nets": 13
+    },
+    "A-EM272": {
+      "erc_violations": 0,
+      "extracted_pins_checked": 47,
+      "nets": 11
+    }
+  },
+  "manufacturer_pin_audit_rows": 220,
+  "population": {
+    "dnp": 0,
+    "pcb_features": 4
+  },
+  "schematic_sheets": 14,
+  "local_footprints_loaded_and_exported": 12
+}

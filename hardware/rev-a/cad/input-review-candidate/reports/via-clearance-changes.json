@@ -1,0 +1,345 @@
+{
+  "carrier": [
+    {
+      "uuid": "13d4b21a-4e21-407c-a8f7-025849075731",
+      "from": [
+        66.6,
+        9.9
+      ],
+      "to": [
+        66.6,
+        9.825
+      ],
+      "pad": "JD3.4",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "373063c2-0691-47cf-93d1-88fca836a68f",
+      "from": [
+        66.6,
+        18.9
+      ],
+      "to": [
+        66.6,
+        18.825
+      ],
+      "pad": "JD7.4",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "4b4c29a5-f73f-4118-a8f7-8dfb1bcc53f8",
+      "from": [
+        83.9,
+        71.4
+      ],
+      "to": [
+        83.825,
+        71.4
+      ],
+      "pad": "JA4.3",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "4ca1cf5c-9035-4a0f-93b9-4d01206e8306",
+      "from": [
+        64.1,
+        18.9
+      ],
+      "to": [
+        64.1,
+        18.825
+      ],
+      "pad": "JD7.2",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "5f19b7f2-1574-4503-b431-6a94c73d9c5b",
+      "from": [
+        53.6,
+        18.9
+      ],
+      "to": [
+        53.6,
+        18.825
+      ],
+      "pad": "JD6.4",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "603c3af1-ea11-4d9f-9692-984fece8f748",
+      "from": [
+        77.1,
+        9.9
+      ],
+      "to": [
+        77.1,
+        9.825
+      ],
+      "pad": "JD4.2",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "694b6901-65f9-48ac-b784-0ad8faf3cc4c",
+      "from": [
+        53.6,
+        9.9
+      ],
+      "to": [
+        53.6,
+        9.825
+      ],
+      "pad": "JD2.4",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "6c8d9a78-99d4-45b1-b760-0569b02eaab3",
+      "from": [
+        64.1,
+        9.9
+      ],
+      "to": [
+        64.1,
+        9.825
+      ],
+      "pad": "JD3.2",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "707a7291-4c2d-4290-a075-5086bb18f411",
+      "from": [
+        83.9,
+        41.4
+      ],
+      "to": [
+        83.825,
+        41.4
+      ],
+      "pad": "JA1.3",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "721e2f8f-e2ae-46f1-94a8-cc585ca97706",
+      "from": [
+        83.9,
+        61.4
+      ],
+      "to": [
+        83.825,
+        61.4
+      ],
+      "pad": "JA3.3",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "7c43ea16-5176-4a6e-b080-33052adac09a",
+      "from": [
+        48.0,
+        33.0
+      ],
+      "to": [
+        47.925,
+        33.0
+      ],
+      "pad": "U10.2",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "98b7971b-9f57-4876-a0c7-adf6015ea329",
+      "from": [
+        13.4,
+        49.0
+      ],
+      "to": [
+        13.4,
+        48.925
+      ],
+      "pad": "J1.99",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "a0d41b97-cf4e-42ba-b408-874ee2f19030",
+      "from": [
+        50.0,
+        42.95
+      ],
+      "to": [
+        50.075,
+        42.95
+      ],
+      "pad": "Q1.2",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "ac355aac-3dc0-4488-aeb6-04b0ab429bba",
+      "from": [
+        77.1,
+        18.9
+      ],
+      "to": [
+        77.1,
+        18.825
+      ],
+      "pad": "JD8.2",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "ace1d2e7-2f1d-45eb-9958-df68c4a00cd1",
+      "from": [
+        79.6,
+        9.9
+      ],
+      "to": [
+        79.6,
+        9.825
+      ],
+      "pad": "JD4.4",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "b30a7878-6f05-4817-853c-00b1b8730839",
+      "from": [
+        83.9,
+        51.4
+      ],
+      "to": [
+        83.825,
+        51.4
+      ],
+      "pad": "JA2.3",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "c5c49bf0-2f57-465a-af3b-486ec9772580",
+      "from": [
+        10.4,
+        49.0
+      ],
+      "to": [
+        10.4,
+        48.925
+      ],
+      "pad": "J1.100",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "e213f926-4a56-4183-89fd-7eadf2541f53",
+      "from": [
+        79.6,
+        18.9
+      ],
+      "to": [
+        79.6,
+        18.825
+      ],
+      "pad": "JD8.4",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "e9e5b197-ff90-4a89-9680-34cc77df5cad",
+      "from": [
+        51.1,
+        9.9
+      ],
+      "to": [
+        51.1,
+        9.825
+      ],
+      "pad": "JD2.2",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "fbaf0e4e-461b-4acf-b306-1f3d0ba8517f",
+      "from": [
+        59.0,
+        36.0
+      ],
+      "to": [
+        58.925,
+        36.0
+      ],
+      "pad": "U9.2",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "fcee352b-2b0c-480b-92b3-b312bf197b61",
+      "from": [
+        51.1,
+        18.9
+      ],
+      "to": [
+        51.1,
+        18.825
+      ],
+      "pad": "JD6.2",
+      "moved_primitives": 2
+    },
+    {
+      "uuid": "23679a1a-1ec4-4e3d-8bf8-ae72d6deca68",
+      "from": [
+        52.0,
+        32.4
+      ],
+      "to": [
+        52.066789,
+        32.416697
+      ],
+      "pad": "U10.5",
+      "moved_primitives": 3
+    },
+    {
+      "uuid": "ba0eae2a-095e-42e3-a540-6c1ee401d3e0",
+      "from": [
+        52.4,
+        9.9
+      ],
+      "to": [
+        52.4,
+        9.825
+      ],
+      "pad": "JD2.3",
+      "moved_primitives": 3
+    },
+    {
+      "uuid": "442107b3-1ebf-4cde-9b5f-e6406e362646",
+      "from": [
+        58.0,
+        73.0
+      ],
+      "to": [
+        57.925,
+        73.0
+      ],
+      "pad": "U8.1",
+      "moved_primitives": 4
+    },
+    {
+      "uuid": "a9206437-5f57-4410-b682-9fa685e61c2e",
+      "from": [
+        78.4,
+        18.9
+      ],
+      "to": [
+        78.4,
+        18.825
+      ],
+      "pad": "JD8.3",
+      "moved_primitives": 3
+    }
+  ],
+  "PWR12": [
+    {
+      "uuid": "b2608357-784b-4633-b6d2-4006d1dc1860",
+      "from": [
+        25.8,
+        11.5
+      ],
+      "to": [
+        25.8,
+        11.425
+      ],
+      "pad": "C101.1",
+      "moved_primitives": 3
+    }
+  ],
+  "PWR12_remaining_below_0_1_mm": "RT_AON via at (21.78,28.5), nominal mask bbox to hole 0.08 mm; not via-in-pad; existing plugged process retained"
+}

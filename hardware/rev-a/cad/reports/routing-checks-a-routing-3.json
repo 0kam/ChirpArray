@@ -1,0 +1,518 @@
+{
+  "stage": "A-routing-3 / CARRIER SD POWER ROUTED; CARRIER PARTIAL",
+  "kicad_version": "10.0.5",
+  "hardware_validation": "NOT TESTED",
+  "boards": {
+    "carrier": {
+      "size_mm": [
+        90,
+        80
+      ],
+      "copper_layers": 4,
+      "schematic_components": 127,
+      "unique_electrical_pads": 585,
+      "mounting_holes": 8,
+      "placement_violations": 0,
+      "schematic_parity_issues": 0,
+      "unconnected_items": 327,
+      "tracks_and_vias": 219,
+      "copper_pours": 1,
+      "routing_by_net": {
+        "1V8_IO": {
+          "track_length_mm": 64.2515,
+          "vias": 2
+        },
+        "1V8_SD": {
+          "track_length_mm": 86.4948,
+          "vias": 5
+        },
+        "3V3_SD": {
+          "track_length_mm": 85.1266,
+          "vias": 6
+        },
+        "5V_SYS": {
+          "track_length_mm": 42.6765,
+          "vias": 6
+        },
+        "CT_SD": {
+          "track_length_mm": 2.8593,
+          "vias": 0
+        },
+        "GND": {
+          "track_length_mm": 51.63,
+          "vias": 32
+        },
+        "SD_A_PWR": {
+          "track_length_mm": 66.8376,
+          "vias": 2
+        },
+        "SD_CARD_PWR": {
+          "track_length_mm": 45.2557,
+          "vias": 2
+        },
+        "SD_SW": {
+          "track_length_mm": 1.4714,
+          "vias": 0
+        },
+        "SD_VSET": {
+          "track_length_mm": 2.7,
+          "vias": 0
+        }
+      }
+    },
+    "PWR12": {
+      "size_mm": [
+        50,
+        38
+      ],
+      "copper_layers": 4,
+      "schematic_components": 34,
+      "unique_electrical_pads": 86,
+      "mounting_holes": 4,
+      "placement_violations": 0,
+      "schematic_parity_issues": 0,
+      "unconnected_items": 0,
+      "tracks_and_vias": 211,
+      "copper_pours": 4,
+      "routing_by_net": {
+        "/12V_BAT": {
+          "track_length_mm": 13.545,
+          "vias": 0
+        },
+        "/3V3_AON": {
+          "track_length_mm": 76.0434,
+          "vias": 2
+        },
+        "/5V_EXT": {
+          "track_length_mm": 45.2762,
+          "vias": 2
+        },
+        "/BAT_FUSED": {
+          "track_length_mm": 5.7943,
+          "vias": 0
+        },
+        "/BST_5V": {
+          "track_length_mm": 4.977,
+          "vias": 0
+        },
+        "/BST_AON": {
+          "track_length_mm": 2.5675,
+          "vias": 0
+        },
+        "/FB_5V": {
+          "track_length_mm": 6.3177,
+          "vias": 2
+        },
+        "/FB_AON": {
+          "track_length_mm": 6.6942,
+          "vias": 0
+        },
+        "/GND": {
+          "track_length_mm": 38.6394,
+          "vias": 40
+        },
+        "/INTVCC_AON": {
+          "track_length_mm": 3.3963,
+          "vias": 0
+        },
+        "/MAIN_RUN": {
+          "track_length_mm": 39.1244,
+          "vias": 2
+        },
+        "/PMOS_GATE": {
+          "track_length_mm": 5.1319,
+          "vias": 0
+        },
+        "/RT_AON": {
+          "track_length_mm": 5.3095,
+          "vias": 2
+        },
+        "/SS_5V": {
+          "track_length_mm": 3.7406,
+          "vias": 0
+        },
+        "/SS_AON": {
+          "track_length_mm": 5.8649,
+          "vias": 0
+        },
+        "/SW_5V": {
+          "track_length_mm": 7.1877,
+          "vias": 0
+        },
+        "/SW_AON": {
+          "track_length_mm": 6.3434,
+          "vias": 0
+        },
+        "/VIN_PROTECTED": {
+          "track_length_mm": 54.3545,
+          "vias": 4
+        }
+      }
+    },
+    "PDM-mic": {
+      "size_mm": [
+        18,
+        18
+      ],
+      "copper_layers": 2,
+      "schematic_components": 4,
+      "unique_electrical_pads": 16,
+      "mounting_holes": 2,
+      "placement_violations": 0,
+      "schematic_parity_issues": 0,
+      "unconnected_items": 0,
+      "tracks_and_vias": 38,
+      "copper_pours": 2,
+      "routing_by_net": {
+        "/1V8_PDM": {
+          "track_length_mm": 12.1741,
+          "vias": 0
+        },
+        "/GND": {
+          "track_length_mm": 3.64,
+          "vias": 15
+        },
+        "/LR_SEL": {
+          "track_length_mm": 10.766,
+          "vias": 0
+        },
+        "/MIC_DATA": {
+          "track_length_mm": 2.0346,
+          "vias": 0
+        },
+        "/PDM_CLK": {
+          "track_length_mm": 9.061,
+          "vias": 0
+        },
+        "/PDM_DATA": {
+          "track_length_mm": 11.25,
+          "vias": 2
+        }
+      }
+    },
+    "A-PUI": {
+      "size_mm": [
+        32,
+        24
+      ],
+      "copper_layers": 2,
+      "schematic_components": 22,
+      "unique_electrical_pads": 56,
+      "mounting_holes": 2,
+      "placement_violations": 0,
+      "schematic_parity_issues": 0,
+      "unconnected_items": 44,
+      "tracks_and_vias": 0,
+      "copper_pours": 0
+    },
+    "A-CMC": {
+      "size_mm": [
+        32,
+        24
+      ],
+      "copper_layers": 2,
+      "schematic_components": 22,
+      "unique_electrical_pads": 56,
+      "mounting_holes": 2,
+      "placement_violations": 0,
+      "schematic_parity_issues": 0,
+      "unconnected_items": 44,
+      "tracks_and_vias": 0,
+      "copper_pours": 0
+    },
+    "A-EM272": {
+      "size_mm": [
+        32,
+        24
+      ],
+      "copper_layers": 2,
+      "schematic_components": 19,
+      "unique_electrical_pads": 47,
+      "mounting_holes": 2,
+      "placement_violations": 0,
+      "schematic_parity_issues": 0,
+      "unconnected_items": 37,
+      "tracks_and_vias": 0,
+      "copper_pours": 0
+    }
+  },
+  "manufacturing_ready": false,
+  "carrier_SD_power_checks": {
+    "fully_connected_nets": {
+      "3V3_SD": [
+        "C13.1",
+        "C15.1",
+        "C4.1",
+        "C5.1",
+        "J3.4",
+        "L3.2",
+        "R10.1",
+        "R11.1",
+        "R12.1",
+        "R13.1",
+        "R14.1",
+        "U3.8",
+        "U7.21"
+      ],
+      "1V8_SD": [
+        "C10.1",
+        "C11.1",
+        "C12.1",
+        "C14.1",
+        "C7.1",
+        "U4.5",
+        "U4.6",
+        "U5.16",
+        "U6.16",
+        "U7.17",
+        "U7.5"
+      ],
+      "SD_SW": [
+        "L3.1",
+        "U3.7"
+      ],
+      "SD_VSET": [
+        "R3.1",
+        "U3.5"
+      ],
+      "SD_CARD_PWR": [
+        "J1.41",
+        "R4.1",
+        "U3.4"
+      ],
+      "SD_A_PWR": [
+        "J1.39",
+        "R5.1",
+        "U4.3"
+      ],
+      "CT_SD": [
+        "C8.1",
+        "U4.4"
+      ]
+    },
+    "connected_source_boundaries": {
+      "5V_SYS": [
+        "C3.1",
+        "U2.6",
+        "U3.2"
+      ],
+      "1V8_IO": [
+        "C6.1",
+        "J1.79",
+        "U4.1"
+      ]
+    },
+    "connected_SD_ground_pads": [
+      "C10.2",
+      "C11.2",
+      "C12.2",
+      "C13.2",
+      "C14.2",
+      "C15.2",
+      "C3.2",
+      "C4.2",
+      "C5.2",
+      "C6.2",
+      "C7.2",
+      "C8.2",
+      "J1.35",
+      "J3.10",
+      "J3.6",
+      "J3.SH",
+      "J3.SH",
+      "J3.SH",
+      "J3.SH",
+      "R3.2",
+      "R4.2",
+      "R5.2",
+      "U3.1",
+      "U3.3",
+      "U3.6",
+      "U4.2",
+      "U5.1",
+      "U5.8",
+      "U6.1",
+      "U6.8",
+      "U7.11",
+      "U7.2",
+      "U7.24",
+      "U7.25"
+    ],
+    "via_drill_SMD_pad_overlaps": 0,
+    "In1_signal_tracks": 0,
+    "In1_ground_contours": 1,
+    "local_paths": {
+      "C3_to_U3_VIN": {
+        "length_mm": 1.7071067811865475,
+        "minimum_width_mm": 0.25
+      },
+      "U3_SW_to_L3": {
+        "length_mm": 1.471419413859206,
+        "minimum_width_mm": 0.25
+      },
+      "C4_to_U3_VOS": {
+        "length_mm": 5.154594154601839,
+        "minimum_width_mm": 0.2
+      }
+    },
+    "scope": "SD power and rail-enable copper only. Upstream main-power distribution, SD signal isolation enable, card detection and SD data bus remain incomplete. No powered or transient test."
+  },
+  "PWR12_layout_checks": {
+    "In1_signal_tracks": 0,
+    "ground_plane_contours_per_layer": 1,
+    "EP_fanout_ground_vias": [
+      [
+        23,
+        26.2
+      ],
+      [
+        23.7,
+        26.2
+      ],
+      [
+        23,
+        29.8
+      ],
+      [
+        23.7,
+        29.8
+      ],
+      [
+        22.4,
+        30.6
+      ]
+    ],
+    "via_drill_SMD_pad_overlaps": 0,
+    "paths": {
+      "5V_L101_to_J102": {
+        "length_mm": 11.326776695296637,
+        "minimum_width_mm": 1.2,
+        "test_current_A": 1.0,
+        "cases": [
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 35,
+            "temperature_C": 20,
+            "resistance_mohm": 4.649372148259858,
+            "drop_mV": 4.649372148259858,
+            "loss_mW": 4.649372148259858
+          },
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 5.745694100819533,
+            "drop_mV": 5.745694100819533,
+            "loss_mW": 5.745694100819533
+          },
+          {
+            "assumed_outer_copper_um": 25,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 8.043971741147347,
+            "drop_mV": 8.043971741147347,
+            "loss_mW": 8.043971741147347
+          }
+        ]
+      },
+      "VIN_C103_to_U101": {
+        "length_mm": 1.8739087296526014,
+        "minimum_width_mm": 0.25,
+        "test_current_A": 1.0,
+        "cases": [
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 35,
+            "temperature_C": 20,
+            "resistance_mohm": 3.692135599909812,
+            "drop_mV": 3.692135599909812,
+            "loss_mW": 3.692135599909812
+          },
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 4.562741174368546,
+            "drop_mV": 4.562741174368546,
+            "loss_mW": 4.562741174368546
+          },
+          {
+            "assumed_outer_copper_um": 25,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 6.387837644115963,
+            "drop_mV": 6.387837644115963,
+            "loss_mW": 6.387837644115963
+          }
+        ]
+      },
+      "SW_U101_to_L101": {
+        "length_mm": 2.6171067811865476,
+        "minimum_width_mm": 0.25,
+        "test_current_A": 1.0,
+        "cases": [
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 35,
+            "temperature_C": 20,
+            "resistance_mohm": 3.1826928895591458,
+            "drop_mV": 3.1826928895591458,
+            "loss_mW": 3.1826928895591458
+          },
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 3.9331718729171925,
+            "drop_mV": 3.9331718729171925,
+            "loss_mW": 3.9331718729171925
+          },
+          {
+            "assumed_outer_copper_um": 25,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 5.50644062208407,
+            "drop_mV": 5.50644062208407,
+            "loss_mW": 5.50644062208407
+          }
+        ]
+      },
+      "3V3_C127_to_J103": {
+        "length_mm": 31.088961030678927,
+        "minimum_width_mm": 0.3,
+        "test_current_A": 0.1,
+        "cases": [
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 35,
+            "temperature_C": 20,
+            "resistance_mohm": 26.199842293757374,
+            "drop_mV": 2.6199842293757376,
+            "loss_mW": 0.2619984229375738
+          },
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 61.37578496764455,
+            "drop_mV": 6.137578496764456,
+            "loss_mW": 0.6137578496764456
+          },
+          {
+            "assumed_outer_copper_um": 25,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 62.04537671621598,
+            "drop_mV": 6.2045376716215985,
+            "loss_mW": 0.6204537671621599
+          }
+        ]
+      }
+    },
+    "model": "DC copper only; rho20=1.724e-8 ohm m, alpha=0.00393/K assumed. Excludes pads, vias, connectors, ground return, devices, AC effects. All copper thicknesses are sensitivity assumptions, not process guarantees. Not a temperature-rise or current-rating validation."
+  },
+  "schematic_components": 228,
+  "unique_electrical_pads": 846,
+  "total_unconnected_items": 452,
+  "mechanical_check": "2D nominal dimensions only; enclosure, tolerances and actual mating NOT qualified"
+}

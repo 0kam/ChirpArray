@@ -1,0 +1,275 @@
+{
+  "status": "GUARD_AND_LATCH_IN_CAD_HOLDUP_AND_TIMING_NOT_QUALIFIED",
+  "sources": {
+    "TPS3808E": "https://www.ti.com/lit/ds/symlink/tps3808e-q1.pdf",
+    "SN74AUP1G97": "https://www.ti.com/lit/ds/symlink/sn74aup1g97.pdf",
+    "SN74AUP1G17": "https://www.ti.com/lit/ds/symlink/sn74aup1g17.pdf",
+    "SN74AUP1G74": "https://www.ti.com/lit/ds/symlink/sn74aup1g74.pdf",
+    "CXD5247": "https://www.sony-semicon.com/files/62/pdf/p-28_CXD5247GF_technical_manual_rev1p3.pdf"
+  },
+  "thresholds": [
+    {
+      "Rtop_ohm": 2130000,
+      "Rbottom_ohm": 100000,
+      "upper_resistor_total_error_fraction": 0.0025,
+      "lower_resistor_total_error_fraction": 0.0025,
+      "nominal_V": 9.031500000000001,
+      "falling": {
+        "min_V": 8.755588686097257,
+        "max_V": 9.309618538533835
+      },
+      "falling_5pct_overdrive": {
+        "min_V": 8.315153408042395,
+        "max_V": 8.846806767857142
+      },
+      "release_with_max_2p5pct_hysteresis": {
+        "min_V": 8.975806325124688,
+        "max_V": 9.54102442387218
+      }
+    },
+    {
+      "Rtop_ohm": 2000000,
+      "Rbottom_ohm": 100000,
+      "upper_resistor_total_error_fraction": 0.0025,
+      "lower_resistor_total_error_fraction": 0.0025,
+      "nominal_V": 8.505,
+      "falling": {
+        "min_V": 8.245433977556111,
+        "max_V": 8.766638533834588
+      },
+      "falling_5pct_overdrive": {
+        "min_V": 7.830668528678306,
+        "max_V": 8.330812857142856
+      },
+      "release_with_max_2p5pct_hysteresis": {
+        "min_V": 8.452816701995012,
+        "max_V": 8.984551372180452
+      }
+    },
+    {
+      "Rtop_ohm": 1910000,
+      "Rbottom_ohm": 100000,
+      "upper_resistor_total_error_fraction": 0.0025,
+      "lower_resistor_total_error_fraction": 0.0025,
+      "nominal_V": 8.140500000000001,
+      "falling": {
+        "min_V": 7.892249948566086,
+        "max_V": 8.39072929981203
+      },
+      "falling_5pct_overdrive": {
+        "min_V": 7.495255919887781,
+        "max_V": 7.973586303571429
+      },
+      "release_with_max_2p5pct_hysteresis": {
+        "min_V": 8.090746962905236,
+        "max_V": 8.599300797932331
+      }
+    }
+  ],
+  "chosen_divider": {
+    "Rtop_ohm": 1909000,
+    "Rbottom_ohm": 100000,
+    "upper_resistor_total_error_fraction": 0.003214248297537978,
+    "lower_resistor_total_error_fraction": 0.0025,
+    "nominal_V": 8.13645,
+    "falling": {
+      "min_V": 7.882961533167082,
+      "max_V": 8.392233353383459
+    },
+    "falling_5pct_overdrive": {
+      "min_V": 7.486434876508728,
+      "max_V": 7.975015605714284
+    },
+    "release_with_max_2p5pct_hysteresis": {
+      "min_V": 8.081224861496258,
+      "max_V": 8.600842227218044
+    }
+  },
+  "current_input_bank": {
+    "10uF_refs": [
+      "C101",
+      "C102",
+      "C120"
+    ],
+    "100nF_refs": [
+      "C103",
+      "C121"
+    ],
+    "nominal_total_uF": 30.2,
+    "note": "Shared VIN_PROTECTED bank; 30.2 uF is not an effective-capacitance guarantee."
+  },
+  "hold_model": {
+    "bus_guard_V": 6,
+    "output_voltage_envelope_V": 5.4,
+    "assumed_buck_efficiency": 0.8,
+    "AON_power_allowance_W": 0.1,
+    "allocated_total_detection_us": 75,
+    "supervisor_max_us_at_5pct_overdrive": 50,
+    "unqualified_sense_lag_allowance_us": 10,
+    "buffer_latch_gate_and_mux_allocation_us": 0.2,
+    "remaining_allocation_us": 14.8,
+    "cases": [
+      {
+        "load_5V_A": 0.25,
+        "input_power_W": 1.7875,
+        "effective_C_uF": 20.0,
+        "allocated_ESR_ohm": 0.1,
+        "end_capacitor_V": 6.029791666666667,
+        "hold_us": 110.14444540869071,
+        "required_effective_C_uF_for_75us": 13.6184806635891
+      },
+      {
+        "load_5V_A": 0.25,
+        "input_power_W": 1.7875,
+        "effective_C_uF": 30.2,
+        "allocated_ESR_ohm": 0.1,
+        "end_capacitor_V": 6.029791666666667,
+        "hold_us": 166.318112567123,
+        "required_effective_C_uF_for_75us": 13.6184806635891
+      },
+      {
+        "load_5V_A": 0.25,
+        "input_power_W": 1.7875,
+        "effective_C_uF": 47.0,
+        "allocated_ESR_ohm": 0.1,
+        "end_capacitor_V": 6.029791666666667,
+        "hold_us": 258.8394467104232,
+        "required_effective_C_uF_for_75us": 13.6184806635891
+      },
+      {
+        "load_5V_A": 0.25,
+        "input_power_W": 1.7875,
+        "effective_C_uF": 68.0,
+        "allocated_ESR_ohm": 0.1,
+        "end_capacitor_V": 6.029791666666667,
+        "hold_us": 374.49111438954844,
+        "required_effective_C_uF_for_75us": 13.6184806635891
+      },
+      {
+        "load_5V_A": 0.5,
+        "input_power_W": 3.475,
+        "effective_C_uF": 20.0,
+        "allocated_ESR_ohm": 0.1,
+        "end_capacitor_V": 6.057916666666666,
+        "hold_us": 55.67871315087332,
+        "required_effective_C_uF_for_75us": 26.940277803034544
+      },
+      {
+        "load_5V_A": 0.5,
+        "input_power_W": 3.475,
+        "effective_C_uF": 30.2,
+        "allocated_ESR_ohm": 0.1,
+        "end_capacitor_V": 6.057916666666666,
+        "hold_us": 84.07485685781872,
+        "required_effective_C_uF_for_75us": 26.940277803034544
+      },
+      {
+        "load_5V_A": 0.5,
+        "input_power_W": 3.475,
+        "effective_C_uF": 47.0,
+        "allocated_ESR_ohm": 0.1,
+        "end_capacitor_V": 6.057916666666666,
+        "hold_us": 130.84497590455229,
+        "required_effective_C_uF_for_75us": 26.940277803034544
+      },
+      {
+        "load_5V_A": 0.5,
+        "input_power_W": 3.475,
+        "effective_C_uF": 68.0,
+        "allocated_ESR_ohm": 0.1,
+        "end_capacitor_V": 6.057916666666666,
+        "hold_us": 189.30762471296927,
+        "required_effective_C_uF_for_75us": 26.940277803034544
+      },
+      {
+        "load_5V_A": 1,
+        "input_power_W": 6.85,
+        "effective_C_uF": 20.0,
+        "allocated_ESR_ohm": 0.1,
+        "end_capacitor_V": 6.114166666666667,
+        "hold_us": 27.246238149530612,
+        "required_effective_C_uF_for_75us": 55.053471667091074
+      },
+      {
+        "load_5V_A": 1,
+        "input_power_W": 6.85,
+        "effective_C_uF": 30.2,
+        "allocated_ESR_ohm": 0.1,
+        "end_capacitor_V": 6.114166666666667,
+        "hold_us": 41.141819605791234,
+        "required_effective_C_uF_for_75us": 55.053471667091074
+      },
+      {
+        "load_5V_A": 1,
+        "input_power_W": 6.85,
+        "effective_C_uF": 47.0,
+        "allocated_ESR_ohm": 0.1,
+        "end_capacitor_V": 6.114166666666667,
+        "hold_us": 64.02865965139695,
+        "required_effective_C_uF_for_75us": 55.053471667091074
+      },
+      {
+        "load_5V_A": 1,
+        "input_power_W": 6.85,
+        "effective_C_uF": 68.0,
+        "allocated_ESR_ohm": 0.1,
+        "end_capacitor_V": 6.114166666666667,
+        "hold_us": 92.63720970840409,
+        "required_effective_C_uF_for_75us": 55.053471667091074
+      }
+    ],
+    "limitations": "Constant-power/ESR envelope. No transient regulation, DC-bias capacitor model, ramp-delay guarantee, or silicon model."
+  },
+  "PG_logic": {
+    "function": "U11_EN = MIC_PATH_EN_N if MIC_POWER_ARMED else HIGH",
+    "gate_pins_DCK_DBV": {
+      "1": "1V8_IO (B)",
+      "2": "GND",
+      "3": "MIC_PATH_EN_N (A)",
+      "4": "U11_EN (Y)",
+      "5": "1V8_IO",
+      "6": "MIC_POWER_ARMED (C)"
+    },
+    "latch": "PG LOW clears U20; PG recovery alone does not set Q; a request HIGH-to-LOW after PG release sets Q.",
+    "pullup_ohm": 100000,
+    "pulldown_ohm": 330000,
+    "nominal_high_V": 2.5325581395348835,
+    "high_V_with_0p8uA_sink_nominal_resistors": 2.471162790697674,
+    "disconnected_highest_V_at_0p5uA_1pct_resistor": 0.16665,
+    "supervisor_VOL_max_V": 0.4,
+    "U21_VTminus_min_V_at_1p65V": 0.47,
+    "allocated_total_PG_capacitance_pF": 50,
+    "disconnected_nominal_decay_us_to_0p47V": 27.790166225635854,
+    "note": "The decay is an RC illustration, not a disconnected-harness guarantee. Keep 1V8_IO regulated until isolation."
+  },
+  "standby": {
+    "baseline_battery_uA": 13.370464496478204,
+    "added_mixed_estimate": {
+      "battery_V": 12,
+      "assumed_incremental_efficiency": 0.85,
+      "divider_uA": 5.973120955699353,
+      "added_AON_load_uA": 8.874418604651162,
+      "added_battery_uA": 8.844256386615905,
+      "added_battery_mW": 0.10613107663939086
+    },
+    "combined_mixed_battery_uA": 22.21472088309411,
+    "stress_baseline_battery_uA": 48.93060741847149,
+    "added_stress_estimate": {
+      "battery_V": 12,
+      "assumed_incremental_efficiency": 0.65,
+      "divider_uA": 5.973120955699353,
+      "added_AON_load_uA": 10.074418604651163,
+      "added_battery_uA": 10.235374980744076,
+      "added_battery_mW": 0.12282449976892891
+    },
+    "combined_stress_battery_uA": 59.165982399215565,
+    "exclusions": "New capacitor leakage, PCB contamination, battery BMS, connected BLE, and unmodeled temperature effects. Stress is not a guaranteed maximum."
+  },
+  "covered_event_candidate": "Battery open-circuit/BMS disconnect while PWR12-to-carrier harness stays connected.",
+  "not_covered": [
+    "5V-only harness removal with AON/PG still powered",
+    "Input short discharging the hold bank through Q101",
+    "Unexpected audio-DVDD-only shutdown",
+    "Low-temperature negative analog clamp qualification"
+  ]
+}

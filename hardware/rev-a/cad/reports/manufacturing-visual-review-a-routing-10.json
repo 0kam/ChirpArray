@@ -1,0 +1,85 @@
+{
+  "date": "2026-09-20",
+  "revision": "A-routing-10",
+  "status": "OVERVIEW_REVIEWED_NOT_MANUFACTURING_RELEASE",
+  "viewer": "KiCad GerbView",
+  "scope": "Six ZIP overviews; carrier/PWR12 front views; PDM mask and paste overlay. Not a trace-by-trace layer inspection.",
+  "source_manifest_sha256": "3cad69847412b81ffe79802bcd780f326211b50879c7b4e00e532dd5a5cab1e3",
+  "boards": {
+    "carrier": {
+      "pcb_sha256": "d386a69789fbf75c7f9ea99b51c5b4692469afb8a08988903ebd69ffdba790b5",
+      "zip_sha256": "5e5809736406600a683230ea29144337c0e6f99998ac427503e1cd8f094ebbf1",
+      "overview_viewed": true,
+      "assembly_pdf_rendered_and_viewed": true,
+      "assembly_files": {
+        "carrier-top.pdf": "33e4b32c225f895e69a5091d3cc397e334e2d2e935156e13d06fd8262a624f1e",
+        "carrier-top.png": "893ffe8318c537a1a293161ddf9c28c1968efb44a4ecac3deea31d576e26e567",
+        "carrier-top.svg": "2691bffee105fa937de7f275facb74dba5f5fec9fbb014581c33af9524318e79"
+      }
+    },
+    "PWR12": {
+      "pcb_sha256": "3429126b47e97521fd92ca276c91643a63a55a29e5685f331f61ee577c9dde53",
+      "zip_sha256": "42cba3b8eb0f799a652e0eb9550b0c45c4ca64eec14ece74714ca3bff55e4cae",
+      "overview_viewed": true,
+      "assembly_pdf_rendered_and_viewed": true,
+      "assembly_files": {
+        "PWR12-top.pdf": "9da84f138d559808a9f1e2b342e43ec6751da0ad7268693a3ecc3f39d51da417",
+        "PWR12-top.png": "e38f1455c97995320c0490ceb9cda33154ccf9b9e01455975bdace3f6bdee7ad",
+        "PWR12-top.svg": "eef8de955ba9e9d1f723f4ae41e0fc98a7a200f6cb4704dccc00733e3976b3cc"
+      }
+    },
+    "PDM-mic": {
+      "pcb_sha256": "6048ac9e2cd179743e8f5d691255af4d1d0cf502518bf16255f9b66ead60435b",
+      "zip_sha256": "6c19d7e6cfd1726e6ba7c0444586cb504ccf5df1a75f9280e9679ce6d6870846",
+      "overview_viewed": true,
+      "assembly_pdf_rendered_and_viewed": true,
+      "assembly_files": {
+        "PDM-mic-top.pdf": "2e555271e0e89f649fa9143e779ecd6c690ebf80a81771e0acc42f06cf718161",
+        "PDM-mic-top.png": "d14c72cd0b13ce7ab60f6675c52b2f928774c5cb936177d4c5f4ce6566aa5898",
+        "PDM-mic-top.svg": "a8455c0b49043115aebf2a8d40393904998cf3780971f4cfbb9b31e00ac57d22"
+      }
+    },
+    "A-PUI": {
+      "pcb_sha256": "dc7068d98bdf03c97c813f1bb2fe1513ca5a96f18e2eb21a3e04542e7bba2ac6",
+      "zip_sha256": "bd1898b6eaa2bbb740c07fef5f00388ba990d61794857ed62e474cee9db96101",
+      "overview_viewed": true,
+      "assembly_pdf_rendered_and_viewed": true,
+      "assembly_files": {
+        "A-PUI-top.pdf": "408ccb1be5584a6ef2f71bcfcd620489d4d2591639609fa3064cfba3e53ba389",
+        "A-PUI-top.png": "4fbb068658a9e5aadba762f077591afd8c51c1d3f93c971fb2a47e408c3b7aaa",
+        "A-PUI-top.svg": "8ddabb7c4a44468b7bd683648a55d681a15cd419fb35ba636e2cd6cc94992d28"
+      }
+    },
+    "A-CMC": {
+      "pcb_sha256": "52ea808ddd8036da3d191d448df36159291128e44fa7a56754b577962d22e4d6",
+      "zip_sha256": "e6d489906e70419388b315e3b21f0c8ac722dc20371ce7e0eb122c74235320ac",
+      "overview_viewed": true,
+      "assembly_pdf_rendered_and_viewed": true,
+      "assembly_files": {
+        "A-CMC-top.pdf": "4be35225b109c9fd927e8cc336a109c97d27b44b3ffa59c2a700c63e2c5b7eda",
+        "A-CMC-top.png": "4fbb068658a9e5aadba762f077591afd8c51c1d3f93c971fb2a47e408c3b7aaa",
+        "A-CMC-top.svg": "0b5adb02a744ca262d327ebede87df9db3dd81029b2a6d5ea7f6a147283deaa1"
+      }
+    },
+    "A-EM272": {
+      "pcb_sha256": "14af803bfa82cddd929155bbb992523a069b40f4133f0e201af10f520954dcca",
+      "zip_sha256": "2debafa50920ee50295f869bd7617b87f91515974e8eafb5a7cf8f294fa96f9c",
+      "overview_viewed": true,
+      "assembly_pdf_rendered_and_viewed": true,
+      "assembly_files": {
+        "A-EM272-top.pdf": "1dcda72fb86479201ef010b7e8c0282c8f4e2c898c92453f0f34e174583b834c",
+        "A-EM272-top.png": "7c253987e975ffabbb8e805888a9b802bd2b6150c9a8be1cc2674e9c8992240a",
+        "A-EM272-top.svg": "fb5a8adf6b40e8faaeb557ca25a7f75c0957648673e4abf94d4d97a11bff92d2"
+      }
+    }
+  },
+  "pdm_paste_sha256": "1465bcc63f77e6baddb51be829519db2295a643656d504ddb67326c688afb92a",
+  "pwr12_drawing_only_change": "D101 reference label moved in temporary drawing copy; production PCB unchanged.",
+  "remaining": [
+    "JLC authenticated BOM matching and stock allocation",
+    "JLC placement/rotation preview",
+    "Panel, stencil and assembly process acceptance",
+    "User quantity and total cost confirmation",
+    "Hardware evaluation"
+  ]
+}

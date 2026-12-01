@@ -1,0 +1,258 @@
+{
+  "revision": "A20-PDM-ENABLE",
+  "manufacturing_ready": false,
+  "adoption": false,
+  "boards": {
+    "carrier": {
+      "erc": 0,
+      "drc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "ignored_erc_checks": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "signal_tracks_on_GND_plane": 0,
+      "added_component_pads_inside_outline": true,
+      "exact_logical_schematic_pad_match": true,
+      "dfm": {
+        "via_count": 443,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 152,
+          "0.650/0.250": 2,
+          "0.500/0.250": 289
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.1,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0
+      },
+      "pcb_sha256": "89b08e45b264b5ac7167cd9c6c45eee544e61bb1b4492f5bfcf64658ef4c29a3"
+    },
+    "PWR12": {
+      "erc": 0,
+      "drc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "ignored_erc_checks": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "signal_tracks_on_GND_plane": 0,
+      "added_component_pads_inside_outline": true,
+      "exact_logical_schematic_pad_match": true,
+      "dfm": {
+        "via_count": 70,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 51,
+          "0.500/0.250": 7,
+          "0.650/0.250": 12
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.08,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [
+          {
+            "via_uuid": "6b523b0e-02e0-4350-b7d2-4166434b00ae",
+            "via_mm": [
+              21.78,
+              28.5
+            ],
+            "pad": "U102.4",
+            "mask_bbox_to_hole_mm": 0.08
+          }
+        ],
+        "footprints_back_side": 0
+      },
+      "pcb_sha256": "6344879be2d80175d9ea5d368cff0a1c16189b4d4378bb7d3425e3ce5bec2f69"
+    },
+    "PDM-mic": {
+      "erc": 0,
+      "drc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "ignored_erc_checks": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "signal_tracks_on_GND_plane": 0,
+      "added_component_pads_inside_outline": true,
+      "exact_logical_schematic_pad_match": true,
+      "dfm": {
+        "via_count": 17,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 17
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.175,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0
+      },
+      "pcb_sha256": "a189c65942e6f96d53765f66990c2adc109ab0f50ccc99686f24f38e29dd36d9"
+    },
+    "A-PUI": {
+      "erc": 0,
+      "drc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "ignored_erc_checks": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "signal_tracks_on_GND_plane": 0,
+      "added_component_pads_inside_outline": true,
+      "exact_logical_schematic_pad_match": true,
+      "dfm": {
+        "via_count": 27,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 27
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.107391,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0
+      },
+      "pcb_sha256": "c768117d3cf39cae3f5825a611a2fde438314366db4cc546b5a92793a7036a29"
+    },
+    "A-CMC": {
+      "erc": 0,
+      "drc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "ignored_erc_checks": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "signal_tracks_on_GND_plane": 0,
+      "added_component_pads_inside_outline": true,
+      "exact_logical_schematic_pad_match": true,
+      "dfm": {
+        "via_count": 27,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 27
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.107391,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0
+      },
+      "pcb_sha256": "b26c133289f76cd6723cc5b612e3caaa5a07c8f7064c3131f3170854d62c7a2b"
+    },
+    "A-EM272": {
+      "erc": 0,
+      "drc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "ignored_erc_checks": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "SPICE model issue",
+          "key": "simulation_model_issue"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ],
+      "signal_tracks_on_GND_plane": 0,
+      "added_component_pads_inside_outline": true,
+      "exact_logical_schematic_pad_match": true,
+      "dfm": {
+        "via_count": 21,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 21
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.11,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0
+      },
+      "pcb_sha256": "8213aeb55d924be1738c2a8fef565bca3ac615ac237a712e9fe58381db586f80"
+    }
+  },
+  "native_all_clear": true,
+  "dfm_all_clear": true,
+  "A19_unchanged": true
+}

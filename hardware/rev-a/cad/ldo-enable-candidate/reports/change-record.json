@@ -1,0 +1,474 @@
+{
+  "revision": "A19-LDO-ENABLE-STUDY",
+  "routed": true,
+  "manufacturing_ready": false,
+  "adoption": false,
+  "parent": "A18-LOW-LOSS-STUDY",
+  "baseline_sha256": {
+    "recording-nets.csv": "0368ff290fa4a4d2a4cc1fbf198dc642906cce47e83e6cf4c8f820ffc34d08de",
+    "carrier_sd_power.kicad_sch": "99d128c70215fd5ea6a22e2344ce7a0c51780ff67c5689578d510a15af3ece1d",
+    "carrier.kicad_pro": "12238c459f528fff027d18c6b634f100d21ad40e3f39e4da8303dae0885df08c",
+    "ChirpArray.kicad_sym": "083863199f8abd2f3c818eaedaff5f392e12eb8aa035ee806729c423068bb3c4",
+    "recording-bom.csv": "7cd99d58028968d1105a461aeb57bc41f5058e28980df5ce635d545c62beca26",
+    "A-CMC.kicad_sch": "cd41c9c22bf6495fd33ec41ef6652e06d18e138c3fc6e7827249d9c10d3d8764",
+    "carrier_mic_guard.kicad_sch": "8f3ca237c23f5612f496deba06af753cd43972912a9dccf3ddb3093c963e331c",
+    "PDM-mic.kicad_pro": "945775438199718f19601287ca5c3d896c5f2b6ed35af9ac66f657a284e3840a",
+    "carrier_analog_shunt.kicad_sch": "7c41dfc46d503dab0ae4f65d21965364b341a9bc9f62f11d818d16dbf5c1d602",
+    "A-EM272.kicad_pro": "9e7c7fbef18478ae2623022815ca6c1b65e2552e955a0f8dbb56fae5f5a46ded",
+    "carrier.dsn": "76f10e3c69a18fef08a3be1dd9c6492eb2816e0b94005b61e39949f1770f9101",
+    "PDM-mic.kicad_sch": "785f832afeb95ff7e4401b6c6764d804d4270adf4dca17ab39f5c08158fe8c26",
+    "PWR12.kicad_prl": "f67a9f00918d08f840052b957be9e5ecc41157e9518705927a792caec1ed3093",
+    "A-PUI.kicad_pcb": "b7da9fe3077d94ff2321c04e4f00c0842c51ce9fe8d022cf5fd95047a5552d90",
+    "carrier_spresense.kicad_sch": "93a796aac1fe42d7bb409c4d30e29936a74a875e50fc5f35156425f8f0cbd895",
+    "fp-lib-table": "4226546a5bd2910cd64618f43bca5f7f4cedce5d6500afa3276308cb2a22fcbf",
+    "A-EM272.kicad_sch": "e1c7046ee641976942accc327a7bf2454dec41ffc6f3390a179ce3f96a428c21",
+    "PWR12.kicad_pcb": "6344879be2d80175d9ea5d368cff0a1c16189b4d4378bb7d3425e3ce5bec2f69",
+    "A-PUI.kicad_prl": "2da6ace4ae76aadb15e89b6a220eec57026df72c54a67e8d96c5e0500f650dc5",
+    "carrier.kicad_sch": "210829938af0ab32d3238c56b1c5a4725a5114f5f701f3ca437e4683184dc4bd",
+    "A-CMC.kicad_pro": "16b4e725d7f3714160e66a7465b5649bf32f1c3d95cd5e9c0227a521de95d066",
+    "carrier_pdm.kicad_sch": "dd2860b32235330939fdd935c68352be5a5ef0c3bc9a8f9f46e029612ba414aa",
+    "carrier_mic_mode.kicad_sch": "d1a2c5ea72a7ab4344e55d5706a63fa34eb2b9c098ec0cbe5f5bb6759270e23e",
+    "placement.csv": "8867d5e0d1d7ef376659c5dd829533992b14297a063e261e48cf8b0dd2524a48",
+    "carrier.kicad_prl": "405cafbacb54803b3f73763dc74689efbd89dc27687e7baff0108179d2fca4fe",
+    "README.md": "83576efbafe479dbe5cc1e666295632f7517f5d5a1f02d153f9cc7242e2a14f1",
+    "A-PUI.kicad_sch": "a0f9d0b91053cb9ccb93ec049cbaabe7e1847da9e01912077cec483b23952c38",
+    "carrier_control.kicad_sch": "543099b0cfdcb40cb68c83d037c822970fa0e22ed77cea181146d3e002142fc7",
+    "PDM-mic.kicad_pcb": "a189c65942e6f96d53765f66990c2adc109ab0f50ccc99686f24f38e29dd36d9",
+    "A-EM272.kicad_pcb": "b900580ba4c0e3af8adeb0a3d0d48690b156547e84b974082618bd16eccb2c08",
+    "carrier_analog.kicad_sch": "e5fd2c0623c66b3d4000de2cc2a2a1a8ce1d21979b3b5a25479990e034b3f644",
+    "PDM-mic.kicad_prl": "c60aede574a30ef0161351b33f78f9dca6bfb3efbf281fa0f93383aae14fa6de",
+    "PWR12.kicad_sch": "6d9e5b55af1d71e15d0b875657090be9c6cab1ed098a548b02a34e215406f6cd",
+    "carrier_sd_bus.kicad_sch": "39c6012f306c6221e80986c7b657171636ce320d380a3d6a73919030c34b0071",
+    "carrier.kicad_pcb": "0a9ff303557a42370b1669593d1c8f1032d23bbb6758eef99e312534ca9079a6",
+    "A-EM272.kicad_prl": "7e3de529b67d1f3dd9fe0c34ba15ab55888937b8867d2c8ca261ff1873d7c6f0",
+    "PWR12.kicad_pro": "08c3877e71cf99905278f72029619b27fa351cf21fa9d0238b75e42cf899ad97",
+    "A-CMC.kicad_pcb": "4b737a86c7e38e03894ee865d8c43207db4ce85be4029ccd0482264a33c11e18",
+    "sym-lib-table": "56992a303fb11dbba7730e43eb8005950dd9802f1518c32cc2302825cfb77795",
+    "carrier_pdm_receiver.kicad_sch": "ef2fa937d6e6fb34e7048cc0b48f6e8c2a4663d2f5bae722768a1140d173bdda",
+    "A-CMC.kicad_prl": "5c5b2fe26eb55865e579f31e2e345d6887317117684c05a5b6d3eddf7837a7e5",
+    "A-PUI.kicad_pro": "6e9e3e43c60e2b75c98621d0bb1a8afd2c43517ccf757cbee2a189a8ba412ea0",
+    "BOM-candidate/A-PUI-BOM.csv": "859ada44f8ac21afc996d50cccb78c4ddb968576913a9b1a3d8ae03207418ec7",
+    "BOM-candidate/A-PUI-CPL.csv": "e5f41f4c6cd75eac2054ad0c3cfa8b2c3646191f94911d8b20905c2cb2fd3205",
+    "BOM-candidate/A-CMC-CPL.csv": "e5f41f4c6cd75eac2054ad0c3cfa8b2c3646191f94911d8b20905c2cb2fd3205",
+    "BOM-candidate/A-CMC-BOM.csv": "8384f9f62707e35c66b52f3499daf5fe5f8e2b5e9e47bad007873d76c9115fa7",
+    "BOM-candidate/A-EM272-BOM.csv": "fab858c0673dee73a802bbe14786ad9cf5f12ce2fbc0588b423cd353fb1a5eef",
+    "BOM-candidate/PDM-mic-CPL.csv": "ce977146a269756cf006836f400cb16de1401629d98f204241d3868af836544d",
+    "BOM-candidate/PWR12-CPL.csv": "c0e79cd571f4bf81c852e99081c976c0da5034e51b8e29b5c230e3b3a88ef3ac",
+    "BOM-candidate/A-EM272-CPL.csv": "8f9219aba4b954f3612c38daaa7c9dd111152b3f48cd4eddb173462863c85823",
+    "BOM-candidate/PDM-mic-BOM.csv": "de8b3096add0e585a1892d5a358e5ee1f71e5e24f5fd3fbc62851377fb3c1aff",
+    "BOM-candidate/PWR12-BOM.csv": "6b2b47a93f39baa5a7cc951a3bd0f33d9d138639fe3ea0b73ad3c7880141d1e6",
+    "BOM-candidate/carrier-BOM.csv": "d0deaf8b2c8286719ec73e147f15ad4b11aedd12d9d7406f7ec81eb4938a9b66",
+    "BOM-candidate/carrier-CPL.csv": "53bab369e80236c123c35de0b5e9a280979b3c3801984ae203b1c60f14ef0d2a",
+    "ChirpArray.pretty/L_TDK_SPM5030T.kicad_mod": "6704af0137500d54d0e65af9ca261c89852917deacd32b670653a5bde437781f",
+    "ChirpArray.pretty/D_ST_SMB_Flat.kicad_mod": "884cddc73452db8396d6d76a22bcaa112517e82bbda93e7ba9af83768d9e4525",
+    "ChirpArray.pretty/L_Coilcraft_XFL3010.kicad_mod": "ef965c0ede0fa8c564356104deed65d69429d43b16564f7d1df2b49d360f7073",
+    "ChirpArray.pretty/SWD_Pogo_2x03_P2.54mm.kicad_mod": "58fa7853acf6f6ea8fd43b06cff8743a51903b9da53c2292be28e7e86dfc42df",
+    "ChirpArray.pretty/Harwin_M50-3600542.kicad_mod": "8d3ce3d07930076e5b372e289433e5188fa707ce54c578c91fe0a0eeddecfe62",
+    "ChirpArray.pretty/L_Cjiang_FXL0530.kicad_mod": "bfb5f5e84f4645da97fe99d303b6a7a37343f607ee666efa142fd3f552bcd482",
+    "ChirpArray.pretty/E73_2G4M04S1B_Study.kicad_mod": "4ba726c0c9b4ba709d61fbcc2cadc79c5950dc5a751eb8da206e4385c188fbf8",
+    "ChirpArray.pretty/TI_DCK0006A.kicad_mod": "f0c54cf059b9d0727839da3c4b648996a9619f1c7718afaac3a7eea0640b943b",
+    "ChirpArray.pretty/L_Murata_DFE201612E.kicad_mod": "5fb46d460c61463281f1acd7e84e51470e57e208be67894343460e858d973a5e",
+    "ChirpArray.pretty/Raytac_MDBT42Q_RevA.kicad_mod": "3aed3ee2ca1a86f40fcb0ef9efcc8c898b7dccf1645e3a5bc4374a0d3bc901a2",
+    "ChirpArray.pretty/IM73D122V01.kicad_mod": "d040061ce830d3e2c449514e71ef70504b73f32b6b6c7594b86717c892aeedde",
+    "ChirpArray.pretty/TI_DCT0008A.kicad_mod": "22ecc35683e5485e2b0e96c04f139907ffd0ca061c235ecc8963728a80e012e7",
+    "ChirpArray.pretty/L_TDK_VLS3015CX.kicad_mod": "010bf1ffc7bff9b39d04d2869606f962f80344a89bd7c159ad872bc6ce6bbfcd",
+    "ChirpArray.pretty/ECM_Lead_Wire_Pads.kicad_mod": "2ef55000ace99c97d681fd2b0e0c28bab51759e832cf6ed1cedbd683ecc51c52",
+    "reports/change-record.json": "b7cab3607a1059f45153dd808ecd7627bb2d9664491977c03b8a84e10e3c3903",
+    "reports/A-PUI-positions.csv": "42f50f5017d1a5fdd69d7ef84304a6cef61bb1a24e0c9c455d4d3b298fe2eefa",
+    "reports/gain-sdk-audit.json": "59bad6ef72d6b23913a9c1225c10a275fda29a6db56642ed0cfe64511176b382",
+    "reports/carrier-drc.json": "e3d4ce6b72a75d39bd06769fc5c5256ca276c28f7b7071a7aa05d2d1b4be0673",
+    "reports/assembly-delta.json": "c4b0eed27d9634bbc627f64e81cd0d563a20c0df7733daaa98d3762a4663354d",
+    "reports/noise-study.json": "585c19043ed9c67d206ae90bf35171dcc0967c324a03dd8c00e4b240dab33cd5",
+    "reports/A-PUI-erc.json": "a578b24575f68d05bc5bf8b93c1a569299b28901de719bc11975578e4412b362",
+    "reports/A-CMC-erc.json": "f28ba255cc307ef507a55b143ce1cff6ea25c759ab6c75649695113086fec765",
+    "reports/carrier.xml": "ebb72f69883f7a766dc5150f93ac188c0e58fc3f99c11f0b28b6b4e5aaf70275",
+    "reports/PDM-mic-erc.json": "780d2a2d3d9f1d21586cbad925e5792e663bd7d80c1270ef33473a97b1a1c51f",
+    "reports/A-EM272-erc.json": "446c5114ab1ab4d7667b3f35437a8de806d5a773ebf76be06167bbe53bf63266",
+    "reports/PWR12-drc.json": "4b32d655e5d50168d6f4cd6278322c431f3b0264c69f8007036b8a0a71be6fda",
+    "reports/A-EM272-positions.csv": "3ab32f8cb252a50f9c81150c85a58aaab8a65b9879b6dda7273d16b8134594f4",
+    "reports/public-copper-checks.json": "f90933fadf5e2a36ec82d052048b96663ee44c8168eb0747e506ed9d8bdf49c6",
+    "reports/PDM-mic.xml": "9f130f44755defe877bf3d02f57378812e4502e45609fdd3a0573d8f381f66df",
+    "reports/sequence-study.json": "9ebf46ced44fc09794ac62201761dd5148c52c7f50db16bf8e06fd49a1647118",
+    "reports/A-CMC-positions.csv": "7e7f15fff4afe26b3f29f10810df5bd645bb6a671ac6830d6afb053a75797a5a",
+    "reports/carrier-erc.json": "f4a4224987e79eef31ac7d8589de4c0b91108f1c3fecdf525dfe08b75b81eacd",
+    "reports/PDM-mic-positions.csv": "14f2ba203575b35b2945b855edcf7bb0f8865703a49602a4a0e989bacca39f17",
+    "reports/A-CMC-drc.json": "81f94e3df260ee452ff22ba86bbe4b840c472056baba8fe85395c02d69ea1ab8",
+    "reports/shutdown-control-study.json": "09bedcc52b8a7353049d8aa6a03e8aebfbefe08d01e7f48cd1f36574dff6925d",
+    "reports/A-EM272.xml": "bc9ef9dbbac8f45b1bf982f34fc6f71d6c7c251d0fe9989ee07cd98660a705d5",
+    "reports/A-PUI-drc.json": "e7ad4682d4ab04f1a8ecdec3cdea610d90f3764dbcae069ac1dcf0d157d9dc75",
+    "reports/carrier-positions.csv": "7af4cf946ec5eb46642583538adea4e566f100ca357076a9f9417ff84ead962a",
+    "reports/PWR12.xml": "7da5a2b7bb095cf1e31f3754e5c382ae54f919794ae6387eae51a22d3dafba8c",
+    "reports/PWR12-positions.csv": "8bb8d89a9766003b5a852f3e02897ad9479f5a18484974024bacc9883c4a4f0f",
+    "reports/A-PUI.xml": "a6f1c7321360c7b9f0acb82e8102f6c92a32787f3f6d935db6b673072c964940",
+    "reports/PWR12-erc.json": "e70c15019930a121811a49fd656e88a30668f3909483375e26b1f919f7cd8684",
+    "reports/A-EM272-drc.json": "aecf1f6436ba42a41a3a381776607bbbdeafbd14975f00676b5dea6b33da863e",
+    "reports/cost-impact.json": "3e1aa2409f08de2623ddec88bb7a838497393bc62f110428d7eed001ba66d59d",
+    "reports/PDM-mic-drc.json": "d81bc977652347d35b39e5787b9f975bcbcfbc946194e5e6d5f76826551197b1",
+    "reports/A-CMC.xml": "157364e9addb50af59320c82ad0feb4b99ad827daa89b317e21a8a522b6d86f3",
+    "reports/pdm-load-budget.json": "f11dedbc30bd0a6bb5149f6bcab352fad68801b3c98b78aea4c5edecb53ab1d9",
+    "reports/low-loss-cad-checks.json": "d2b3e60b7a6b43be712b8c78730da123ba678908b0c9fd65fce3954ebf439800"
+  },
+  "changed_pins": [
+    [
+      "carrier",
+      "J1",
+      "73",
+      "NC_J1_73",
+      "AN_LDO_EN_REQ"
+    ],
+    [
+      "carrier",
+      "JA1",
+      "3",
+      "GND",
+      "AN_LDO_EN"
+    ],
+    [
+      "carrier",
+      "JA2",
+      "3",
+      "GND",
+      "AN_LDO_EN"
+    ],
+    [
+      "carrier",
+      "JA3",
+      "3",
+      "GND",
+      "AN_LDO_EN"
+    ],
+    [
+      "carrier",
+      "JA4",
+      "3",
+      "GND",
+      "AN_LDO_EN"
+    ],
+    [
+      "A-PUI",
+      "JA0",
+      "3",
+      "GND",
+      "AN_LDO_EN"
+    ],
+    [
+      "A-PUI",
+      "UA2",
+      "3",
+      "5V_AN",
+      "AN_LDO_EN"
+    ],
+    [
+      "A-PUI",
+      "UA1",
+      "3",
+      "AMP_IN",
+      "AMP_IN_LIMIT"
+    ],
+    [
+      "A-PUI",
+      "UA3",
+      "3",
+      "5V_AN",
+      "AN_LDO_EN"
+    ],
+    [
+      "A-CMC",
+      "JA0",
+      "3",
+      "GND",
+      "AN_LDO_EN"
+    ],
+    [
+      "A-CMC",
+      "UA2",
+      "3",
+      "5V_AN",
+      "AN_LDO_EN"
+    ],
+    [
+      "A-CMC",
+      "UA1",
+      "3",
+      "AMP_IN",
+      "AMP_IN_LIMIT"
+    ],
+    [
+      "A-CMC",
+      "UA3",
+      "3",
+      "5V_AN",
+      "AN_LDO_EN"
+    ],
+    [
+      "A-EM272",
+      "JA0",
+      "3",
+      "GND",
+      "AN_LDO_EN"
+    ],
+    [
+      "A-EM272",
+      "UA2",
+      "3",
+      "5V_AN",
+      "AN_LDO_EN"
+    ],
+    [
+      "A-EM272",
+      "UA1",
+      "3",
+      "AMP_IN",
+      "AMP_IN_LIMIT"
+    ]
+  ],
+  "removed_track_uuids": {
+    "carrier": [
+      "99649ec7-cc74-44e0-86ca-39afd2cee055",
+      "aeaf5b9e-ec7e-4151-8460-fe39cc9f423b",
+      "b5c6458e-57c0-4d5a-ac4c-01fec9920c4d",
+      "bc384c06-e14c-42f3-902a-04c2cc6d2429",
+      "d292159f-8983-4828-9191-c2829f8f5ca5"
+    ],
+    "A-PUI": [
+      "32f56cae-4831-48f3-b052-cf7da03340e1",
+      "4d03cc67-171a-4587-a888-d9c1cf339ea4",
+      "16baad68-9f8e-47db-8f2d-173f4b11d16c",
+      "25e53463-2d25-43ff-bc60-b5819cb31506",
+      "3e971a97-a35a-4bce-a457-fc53ed8f0731",
+      "5de7373b-99d9-4856-bbb7-14e22d049faa",
+      "772f7d9b-8bd8-4844-993f-5e8c73f981cc",
+      "79d916a4-5730-423d-84d4-69cfd12c94a2",
+      "b0bea44b-7972-420b-b313-3474495fb2d7"
+    ],
+    "A-CMC": [
+      "8bf603f4-0f95-4872-8cf6-43445be4857f",
+      "14ec28f8-9964-4690-a7c3-4eb333380cc2",
+      "2626f60f-e811-498f-99a5-8084853cda38",
+      "56c7f1c5-050d-4fe1-b0b2-1e849ab5a064",
+      "9085bb32-695b-41bc-a44e-d74a340a6905",
+      "bcd06853-bdfc-49bb-a2b5-6e13b0d810d6",
+      "fe67bfbf-6f7a-453b-ac00-693e51ec4f1f",
+      "5ab35b43-91a7-4860-bb35-4d8a242451d7",
+      "8af33340-108f-4651-91a0-e8b51399861b"
+    ],
+    "A-EM272": [
+      "066cf0c0-82c0-4b52-8cc9-76fc5a3e20fa",
+      "7df41936-77cc-4ade-9a4b-2a1100c1115e",
+      "8cb93b71-e793-46a5-8300-8e8410963315",
+      "daae5624-7d8d-4d54-badc-3093c0bfdbf8",
+      "d0e233c4-0595-47ab-8455-21cc07369689",
+      "ed2f3998-38f6-4472-b6aa-d74cd8650a0d",
+      "4533f043-50c2-4f52-b308-5dc99b55faf0"
+    ]
+  },
+  "new_parts": [
+    {
+      "board": "carrier",
+      "reference": "R26",
+      "value": "1k"
+    },
+    {
+      "board": "carrier",
+      "reference": "R27",
+      "value": "100k"
+    },
+    {
+      "board": "A-PUI",
+      "reference": "R8",
+      "value": "1k"
+    },
+    {
+      "board": "A-CMC",
+      "reference": "R8",
+      "value": "1k"
+    },
+    {
+      "board": "A-EM272",
+      "reference": "R8",
+      "value": "1k"
+    }
+  ],
+  "pending": [
+    "Native schematic/PCB checks and routing",
+    "GPIO/EN loading",
+    "Complete normal shutdown timing model",
+    "OPA transient/noise budget",
+    "Updated manufacturing outputs and review manifest"
+  ],
+  "DRC_guided_initial_copper_removal": {
+    "carrier": [
+      "1f2170f3-f7af-4ebc-bbc6-9b8c24ba80ae",
+      "4b4c29a5-f73f-4118-a8f7-8dfb1bcc53f8",
+      "707a7291-4c2d-4290-a075-5086bb18f411",
+      "721e2f8f-e2ae-46f1-94a8-cc585ca97706",
+      "b30a7878-6f05-4817-853c-00b1b8730839"
+    ],
+    "A-PUI": [
+      "19c5cc13-f1ba-4479-9250-b3464966c504",
+      "3dcbd73a-b75c-4226-b777-4dd7d9219432",
+      "b222e975-b026-4aad-b3c3-052771f9645c",
+      "0038be18-f0c0-4f39-a9eb-74f2fc262a91",
+      "2e0ce9ad-a5ca-4757-8ec7-b445c9e6301f",
+      "41b7efef-81be-436d-92eb-37390e6cfd82",
+      "52d39ef0-0972-4551-96cd-9050b646910c",
+      "6f591ab9-7d3c-45f3-84c2-096fdd6ccbe9",
+      "9cf8d3a2-f63d-42db-aa09-f8bc0d974cd6",
+      "bcd90b97-9132-41da-8169-bddb5e5f91f1",
+      "e69652ad-d69a-40cc-8911-07f47e32f5a2",
+      "faad0427-6b89-433c-94b8-1d5e2668fd60",
+      "0d91e328-0bb9-4ec4-a4c0-fcde74148816",
+      "a1172974-7c73-48d3-a3ee-f873e75e0b7c"
+    ],
+    "A-CMC": [
+      "afb3709c-04c5-49c4-95a0-0826f59dab78",
+      "fd109b57-c899-426a-b066-f1a7bb86622a",
+      "61870f10-a249-48e6-8daf-00adb561fb36",
+      "65499974-a8c7-4b37-bcea-f9c685822d32",
+      "6d2acdb0-79b6-4cf0-afb0-5b182872a331",
+      "6d33aa3b-60ef-418a-acbc-17f91777c0eb",
+      "78e26021-fb45-4c00-bcaa-e437bb4a7145",
+      "8dcfd2d5-1713-495b-88ea-c27b84c10fce",
+      "915e18bd-7548-4c26-a002-1f317bed2383",
+      "a6d505cd-176c-4f37-a0b6-26aa17ebeb97",
+      "ba6d3713-fb17-42fc-80bf-f5a673dd74f9",
+      "cb517f8c-c2c2-42d3-8565-af94b698b05e",
+      "1feee9c7-4921-4906-a088-a49fcea81f9b",
+      "af127757-c510-444e-a0b9-006f0765fc8e",
+      "af9816a8-2750-42f9-9e33-19d05d596147",
+      "ae2193cd-d762-446a-97f1-5abbf892755c",
+      "2a932609-eee7-4e85-85b5-4f5c3e1bd9f7",
+      "03c640c4-a769-4ed3-a1c3-653af3f3e34a"
+    ],
+    "A-EM272": [
+      "07f133ed-8502-407a-8e5f-b5fddd819478",
+      "52f047a6-769c-47a9-9ca3-c273494d633e",
+      "b0296852-2be1-47e3-9b3d-3ee2c8e99812",
+      "b9ab536d-9c0c-4f9d-926c-ed1e41e9dfeb",
+      "cc3b31a1-c9b2-4241-b1aa-292f2d91b465",
+      "d07d0994-de25-422a-8721-05933cc2ba49",
+      "ea941f5e-363c-4b58-9479-3b23ab5804b4",
+      "78b47563-518b-4d75-aad5-fca6e240b7fb",
+      "85954114-39a5-48d7-8589-2de7549d695c",
+      "aca86462-5542-441b-84fc-855b8909fc0a",
+      "acfd8209-57c3-41b2-9ce6-85438e24db86",
+      "419a7476-ae3a-4c58-ba75-433e22d1ca77",
+      "87d4eb0f-c9b3-4961-9251-672f4de46a67",
+      "b16f15c1-5a6d-4519-bcc7-a163b048d5ad",
+      "a5eb0d3b-b675-4d1a-8cf1-1d24682fa14f"
+    ]
+  },
+  "new_resistor_positions_mm": {
+    "carrier/R26": [
+      93,
+      31
+    ],
+    "carrier/R27": [
+      93,
+      35
+    ],
+    "A-PUI/R8": [
+      11,
+      11.5
+    ],
+    "A-CMC/R8": [
+      11,
+      11.5
+    ],
+    "A-EM272/R8": [
+      11,
+      11.5
+    ]
+  },
+  "buffer_revision": "A19 uses U25=AUP126; R27 moved to GPIO input",
+  "buffered_control_removed_tracks": [
+    "1cb82ccc-0b27-43fd-ac88-ee4c16b5ae0d",
+    "508b7df9-b161-41be-bd7c-5bc5d7790f06",
+    "5d7af355-b591-4e92-8906-77c6c1935279",
+    "5fe2fdf5-02be-4a48-941b-07ae494ad2d0",
+    "9c1504a4-5616-41cc-83f0-f0e5c2ec187c",
+    "d7aa7314-0ada-4cde-82b3-fd0358469fc6",
+    "407d89d0-c396-4835-9516-071d0add7ac6",
+    "4e03d508-e299-4757-9423-a925361de7e5",
+    "663424b1-5c60-4300-b8ad-8d0d5de7dfe0",
+    "6b89cdc0-0e91-4cd5-9a1b-2ac83a848b89",
+    "7428d1ad-b473-404d-9a16-469b8719629f",
+    "1545691a-db03-47e6-9a54-589fd691c4a8",
+    "406d8df9-d952-4903-b412-1a7d075fa780",
+    "456c648b-5cda-4fbd-a6da-e0fbf86b205f",
+    "74ce0d4b-5dca-444e-8cd1-5465a7b52f8a",
+    "17959692-f11e-42db-8f1f-b92efb37665a",
+    "1fbd2a2c-b322-487d-afce-7ea5477bef85",
+    "30a7ed8d-d53d-4bcd-9c23-fe97482562d0",
+    "3793b178-a62e-4bc8-ab04-5f69f650f2a9",
+    "53e19aac-92df-411c-b5d4-5e88ab5b9a48",
+    "728fb589-2878-4af4-8788-4bcb6ab0f4db",
+    "7418078d-42ea-4d50-9946-68b48abbcea4",
+    "895a6675-d24e-4f90-9351-f011619e803b",
+    "b27eb06b-80f9-49a1-aa60-42df084f4dd4",
+    "cb9cb578-f760-44f4-8ae3-44f4242afe07",
+    "d0345b99-c50f-4a10-80bc-385c4479319d",
+    "eb73ed2a-2777-49f7-81e0-9488f20a06a6",
+    "fc9f765f-e9e0-4bee-94ef-58717955c865",
+    "4d98e7f3-d51e-4177-8389-161906206606",
+    "7e6bbf1c-5b22-463f-b701-f6f8af9b6a7f",
+    "801a874f-9d5a-446d-9ab7-590fefd09300",
+    "99878a78-de01-4089-9fc8-e83ac1862b33",
+    "a1cb8993-1810-4377-b19c-90eef7c1699a",
+    "ad81b740-b447-4051-932e-750ecc88a383",
+    "cef7e082-1d27-459f-8131-df2e0dcd5dd1",
+    "d9a0abfd-cc0e-49a3-90e4-88d16df682bf",
+    "db2c4310-52c2-496e-acd8-64fe436acd96",
+    "55e0272b-7240-4469-985c-dfa5114fafc9",
+    "67b3cbaf-963f-43a3-982e-db1fd4b911ed",
+    "a1d5c794-1db6-4128-b82d-88118bafdc00",
+    "e1666dc4-1f15-450b-9224-93357e13c9d6",
+    "f400df74-1ad2-4131-9cf0-ed6c383e143a",
+    "22f79356-a71a-4c3c-ad09-d83a91b902e3",
+    "2763c6d2-cbfe-4418-b76b-2371a48863ab",
+    "3dce03d2-57a6-4246-a629-00a291ab2875",
+    "6f1d98fe-629f-4200-9ca0-e40352aa81ee",
+    "ed70f586-67c7-4b67-8728-b31bb585f035"
+  ],
+  "added_parts_relative_A18": {
+    "carrier": [
+      "R26",
+      "R27",
+      "U25",
+      "C32"
+    ],
+    "A-PUI": [
+      "R8",
+      "R9"
+    ],
+    "A-CMC": [
+      "R8",
+      "R9"
+    ],
+    "A-EM272": [
+      "R8",
+      "UA3",
+      "C3"
+    ]
+  },
+  "buffer_positions_mm": {
+    "U25": [
+      88,
+      31
+    ],
+    "C32": [
+      88,
+      27
+    ]
+  },
+  "microphone_bias_discharge": "R9=10k BIAS_FILTER-to-GND on each analog daughter",
+  "route_evidence_sha256": {
+    "candidate-checks.json": "077226c7c8fb8cc486bdb57e7e9338b6374bc797346d0558c0ed97ba256cd014",
+    "public-copper-checks.json": "66195720ab9bd93e5a38879879318535577570366fac2a0554860dbd0371aa0f",
+    "assembly-delta.json": "dadf11f5258c2349fc0c212035aaac340b1be5a03644df2433ccfdebc3a4c73a"
+  },
+  "EM272_bias_decision": "UA3=TPS22918DBVR cuts microphone bias when AN_LDO_EN goes LOW; QOD direct to VOUT",
+  "EM272_removed_track_uuids": [
+    "53799abe-7e37-4ca3-8444-9f19dfa763f4"
+  ]
+}

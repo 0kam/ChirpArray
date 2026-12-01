@@ -1,0 +1,51 @@
+{
+  "status": "MANUFACTURER_TYPICAL_CURVE_NOT_MINIMUM_GUARANTEE",
+  "source": "https://product.samsungsem.com/mlcc/CL31B106KBHNNN.do",
+  "retrieved_date": "2026-09-20",
+  "source_html_sha256": "104abb9f39da5280901cc331931e2023b3cd524fce5f86ae0d99e6667f8cbbbc",
+  "part": "CL31B106KBHNNN",
+  "nominal_uF": 10,
+  "conditions": {
+    "temperature_C": 25,
+    "frequency_Hz": 1000,
+    "AC_test_V": 1
+  },
+  "samples": [
+    {
+      "DC_V": 5,
+      "delta_percent": -14.951864294108313,
+      "typical_uF": 8.50481357058917
+    },
+    {
+      "DC_V": 6,
+      "delta_percent": -21.919912946967983,
+      "typical_uF": 7.808008705303202
+    },
+    {
+      "DC_V": 7.495255919887781,
+      "delta_percent": -31.759053582817504,
+      "typical_uF": 6.824094641718251
+    },
+    {
+      "DC_V": 8.1405,
+      "delta_percent": -35.685352328950394,
+      "typical_uF": 6.431464767104961
+    },
+    {
+      "DC_V": 9,
+      "delta_percent": -41.13483724854194,
+      "typical_uF": 5.886516275145805
+    },
+    {
+      "DC_V": 12,
+      "delta_percent": -53.53630275024237,
+      "typical_uF": 4.646369724975763
+    },
+    {
+      "DC_V": 16,
+      "delta_percent": -66.11632103132669,
+      "typical_uF": 3.3883678968673303
+    }
+  ],
+  "limitation": "Typical 25 C reference curve only. Not a guaranteed tolerance/temperature/aging envelope; energy integration must use C(V)."
+}

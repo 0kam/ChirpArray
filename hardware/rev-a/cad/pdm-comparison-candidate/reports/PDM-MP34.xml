@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/okamoto/NIES/Ecoacoustics/ChirpArray/hardware/rev-a/cad/pdm-comparison-candidate/PDM-MP34.kicad_sch</source>
+    <date>2026-09-24T20:37:14</date>
+    <tool>Eeschema 10.0.5</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>MP34DT06J comparison microphone</title>
+        <company/>
+        <rev>A17-MP34-EVAL</rev>
+        <date>2026-09-24</date>
+        <source>PDM-MP34.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="CD1">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL10B105KP8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10B105KP8NNNC"/>
+      <property name="Sheetname" value="PDM-MP34"/>
+      <property name="Sheetfile" value="PDM-MP34.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a3917583-a95e-5e7b-bf7e-bc0ab3c0e1c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CD2">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL10B104KB8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10B104KB8NNNC"/>
+      <property name="Sheetname" value="PDM-MP34"/>
+      <property name="Sheetfile" value="PDM-MP34.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>85b4212c-b1e0-58ea-a215-478b6f7437ec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JD0">
+      <value>Cable to carrier JD1..8</value>
+      <footprint>Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical</footprint>
+      <datasheet>https://www.jst-mfg.com/product/pdf/eng/eGH.pdf</datasheet>
+      <fields>
+        <field name="MPN">BM06B-GHS-TBT(LF)(SN)</field>
+        <field name="Footprint">Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/eGH.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="GH6" description=""/>
+      <property name="MPN" value="BM06B-GHS-TBT(LF)(SN)"/>
+      <property name="Sheetname" value="PDM-MP34"/>
+      <property name="Sheetfile" value="PDM-MP34.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77d865f3-8eb0-51e0-9f20-fa2f48b9ca5b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="MP"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RD0">
+      <value>100</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/C22775</datasheet>
+      <fields>
+        <field name="MPN">0603WAF1000T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/C22775</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="0603WAF1000T5E"/>
+      <property name="Sheetname" value="PDM-MP34"/>
+      <property name="Sheetfile" value="PDM-MP34.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fce2b341-a763-5106-8700-572d31fb8930</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UD1">
+      <value>MP34DT06JTR</value>
+      <footprint>ChirpArray:MP34DT06J_ST_Fig12</footprint>
+      <datasheet>https://www.st.com/resource/en/datasheet/mp34dt06j.pdf</datasheet>
+      <fields>
+        <field name="MPN">MP34DT06JTR</field>
+        <field name="Footprint">ChirpArray:MP34DT06J_ST_Fig12</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/mp34dt06j.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="MP34DT06J" description=""/>
+      <property name="MPN" value="MP34DT06JTR"/>
+      <property name="Sheetname" value="PDM-MP34"/>
+      <property name="Sheetfile" value="PDM-MP34.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4636146e-686d-51d5-97e0-a7fea139b407</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="ChirpArray" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="GH6">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">GH6</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="CLK" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="DATA" type="passive"/>
+        <pin num="6" name="LR" type="passive"/>
+        <pin num="MP" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="MP34DT06J">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MP34DT06J</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="LR" type="input"/>
+        <pin num="3" name="CLK" type="input"/>
+        <pin num="4" name="DOUT" type="tri_state"/>
+        <pin num="5" name="GND_RING" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="ChirpArray">
+      <uri>${KIPRJMOD}/ChirpArray.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/1V8_PDM" class="Default">
+      <node ref="CD1" pin="1" pintype="passive"/>
+      <node ref="CD2" pin="1" pintype="passive"/>
+      <node ref="JD0" pin="1" pinfunction="VDD_1" pintype="passive"/>
+      <node ref="UD1" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+    </net>
+    <net code="2" name="/GND" class="Default">
+      <node ref="CD1" pin="2" pintype="passive"/>
+      <node ref="CD2" pin="2" pintype="passive"/>
+      <node ref="JD0" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="JD0" pin="4" pinfunction="GND_4" pintype="passive"/>
+      <node ref="JD0" pin="MP" pinfunction="SHIELD_MP" pintype="passive"/>
+      <node ref="UD1" pin="5" pinfunction="GND_RING_5" pintype="power_in"/>
+    </net>
+    <net code="3" name="/LR_SEL" class="Default">
+      <node ref="JD0" pin="6" pinfunction="LR_6" pintype="passive"/>
+      <node ref="UD1" pin="2" pinfunction="LR_2" pintype="input"/>
+    </net>
+    <net code="4" name="/MIC_DATA" class="Default">
+      <node ref="RD0" pin="1" pintype="passive"/>
+      <node ref="UD1" pin="4" pinfunction="DOUT_4" pintype="tri_state"/>
+    </net>
+    <net code="5" name="/PDM_CLK" class="Default">
+      <node ref="JD0" pin="3" pinfunction="CLK_3" pintype="passive"/>
+      <node ref="UD1" pin="3" pinfunction="CLK_3" pintype="input"/>
+    </net>
+    <net code="6" name="/PDM_DATA" class="Default">
+      <node ref="JD0" pin="5" pinfunction="DATA_5" pintype="passive"/>
+      <node ref="RD0" pin="2" pintype="passive"/>
+    </net>
+  </nets>
+</export>

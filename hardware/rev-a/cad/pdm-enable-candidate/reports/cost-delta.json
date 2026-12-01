@@ -1,0 +1,46 @@
+{
+  "revision": "A20-PDM-ENABLE",
+  "quote_updated": false,
+  "boards": {
+    "carrier": {
+      "placements_before": 143,
+      "placements_after": 146,
+      "added_refs": [
+        "C33",
+        "R28",
+        "U26"
+      ],
+      "new_part_types": 0
+    },
+    "PWR12": {
+      "placements_before": 52,
+      "placements_after": 52,
+      "added_refs": [],
+      "new_part_types": 0
+    },
+    "PDM-mic": {
+      "placements_before": 4,
+      "placements_after": 4,
+      "added_refs": [],
+      "new_part_types": 0
+    },
+    "A-PUI": {
+      "placements_before": 22,
+      "placements_after": 22,
+      "added_refs": [],
+      "new_part_types": 0
+    },
+    "A-CMC": {
+      "placements_before": 22,
+      "placements_after": 22,
+      "added_refs": [],
+      "new_part_types": 0
+    },
+    "A-EM272": {
+      "placements_before": 20,
+      "placements_after": 20,
+      "added_refs": [],
+      "new_part_types": 0
+    }
+  }
+}

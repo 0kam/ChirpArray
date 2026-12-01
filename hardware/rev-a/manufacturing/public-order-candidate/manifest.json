@@ -1,0 +1,101 @@
+{
+  "revision": "A13-public-order-candidate",
+  "order_ready": false,
+  "stock_allocated": false,
+  "order_placed": false,
+  "hardware_tested": false,
+  "pending": [
+    "Final placement review and manufacturing-process confirmation",
+    "Audio-DVDD shutdown and analog negative-transient protection closure",
+    "PDM clock duty-cycle and logic/timing margin closure",
+    "Final delivery-address shipping and tax (JPY approval budget prepared)",
+    "BLE supplied variant/certification documentation review",
+    "Firmware and initial programming procedure"
+  ],
+  "boards": {
+    "carrier": {
+      "size_mm": [
+        90,
+        94
+      ],
+      "layers": 4,
+      "placements": 128,
+      "unique_bom_rows": 44,
+      "ids_missing": [],
+      "pcb_sha256": "699965d3b68f13a26297be1e4e92de1b567a04c759312c351fba17f87390a8c6",
+      "gerber_zip_sha256": "4e488616cb56abebc80856a85a409ceaec58c92936facc7b3f7ade81da74ea1e",
+      "bom_sha256": "8bc79cafdc49848dfa52a0b27440886fd65fb437046da065a8523e3ae1e9aee4",
+      "cpl_sha256": "5d47c5209a748619d3d8efdb821b1717796249e28a940833dc96d91fca523693"
+    },
+    "PWR12": {
+      "size_mm": [
+        50,
+        38
+      ],
+      "layers": 4,
+      "placements": 52,
+      "unique_bom_rows": 30,
+      "ids_missing": [],
+      "pcb_sha256": "0960c1c4d0e60809f5346bfb9bf7463658a4ed88e488491e89aaf4f87fc45b2b",
+      "gerber_zip_sha256": "6271c4d7e89970b1230c82446da7c67f6d119b42ae0726655ab0e49b9c128adb",
+      "bom_sha256": "17b3685a2718aeeb8e3e7f894f9b55a9921886e7322f6e7f9475d3b1d0c440e6",
+      "cpl_sha256": "c0e79cd571f4bf81c852e99081c976c0da5034e51b8e29b5c230e3b3a88ef3ac"
+    },
+    "PDM-mic": {
+      "size_mm": [
+        18,
+        18
+      ],
+      "layers": 2,
+      "placements": 4,
+      "unique_bom_rows": 4,
+      "ids_missing": [],
+      "pcb_sha256": "237be9e7c17c38e7988f0d9e6329d8038df95c976c9fb4849694ffd3427189b5",
+      "gerber_zip_sha256": "b8c1057e8e8550ea5085e20b223f22b338cb18de47bd12779d65be085bc37e95",
+      "bom_sha256": "a442b18648a7b7868e78ed35d53ebcf8ede257b53cb664ea05063547dcf85295",
+      "cpl_sha256": "ce977146a269756cf006836f400cb16de1401629d98f204241d3868af836544d"
+    },
+    "A-PUI": {
+      "size_mm": [
+        32,
+        24
+      ],
+      "layers": 2,
+      "placements": 20,
+      "unique_bom_rows": 12,
+      "ids_missing": [],
+      "pcb_sha256": "5366a895884ea03e1edd2bb5c772a41552e4d19c5fa7d1c16c4d775d1f0250f1",
+      "gerber_zip_sha256": "19248c4b5c7946746258ca7155b7329b288df851b9dbcdb4601df1dd933fd195",
+      "bom_sha256": "ec9fd4358fb19652243c618f6c21aa41f4b7fe8d4519613e89f96d3c765ef270",
+      "cpl_sha256": "e5f41f4c6cd75eac2054ad0c3cfa8b2c3646191f94911d8b20905c2cb2fd3205"
+    },
+    "A-CMC": {
+      "size_mm": [
+        32,
+        24
+      ],
+      "layers": 2,
+      "placements": 20,
+      "unique_bom_rows": 12,
+      "ids_missing": [],
+      "pcb_sha256": "faa89f72f0ad4bd85ee4d7248954103d24c94e243bf353a4b82dc29037867afe",
+      "gerber_zip_sha256": "6dc82ad7cefe07d7fef22bdacb108e870a4e48b3b456f843f6b1989a55fc75f4",
+      "bom_sha256": "ed040d174df6db7cbf43d7324955ff3c064f9463ceae8c9db801833ebe711189",
+      "cpl_sha256": "e5f41f4c6cd75eac2054ad0c3cfa8b2c3646191f94911d8b20905c2cb2fd3205"
+    },
+    "A-EM272": {
+      "size_mm": [
+        32,
+        24
+      ],
+      "layers": 2,
+      "placements": 17,
+      "unique_bom_rows": 11,
+      "ids_missing": [],
+      "pcb_sha256": "6afe62067a4d6891c5562c255b1beecdf346ac9687ab9f69e7333c01b5ee7389",
+      "gerber_zip_sha256": "669408ec88e702a9b9ac47c0a4ac7a15eac90508857e0537ce4000cf6ed8366b",
+      "bom_sha256": "6ab0472abdf63cd20709b5babbf561a92e64b52dd16dc8bc64b202e18ad2c69f",
+      "cpl_sha256": "8f9219aba4b954f3612c38daaa7c9dd111152b3f48cd4eddb173462863c85823"
+    }
+  }
+}

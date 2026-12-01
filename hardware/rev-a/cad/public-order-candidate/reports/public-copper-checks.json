@@ -1,0 +1,831 @@
+{
+  "revision": "A13-public-order-candidate",
+  "all_connected": true,
+  "order_ready": false,
+  "hardware_tested": false,
+  "boards": {
+    "carrier": {
+      "components": 129,
+      "electrical_pins": 608,
+      "pcb_sha256": "699965d3b68f13a26297be1e4e92de1b567a04c759312c351fba17f87390a8c6",
+      "tracks_and_vias": 2433,
+      "copper": {
+        "connected_physical_pads_per_net": {
+          "1V8_IO": 32,
+          "1V8_PDM": 19,
+          "1V8_SD": 11,
+          "3V3_AON": 18,
+          "3V3_SD": 8,
+          "5V_AN": 7,
+          "5V_EXT": 3,
+          "5V_SYS": 12,
+          "ACP_CLK_DMIC": 6,
+          "ACP_MICA": 2,
+          "ACP_MICB": 2,
+          "ACP_MICC": 2,
+          "ACP_MICD": 2,
+          "ANA_IN_1": 4,
+          "ANA_IN_2": 4,
+          "ANA_IN_3": 4,
+          "ANA_IN_4": 4,
+          "ANA_RC_1": 2,
+          "ANA_RC_2": 2,
+          "ANA_RC_3": 2,
+          "ANA_RC_4": 2,
+          "AN_PWR": 3,
+          "AON_POR_N": 2,
+          "AOUT_1": 2,
+          "AOUT_2": 2,
+          "AOUT_3": 2,
+          "AOUT_4": 2,
+          "BLE_DCC": 2,
+          "BLE_DEC4": 3,
+          "BLE_LC_MID": 2,
+          "BLE_LINK_EN": 3,
+          "BLE_RESET_N": 3,
+          "BLE_RUN_CLK": 3,
+          "BLE_RUN_DATA": 3,
+          "BLE_RX": 3,
+          "BLE_TX": 2,
+          "CD_RAW_N": 3,
+          "CT_AN": 2,
+          "CT_SD": 2,
+          "DISCHARGE_1V8": 2,
+          "DISCHARGE_5V": 2,
+          "GND": 169,
+          "INPUT_OK": 3,
+          "MAIN_OFF": 3,
+          "MAIN_RUN": 3,
+          "MIC_ARM_CLK": 2,
+          "MIC_INPUT_OK": 2,
+          "MIC_MODE": 3,
+          "MIC_PATH_EN_N": 4,
+          "MIC_POWER_ARMED": 2,
+          "MIC_SWITCH_EN_N": 3,
+          "PDM_CLK_1": 2,
+          "PDM_CLK_2": 2,
+          "PDM_CLK_3": 2,
+          "PDM_CLK_4": 2,
+          "PDM_CLK_5": 2,
+          "PDM_CLK_6": 2,
+          "PDM_CLK_7": 2,
+          "PDM_CLK_8": 2,
+          "PDM_DATA_A": 3,
+          "PDM_DATA_B": 3,
+          "PDM_DATA_C": 3,
+          "PDM_DATA_D": 3,
+          "PDM_PWR": 3,
+          "RTC_INT_N": 3,
+          "RTC_OSCI": 2,
+          "RTC_OSCO": 2,
+          "RTC_SCL": 3,
+          "RTC_SDA": 3,
+          "SD_A_CLK": 2,
+          "SD_A_CMD": 2,
+          "SD_A_DAT0": 2,
+          "SD_A_DAT1": 2,
+          "SD_A_DAT2": 2,
+          "SD_A_DAT3": 2,
+          "SD_A_PWR": 3,
+          "SD_CARD_CLK": 2,
+          "SD_CARD_CMD": 2,
+          "SD_CARD_DAT0": 2,
+          "SD_CARD_DAT1": 2,
+          "SD_CARD_DAT2": 2,
+          "SD_CARD_DAT3": 2,
+          "SD_CARD_PWR": 3,
+          "SD_CD_N": 3,
+          "SD_CLK": 2,
+          "SD_CMD": 2,
+          "SD_DAT0": 2,
+          "SD_DAT1": 2,
+          "SD_DAT2": 2,
+          "SD_DAT3": 2,
+          "SD_DETECT_EN": 3,
+          "SD_IO_EN_N": 4,
+          "SD_SW": 2,
+          "SD_VSET": 2,
+          "SPR_UART2_RX": 3,
+          "SPR_UART2_TX": 2,
+          "SWCLK": 2,
+          "SWDIO": 2,
+          "U12_CLK1": 3,
+          "U12_CLK2": 3,
+          "U13_CLK1": 3,
+          "U13_CLK2": 3
+        },
+        "scope": "Native copper connectivity only; no electrical or timing validation."
+      }
+    },
+    "PWR12": {
+      "components": 52,
+      "electrical_pins": 126,
+      "pcb_sha256": "0960c1c4d0e60809f5346bfb9bf7463658a4ed88e488491e89aaf4f87fc45b2b",
+      "tracks_and_vias": 351,
+      "copper": {
+        "connected_physical_pads_per_net": {
+          "/12V_BAT": 2,
+          "/3V3_AON": 9,
+          "/5V_EXT": 6,
+          "/BAT_FUSED": 2,
+          "/BST_5V": 2,
+          "/BST_AON": 2,
+          "/FB_5V": 3,
+          "/FB_AON": 4,
+          "/GND": 38,
+          "/INPUT_DIV_MID": 2,
+          "/INPUT_OK": 3,
+          "/INPUT_SENSE": 3,
+          "/INTVCC_AON": 2,
+          "/MAIN_RUN": 3,
+          "/PMOS_GATE": 3,
+          "/RT_AON": 2,
+          "/SS_5V": 2,
+          "/SS_AON": 2,
+          "/SW_5V": 3,
+          "/SW_AON": 3,
+          "/VIN_PROTECTED": 14,
+          "/VIN_RESERVE": 12
+        },
+        "scope": "Native copper connectivity only; no electrical or timing validation."
+      }
+    },
+    "PDM-mic": {
+      "components": 4,
+      "electrical_pins": 16,
+      "pcb_sha256": "237be9e7c17c38e7988f0d9e6329d8038df95c976c9fb4849694ffd3427189b5",
+      "tracks_and_vias": 38,
+      "copper": {
+        "connected_physical_pads_per_net": {
+          "/1V8_PDM": 3,
+          "/GND": 6,
+          "/LR_SEL": 2,
+          "/MIC_DATA": 2,
+          "/PDM_CLK": 2,
+          "/PDM_DATA": 2
+        },
+        "scope": "Native copper connectivity only; no electrical or timing validation."
+      }
+    },
+    "A-PUI": {
+      "components": 22,
+      "electrical_pins": 56,
+      "pcb_sha256": "5366a895884ea03e1edd2bb5c772a41552e4d19c5fa7d1c16c4d775d1f0250f1",
+      "tracks_and_vias": 305,
+      "copper": {
+        "connected_physical_pads_per_net": {
+          "/3V0_BIAS": 3,
+          "/3V3_AMP": 5,
+          "/5V_AN": 7,
+          "/AMP_FB": 4,
+          "/AMP_IN": 3,
+          "/AMP_OUT": 4,
+          "/AOUT": 2,
+          "/BIAS_FILTER": 3,
+          "/GND": 16,
+          "/MIC_PLUS": 3,
+          "/VREF": 5
+        },
+        "scope": "Native copper connectivity only; no electrical or timing validation."
+      }
+    },
+    "A-CMC": {
+      "components": 22,
+      "electrical_pins": 56,
+      "pcb_sha256": "faa89f72f0ad4bd85ee4d7248954103d24c94e243bf353a4b82dc29037867afe",
+      "tracks_and_vias": 290,
+      "copper": {
+        "connected_physical_pads_per_net": {
+          "/2V0_BIAS": 3,
+          "/3V3_AMP": 5,
+          "/5V_AN": 7,
+          "/AMP_FB": 4,
+          "/AMP_IN": 3,
+          "/AMP_OUT": 4,
+          "/AOUT": 2,
+          "/BIAS_FILTER": 3,
+          "/GND": 16,
+          "/MIC_PLUS": 3,
+          "/VREF": 5
+        },
+        "scope": "Native copper connectivity only; no electrical or timing validation."
+      }
+    },
+    "A-EM272": {
+      "components": 19,
+      "electrical_pins": 47,
+      "pcb_sha256": "6afe62067a4d6891c5562c255b1beecdf346ac9687ab9f69e7333c01b5ee7389",
+      "tracks_and_vias": 291,
+      "copper": {
+        "connected_physical_pads_per_net": {
+          "/3V3_AMP": 5,
+          "/5V_AN": 5,
+          "/AMP_FB": 4,
+          "/AMP_IN": 3,
+          "/AMP_OUT": 4,
+          "/AOUT": 2,
+          "/BIAS_FILTER": 3,
+          "/GND": 13,
+          "/MIC_PLUS": 3,
+          "/VREF": 5
+        },
+        "scope": "Native copper connectivity only; no electrical or timing validation."
+      }
+    }
+  },
+  "carrier_sd": {
+    "fully_connected_nets": {
+      "3V3_SD": [
+        "C13.1",
+        "C15.1",
+        "C4.1",
+        "C5.1",
+        "J3.4",
+        "L3.2",
+        "U3.8",
+        "U7.21"
+      ],
+      "1V8_SD": [
+        "C10.1",
+        "C11.1",
+        "C12.1",
+        "C14.1",
+        "C7.1",
+        "U4.5",
+        "U4.6",
+        "U5.16",
+        "U6.16",
+        "U7.17",
+        "U7.5"
+      ],
+      "SD_SW": [
+        "L3.1",
+        "U3.7"
+      ],
+      "SD_VSET": [
+        "R3.1",
+        "U3.5"
+      ],
+      "SD_CARD_PWR": [
+        "J1.41",
+        "R4.1",
+        "U3.4"
+      ],
+      "SD_A_PWR": [
+        "J1.39",
+        "R5.1",
+        "U4.3"
+      ],
+      "CT_SD": [
+        "C8.1",
+        "U4.4"
+      ],
+      "SD_IO_EN_N": [
+        "J1.31",
+        "R9.2",
+        "U5.15",
+        "U6.15"
+      ],
+      "SD_DETECT_EN": [
+        "J1.45",
+        "R7.1",
+        "U8.1"
+      ],
+      "CD_RAW_N": [
+        "J3.9",
+        "R6.2",
+        "U8.2"
+      ],
+      "SD_CD_N": [
+        "J1.82",
+        "R8.2",
+        "U8.4"
+      ],
+      "SD_CLK": [
+        "J1.83",
+        "U6.7"
+      ],
+      "SD_CMD": [
+        "J1.85",
+        "U6.4"
+      ],
+      "SD_DAT0": [
+        "J1.87",
+        "U5.4"
+      ],
+      "SD_DAT1": [
+        "J1.89",
+        "U5.7"
+      ],
+      "SD_DAT2": [
+        "J1.91",
+        "U5.9"
+      ],
+      "SD_DAT3": [
+        "J1.93",
+        "U5.12"
+      ],
+      "SD_A_CLK": [
+        "U6.5",
+        "U7.9"
+      ],
+      "SD_A_CMD": [
+        "U6.2",
+        "U7.4"
+      ],
+      "SD_A_DAT0": [
+        "U5.2",
+        "U7.6"
+      ],
+      "SD_A_DAT1": [
+        "U5.5",
+        "U7.7"
+      ],
+      "SD_A_DAT2": [
+        "U5.11",
+        "U7.1"
+      ],
+      "SD_A_DAT3": [
+        "U5.14",
+        "U7.3"
+      ],
+      "SD_CARD_CLK": [
+        "J3.5",
+        "U7.19"
+      ],
+      "SD_CARD_CMD": [
+        "J3.3",
+        "U7.20"
+      ],
+      "SD_CARD_DAT0": [
+        "J3.7",
+        "U7.18"
+      ],
+      "SD_CARD_DAT1": [
+        "J3.8",
+        "U7.16"
+      ],
+      "SD_CARD_DAT2": [
+        "J3.1",
+        "U7.23"
+      ],
+      "SD_CARD_DAT3": [
+        "J3.2",
+        "U7.22"
+      ]
+    },
+    "connected_source_boundaries": {
+      "5V_SYS": [
+        "C3.1",
+        "U2.6",
+        "U3.2"
+      ],
+      "1V8_IO": [
+        "C6.1",
+        "C9.1",
+        "J1.79",
+        "R6.1",
+        "R8.1",
+        "R9.1",
+        "U4.1",
+        "U8.5"
+      ]
+    },
+    "connected_SD_ground_pads": [
+      "C10.2",
+      "C11.2",
+      "C12.2",
+      "C13.2",
+      "C14.2",
+      "C15.2",
+      "C3.2",
+      "C4.2",
+      "C5.2",
+      "C6.2",
+      "C7.2",
+      "C8.2",
+      "C9.2",
+      "J1.35",
+      "J3.10",
+      "J3.6",
+      "J3.SH",
+      "J3.SH",
+      "J3.SH",
+      "J3.SH",
+      "R3.2",
+      "R4.2",
+      "R5.2",
+      "R7.2",
+      "U3.1",
+      "U3.3",
+      "U3.6",
+      "U4.2",
+      "U5.1",
+      "U5.8",
+      "U6.1",
+      "U6.8",
+      "U7.11",
+      "U7.2",
+      "U7.24",
+      "U7.25",
+      "U8.3"
+    ],
+    "via_drill_SMD_pad_overlaps": 0,
+    "In1_signal_tracks": 0,
+    "In1_ground_contours": 1,
+    "local_paths": {
+      "C3_to_U3_VIN": {
+        "length_mm": 1.7071067811865475,
+        "minimum_width_mm": 0.25
+      },
+      "U3_SW_to_L3": {
+        "length_mm": 1.471419413859206,
+        "minimum_width_mm": 0.25
+      },
+      "C4_to_U3_VOS": {
+        "length_mm": 5.154594154601839,
+        "minimum_width_mm": 0.2
+      }
+    },
+    "signal_paths": {
+      "lanes": {
+        "CLK": {
+          "host": {
+            "from": "J1.83",
+            "to": "U6.7",
+            "length_mm": 40.0553,
+            "via_positions_on_path": 2,
+            "track_items_outside_path": 0
+          },
+          "translator_A": {
+            "from": "U6.5",
+            "to": "U7.9",
+            "length_mm": 8.6,
+            "via_positions_on_path": 2,
+            "track_items_outside_path": 0
+          },
+          "card": {
+            "from": "U7.19",
+            "to": "J3.5",
+            "length_mm": 3.4678,
+            "via_positions_on_path": 0,
+            "track_items_outside_path": 0
+          },
+          "main_planar_total_mm": 52.1231
+        },
+        "CMD": {
+          "host": {
+            "from": "J1.85",
+            "to": "U6.4",
+            "length_mm": 37.8627,
+            "via_positions_on_path": 2,
+            "track_items_outside_path": 0
+          },
+          "translator_A": {
+            "from": "U6.2",
+            "to": "U7.4",
+            "length_mm": 13.7749,
+            "via_positions_on_path": 2,
+            "track_items_outside_path": 0
+          },
+          "card": {
+            "from": "U7.20",
+            "to": "J3.3",
+            "length_mm": 6.9346,
+            "via_positions_on_path": 2,
+            "track_items_outside_path": 0
+          },
+          "main_planar_total_mm": 58.5722
+        },
+        "DAT0": {
+          "host": {
+            "from": "J1.87",
+            "to": "U5.4",
+            "length_mm": 23.7034,
+            "via_positions_on_path": 2,
+            "track_items_outside_path": 0
+          },
+          "translator_A": {
+            "from": "U5.2",
+            "to": "U7.6",
+            "length_mm": 20.3046,
+            "via_positions_on_path": 4,
+            "track_items_outside_path": 0
+          },
+          "card": {
+            "from": "U7.18",
+            "to": "J3.7",
+            "length_mm": 5.5214,
+            "via_positions_on_path": 0,
+            "track_items_outside_path": 0
+          },
+          "main_planar_total_mm": 49.5294
+        },
+        "DAT1": {
+          "host": {
+            "from": "J1.89",
+            "to": "U5.7",
+            "length_mm": 27.7546,
+            "via_positions_on_path": 2,
+            "track_items_outside_path": 0
+          },
+          "translator_A": {
+            "from": "U5.5",
+            "to": "U7.7",
+            "length_mm": 12.4141,
+            "via_positions_on_path": 2,
+            "track_items_outside_path": 0
+          },
+          "card": {
+            "from": "U7.16",
+            "to": "J3.8",
+            "length_mm": 10.2796,
+            "via_positions_on_path": 2,
+            "track_items_outside_path": 0
+          },
+          "main_planar_total_mm": 50.4483
+        },
+        "DAT2": {
+          "host": {
+            "from": "J1.91",
+            "to": "U5.9",
+            "length_mm": 33.7254,
+            "via_positions_on_path": 2,
+            "track_items_outside_path": 0
+          },
+          "translator_A": {
+            "from": "U5.11",
+            "to": "U7.1",
+            "length_mm": 17.2702,
+            "via_positions_on_path": 2,
+            "track_items_outside_path": 0
+          },
+          "card": {
+            "from": "U7.23",
+            "to": "J3.1",
+            "length_mm": 4.1513,
+            "via_positions_on_path": 0,
+            "track_items_outside_path": 0
+          },
+          "main_planar_total_mm": 55.1469
+        },
+        "DAT3": {
+          "host": {
+            "from": "J1.93",
+            "to": "U5.12",
+            "length_mm": 33.3474,
+            "via_positions_on_path": 2,
+            "track_items_outside_path": 0
+          },
+          "translator_A": {
+            "from": "U5.14",
+            "to": "U7.3",
+            "length_mm": 14.7388,
+            "via_positions_on_path": 2,
+            "track_items_outside_path": 0
+          },
+          "card": {
+            "from": "U7.22",
+            "to": "J3.2",
+            "length_mm": 3.9028,
+            "via_positions_on_path": 0,
+            "track_items_outside_path": 0
+          },
+          "main_planar_total_mm": 51.989
+        }
+      },
+      "model": "Saved CAD centreline length. Excludes device internals, pad current spreading, via barrel length and cables. Card signal tracks are limited to the U7-to-J3 path. No delay, impedance or SD timing certification."
+    },
+    "scope": "SD rails, six-lane bus, isolation enable and card detection copper. Main-power and AON boundaries are checked separately; microphone distribution is checked across the complete board. No powered, timing, signal-integrity or transient test."
+  },
+  "power": {
+    "In1_signal_tracks": 0,
+    "ground_plane_contours_per_layer": 1,
+    "EP_fanout_ground_vias": [
+      [
+        23,
+        26.2
+      ],
+      [
+        23.7,
+        26.2
+      ],
+      [
+        23,
+        29.8
+      ],
+      [
+        23.7,
+        29.8
+      ],
+      [
+        22.4,
+        30.6
+      ]
+    ],
+    "via_drill_SMD_pad_overlaps": 0,
+    "paths": {
+      "5V_L101_to_J102": {
+        "length_mm": 11.326776695296637,
+        "minimum_width_mm": 1.2,
+        "test_current_A": 1.0,
+        "cases": [
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 35,
+            "temperature_C": 20,
+            "resistance_mohm": 4.649372148259858,
+            "drop_mV": 4.649372148259858,
+            "loss_mW": 4.649372148259858
+          },
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 5.745694100819533,
+            "drop_mV": 5.745694100819533,
+            "loss_mW": 5.745694100819533
+          },
+          {
+            "assumed_outer_copper_um": 25,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 8.043971741147347,
+            "drop_mV": 8.043971741147347,
+            "loss_mW": 8.043971741147347
+          }
+        ]
+      },
+      "VIN_C103_to_U101": {
+        "length_mm": 1.8739087296526014,
+        "minimum_width_mm": 0.25,
+        "test_current_A": 1.0,
+        "cases": [
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 35,
+            "temperature_C": 20,
+            "resistance_mohm": 3.692135599909812,
+            "drop_mV": 3.692135599909812,
+            "loss_mW": 3.692135599909812
+          },
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 4.562741174368546,
+            "drop_mV": 4.562741174368546,
+            "loss_mW": 4.562741174368546
+          },
+          {
+            "assumed_outer_copper_um": 25,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 6.387837644115963,
+            "drop_mV": 6.387837644115963,
+            "loss_mW": 6.387837644115963
+          }
+        ]
+      },
+      "SW_U101_to_L101": {
+        "length_mm": 2.6171067811865476,
+        "minimum_width_mm": 0.25,
+        "test_current_A": 1.0,
+        "cases": [
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 35,
+            "temperature_C": 20,
+            "resistance_mohm": 3.1826928895591458,
+            "drop_mV": 3.1826928895591458,
+            "loss_mW": 3.1826928895591458
+          },
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 3.9331718729171925,
+            "drop_mV": 3.9331718729171925,
+            "loss_mW": 3.9331718729171925
+          },
+          {
+            "assumed_outer_copper_um": 25,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 5.50644062208407,
+            "drop_mV": 5.50644062208407,
+            "loss_mW": 5.50644062208407
+          }
+        ]
+      },
+      "3V3_C127_to_J103": {
+        "length_mm": 31.088961030678927,
+        "minimum_width_mm": 0.3,
+        "test_current_A": 0.1,
+        "cases": [
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 35,
+            "temperature_C": 20,
+            "resistance_mohm": 26.199842293757374,
+            "drop_mV": 2.6199842293757376,
+            "loss_mW": 0.2619984229375738
+          },
+          {
+            "assumed_outer_copper_um": 35,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 61.37578496764455,
+            "drop_mV": 6.137578496764456,
+            "loss_mW": 0.6137578496764456
+          },
+          {
+            "assumed_outer_copper_um": 25,
+            "assumed_inner_copper_um": 18,
+            "temperature_C": 80,
+            "resistance_mohm": 62.04537671621598,
+            "drop_mV": 6.2045376716215985,
+            "loss_mW": 0.6204537671621599
+          }
+        ]
+      }
+    },
+    "model": "DC copper only; rho20=1.724e-8 ohm m, alpha=0.00393/K assumed. Excludes pads, vias, connectors, ground return, devices, AC effects. All copper thicknesses are sensitivity assumptions, not process guarantees. Not a temperature-rise or current-rating validation."
+  },
+  "guard": {
+    "pin_sets": {
+      "carrier": {
+        "INPUT_OK": [
+          "J4.4",
+          "R19.1",
+          "U21.2"
+        ],
+        "MIC_INPUT_OK": [
+          "U20.6",
+          "U21.4"
+        ],
+        "MIC_ARM_CLK": [
+          "U20.1",
+          "U22.4"
+        ],
+        "MIC_POWER_ARMED": [
+          "U19.6",
+          "U20.5"
+        ],
+        "MIC_PATH_EN_N": [
+          "J1.25",
+          "R17.2",
+          "U19.3",
+          "U22.2"
+        ],
+        "MIC_SWITCH_EN_N": [
+          "R20.2",
+          "U11.15",
+          "U19.4"
+        ]
+      },
+      "PWR12": {
+        "INPUT_OK": [
+          "J103.4",
+          "R106.2",
+          "U103.1"
+        ],
+        "INPUT_SENSE": [
+          "R105.1",
+          "R108.2",
+          "U103.5"
+        ],
+        "INPUT_DIV_MID": [
+          "R104.2",
+          "R108.1"
+        ]
+      }
+    },
+    "scope": "Exact guard signal nets plus all_copper_checks. No delay, hold-up or recovery qualification."
+  },
+  "reserve": {
+    "parts": 12,
+    "minimum_reserve_trace_width_mm": 0.8,
+    "diode_cathode": "D103.1 -> VIN_PROTECTED",
+    "diode_anode": "D103.2 -> VIN_RESERVE",
+    "scope": "Saved copper plus exact polarity/pad dimensions. No transient or leakage measurement."
+  },
+  "spresense_contact_coordinates_mm": {
+    "1": [
+      13.44,
+      68.9
+    ],
+    "2": [
+      10.36,
+      68.9
+    ],
+    "99": [
+      13.44,
+      49.3
+    ],
+    "100": [
+      10.36,
+      49.3
+    ]
+  }
+}

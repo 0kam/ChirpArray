@@ -1,0 +1,87 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-25T15:29:13",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/436a23fb-4d5e-5981-ae5c-84a97ede82d8",
+            "violations": []
+        },
+        {
+            "path": "/control/",
+            "uuid_path": "/436a23fb-4d5e-5981-ae5c-84a97ede82d8/3dedb92d-304f-5a92-a73f-7dfc70073d6b",
+            "violations": []
+        },
+        {
+            "path": "/spresense/",
+            "uuid_path": "/436a23fb-4d5e-5981-ae5c-84a97ede82d8/010a4b87-8467-5bf1-b29d-3dabeb09e623",
+            "violations": []
+        },
+        {
+            "path": "/sd_power/",
+            "uuid_path": "/436a23fb-4d5e-5981-ae5c-84a97ede82d8/300c3217-bdef-54bd-b78b-1f870695355c",
+            "violations": []
+        },
+        {
+            "path": "/sd_bus/",
+            "uuid_path": "/436a23fb-4d5e-5981-ae5c-84a97ede82d8/3aab3398-166d-5aaa-84de-7cd89f6bd170",
+            "violations": []
+        },
+        {
+            "path": "/mic_mode/",
+            "uuid_path": "/436a23fb-4d5e-5981-ae5c-84a97ede82d8/6af7dcdd-973f-5296-acef-3a33daaea190",
+            "violations": []
+        },
+        {
+            "path": "/analog/",
+            "uuid_path": "/436a23fb-4d5e-5981-ae5c-84a97ede82d8/75196aa3-42db-577b-a034-dd7e62e6dea9",
+            "violations": []
+        },
+        {
+            "path": "/pdm/",
+            "uuid_path": "/436a23fb-4d5e-5981-ae5c-84a97ede82d8/41b0e208-d72a-5e61-8b23-dfd969f2307b",
+            "violations": []
+        },
+        {
+            "path": "/mic_guard/",
+            "uuid_path": "/436a23fb-4d5e-5981-ae5c-84a97ede82d8/1e58bf5e-6ac5-559b-bb07-1b6fa3b907db",
+            "violations": []
+        },
+        {
+            "path": "/pdm_receiver/",
+            "uuid_path": "/436a23fb-4d5e-5981-ae5c-84a97ede82d8/1c5b3c1f-5075-5134-8165-8be579d858a8",
+            "violations": []
+        },
+        {
+            "path": "/analog_shunt/",
+            "uuid_path": "/436a23fb-4d5e-5981-ae5c-84a97ede82d8/cc952350-5424-5d5d-bbd3-6668e3e378d0",
+            "violations": []
+        }
+    ],
+    "source": "carrier.kicad_sch"
+}

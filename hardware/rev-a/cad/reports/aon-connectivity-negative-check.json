@@ -1,0 +1,21 @@
+{
+  "stage": "A-routing-5",
+  "positive_aon_checks": "PASS",
+  "negative_single_segment_cut": {
+    "net": "MAIN_RUN",
+    "removed_segment_mm": [
+      [
+        24.1,
+        19.8
+      ],
+      [
+        17.6,
+        13.3
+      ]
+    ],
+    "layer": "F.Cu",
+    "detected": "('Open AON copper group', ['J4.3', 'U14.27', 'U17.5'])"
+  },
+  "saved_PCB_unchanged": true,
+  "saved_PCB_sha256": "8269f33d25ebd71b40f926e341e92f182d6a0cee5f22b3a57e29dea47f873cd8"
+}

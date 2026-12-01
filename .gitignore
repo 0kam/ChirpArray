@@ -1,2 +1,5 @@
 *.aup3
 Data/localization_test/recordings/source/
+.DS_Store
+__pycache__/
+~*.kicad_*.lck

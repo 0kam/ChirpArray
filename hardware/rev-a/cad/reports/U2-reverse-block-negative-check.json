@@ -1,0 +1,6 @@
+{
+  "test": "CE pin 3 reverted to GND in memory",
+  "detected": true,
+  "saved_PCB_unchanged": true,
+  "PCB_sha256": "0a742e2844b373f3abbbbe41bd6b23f3d9affb1966566f6e7e342d4428371370"
+}

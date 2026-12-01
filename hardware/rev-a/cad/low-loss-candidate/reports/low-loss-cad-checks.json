@@ -1,0 +1,111 @@
+{
+  "revision": "A18-LOW-LOSS-STUDY",
+  "manufacturing_ready": false,
+  "electrically_qualified": false,
+  "U24_pin_map": {
+    "1": "MIC_SWITCH_EN_N",
+    "2": "ANA_IN_1",
+    "3": "GND",
+    "4": "unconnected-(U24-NC1-Pad4)",
+    "5": "GND",
+    "6": "GND",
+    "7": "ANA_IN_4",
+    "8": "MIC_SWITCH_EN_N",
+    "9": "MIC_SWITCH_EN_N",
+    "10": "ANA_IN_3",
+    "11": "GND",
+    "12": "unconnected-(U24-NC2-Pad12)",
+    "13": "5V_SYS",
+    "14": "GND",
+    "15": "ANA_IN_2",
+    "16": "MIC_SWITCH_EN_N"
+  },
+  "boards": {
+    "carrier": {
+      "via_count": 428,
+      "via_sizes_diameter_drill_mm": {
+        "0.600/0.300": 134,
+        "0.650/0.250": 2,
+        "0.500/0.250": 292
+      },
+      "all_vias_tented_top_bottom": true,
+      "minimum_mask_bbox_to_via_hole_mm": 0.1,
+      "contact_or_overlap_count": 0,
+      "less_than_0_10_mm": [],
+      "footprints_back_side": 0,
+      "pcb_sha256": "0a9ff303557a42370b1669593d1c8f1032d23bbb6758eef99e312534ca9079a6"
+    },
+    "PWR12": {
+      "via_count": 70,
+      "via_sizes_diameter_drill_mm": {
+        "0.600/0.300": 51,
+        "0.500/0.250": 7,
+        "0.650/0.250": 12
+      },
+      "all_vias_tented_top_bottom": true,
+      "minimum_mask_bbox_to_via_hole_mm": 0.08,
+      "contact_or_overlap_count": 0,
+      "less_than_0_10_mm": [
+        {
+          "via_uuid": "6b523b0e-02e0-4350-b7d2-4166434b00ae",
+          "via_mm": [
+            21.78,
+            28.5
+          ],
+          "pad": "U102.4",
+          "mask_bbox_to_hole_mm": 0.08
+        }
+      ],
+      "footprints_back_side": 0,
+      "pcb_sha256": "6344879be2d80175d9ea5d368cff0a1c16189b4d4378bb7d3425e3ce5bec2f69"
+    },
+    "PDM-mic": {
+      "via_count": 17,
+      "via_sizes_diameter_drill_mm": {
+        "0.600/0.300": 17
+      },
+      "all_vias_tented_top_bottom": true,
+      "minimum_mask_bbox_to_via_hole_mm": 0.175,
+      "contact_or_overlap_count": 0,
+      "less_than_0_10_mm": [],
+      "footprints_back_side": 0,
+      "pcb_sha256": "a189c65942e6f96d53765f66990c2adc109ab0f50ccc99686f24f38e29dd36d9"
+    },
+    "A-PUI": {
+      "via_count": 23,
+      "via_sizes_diameter_drill_mm": {
+        "0.600/0.300": 23
+      },
+      "all_vias_tented_top_bottom": true,
+      "minimum_mask_bbox_to_via_hole_mm": 0.107391,
+      "contact_or_overlap_count": 0,
+      "less_than_0_10_mm": [],
+      "footprints_back_side": 0,
+      "pcb_sha256": "b7da9fe3077d94ff2321c04e4f00c0842c51ce9fe8d022cf5fd95047a5552d90"
+    },
+    "A-CMC": {
+      "via_count": 22,
+      "via_sizes_diameter_drill_mm": {
+        "0.600/0.300": 22
+      },
+      "all_vias_tented_top_bottom": true,
+      "minimum_mask_bbox_to_via_hole_mm": 0.107391,
+      "contact_or_overlap_count": 0,
+      "less_than_0_10_mm": [],
+      "footprints_back_side": 0,
+      "pcb_sha256": "4b737a86c7e38e03894ee865d8c43207db4ce85be4029ccd0482264a33c11e18"
+    },
+    "A-EM272": {
+      "via_count": 24,
+      "via_sizes_diameter_drill_mm": {
+        "0.600/0.300": 24
+      },
+      "all_vias_tented_top_bottom": true,
+      "minimum_mask_bbox_to_via_hole_mm": 0.11,
+      "contact_or_overlap_count": 0,
+      "less_than_0_10_mm": [],
+      "footprints_back_side": 0,
+      "pcb_sha256": "b900580ba4c0e3af8adeb0a3d0d48690b156547e84b974082618bd16eccb2c08"
+    }
+  }
+}

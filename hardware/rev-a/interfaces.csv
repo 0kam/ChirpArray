@@ -1,0 +1,155 @@
+﻿board,connector,pin,net,voltage,direction,connection,safe_default,notes,source
+carrier,J1,2,5V_SYS,5V,power-bidirectional,Spresense 5V; local SD/mic branches,,0.3A/pin以下; 外部電源時はSD電流をJ1へ往復させない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,4,5V_SYS,5V,power-bidirectional,Spresense 5V; local SD/mic branches,,0.3A/pin以下; 外部電源時はSD電流をJ1へ往復させない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,1,3V3_AU_UNUSED,3.3V,NC,NC,,外部電源を接続しない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,3,3V3_AU_UNUSED,3.3V,NC,NC,,外部電源を接続しない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,76,ACP_VSYS_UNUSED,3.6-4.4V,NC,NC,,5V/12V入力禁止,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,78,ACP_VSYS_UNUSED,3.6-4.4V,NC,NC,,5V/12V入力禁止,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,79,1V8_IO,1.8V,power-from-main,U4 VIN; U8 VCC; U11 VDD; logic pullups,,外部1.8V電源と並列にしない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,14,GND,0V,ground,GND plane,,14=AGND_DRV; 17=AGND_MIC; 60はGNDではない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,17,GND,0V,ground,GND plane,,14=AGND_DRV; 17=AGND_MIC; 60はGNDではない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,30,GND,0V,ground,GND plane,,14=AGND_DRV; 17=AGND_MIC; 60はGNDではない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,35,GND,0V,ground,GND plane,,14=AGND_DRV; 17=AGND_MIC; 60はGNDではない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,48,GND,0V,ground,GND plane,,14=AGND_DRV; 17=AGND_MIC; 60はGNDではない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,68,GND,0V,ground,GND plane,,14=AGND_DRV; 17=AGND_MIC; 60はGNDではない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,69,GND,0V,ground,GND plane,,14=AGND_DRV; 17=AGND_MIC; 60はGNDではない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,80,GND,0V,ground,GND plane,,14=AGND_DRV; 17=AGND_MIC; 60はGNDではない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,95,GND,0V,ground,GND plane,,14=AGND_DRV; 17=AGND_MIC; 60はGNDではない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,99,GND,0V,ground,GND plane,,14=AGND_DRV; 17=AGND_MIC; 60はGNDではない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,100,GND,0V,ground,GND plane,,14=AGND_DRV; 17=AGND_MIC; 60はGNDではない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,5,ACP_MICA,ANA biased / PDM 1.8V,input-to-main,U11 D1,isolated,ANAフルスケールは設定依存; circuits.md参照,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,7,ACP_MICB,ANA biased / PDM 1.8V,input-to-main,U11 D2,isolated,ANAフルスケールは設定依存; circuits.md参照,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,9,ACP_MICC,ANA biased / PDM 1.8V,input-to-main,U11 D3,isolated,ANAフルスケールは設定依存; circuits.md参照,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,11,ACP_MICD,ANA biased / PDM 1.8V,input-to-main,U11 D4,isolated,ANAフルスケールは設定依存; circuits.md参照,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,13,MICBIAS_UNUSED,2V nominal,NC,NC,,マイク電源は交換アダプターから供給,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,15,MICBIAS_UNUSED,2V nominal,NC,NC,,マイク電源は交換アダプターから供給,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,20,ACP_CLK_DMIC,1.8V,output-from-main,U12/U13 pins 2 and 5,LOW/Hi-Z,共通100k pulldown; U12/U13 are SN74LVC2G125DCTR,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,39,SD_A_PWR,1.8V,output-from-main,U4 ON,LOW / 100k PD,D6 / PWM0; GPIO専有; PWM/I2C1/SPI4を有効にしない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,41,SD_CARD_PWR,1.8V,output-from-main,U3 EN,LOW / 100k PD,D5 / PWM1; GPIO専有; PWM/I2C1/SPI4を有効にしない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,31,SD_IO_EN_N,1.8V,output-from-main,U5/U6 EN,HIGH / 100k PU,D9 / PWM2; GPIO専有; PWM/I2C1/SPI4を有効にしない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,45,SD_DETECT_EN,1.8V,output-from-main,U8 OE,LOW / 100k PD,D3 / PWM3; GPIO専有; PWM/I2C1/SPI4を有効にしない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,29,AN_PWR,1.8V,output-from-main,U9 ON,LOW / 100k PD,D10 / SPI4_CS_X; GPIO専有; PWM/I2C1/SPI4を有効にしない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,27,PDM_PWR,1.8V,output-from-main,U10 EN,LOW / 100k PD,D11 / SPI4_MOSI; GPIO専有; PWM/I2C1/SPI4を有効にしない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,25,MIC_PATH_EN_N,1.8V,output-from-main,U19 A (MCU isolation request),HIGH / 100k PU,D12 / SPI4_MISO; GPIO専有; PWM/I2C1/SPI4を有効にしない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,23,MIC_MODE,1.8V,input-to-main,SW1 common; U11 SEL,ANA=0 / PDM=1,D13 / SPI4_SCK; GPIO専有; PWM/I2C1/SPI4を有効にしない,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,87,SD_DAT0,1.8V,bidirectional,U5 D1->S1A; U7 A pin 6,isolated,U7 B0 pin 18 -> J3 pin 7; 3.3V card domain,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J3,7,SD_CARD_DAT0,3.3V,bidirectional,U7 B0 pin 18,isolated,外部プルアップは初期DNP; 必要時3V3_SDのみ,https://www.ti.com/lit/ds/symlink/txs02612.pdf
+carrier,J1,89,SD_DAT1,1.8V,bidirectional,U5 D2->S2A; U7 A pin 7,isolated,U7 B0 pin 16 -> J3 pin 8; 3.3V card domain,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J3,8,SD_CARD_DAT1,3.3V,bidirectional,U7 B0 pin 16,isolated,外部プルアップは初期DNP; 必要時3V3_SDのみ,https://www.ti.com/lit/ds/symlink/txs02612.pdf
+carrier,J1,91,SD_DAT2,1.8V,bidirectional,U5 D3->S3A; U7 A pin 1,isolated,U7 B0 pin 23 -> J3 pin 1; 3.3V card domain,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J3,1,SD_CARD_DAT2,3.3V,bidirectional,U7 B0 pin 23,isolated,外部プルアップは初期DNP; 必要時3V3_SDのみ,https://www.ti.com/lit/ds/symlink/txs02612.pdf
+carrier,J1,93,SD_DAT3,1.8V,bidirectional,U5 D4->S4A; U7 A pin 3,isolated,U7 B0 pin 22 -> J3 pin 2; 3.3V card domain,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J3,2,SD_CARD_DAT3,3.3V,bidirectional,U7 B0 pin 22,isolated,外部プルアップは初期DNP; 必要時3V3_SDのみ,https://www.ti.com/lit/ds/symlink/txs02612.pdf
+carrier,J1,85,SD_CMD,1.8V,bidirectional,U6 D1->S1A; U7 A pin 4,isolated,U7 B0 pin 20 -> J3 pin 3; 3.3V card domain,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J3,3,SD_CARD_CMD,3.3V,bidirectional,U7 B0 pin 20,isolated,外部プルアップは初期DNP; 必要時3V3_SDのみ,https://www.ti.com/lit/ds/symlink/txs02612.pdf
+carrier,J1,83,SD_CLK,1.8V,output-from-main,U6 D2->S2A; U7 A pin 9,isolated,U7 B0 pin 19 -> J3 pin 5; 3.3V card domain,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J3,5,SD_CARD_CLK,3.3V,input-to-card,U7 B0 pin 19,isolated,外部プルアップは初期DNP; 必要時3V3_SDのみ,https://www.ti.com/lit/ds/symlink/txs02612.pdf
+carrier,J1,82,SD_CD_N,1.8V,input-to-main,U8 Y,HIGH / 100k PU,LOW=挿入; 電源準備後にOEで通知,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J3,4,3V3_SD,3.3V,power,U3 output,OFF,Hirose DM3AT: CD-A/Bは挿入時閉; CAD pad名と照合,https://www.hirose.com/product/download/?distributor=mouser&lang=en&num=DM3AT-SF-PEJM5&type=catalogue
+carrier,J3,6,GND,0V,contact,GND,,Hirose DM3AT: CD-A/Bは挿入時閉; CAD pad名と照合,https://www.hirose.com/product/download/?distributor=mouser&lang=en&num=DM3AT-SF-PEJM5&type=catalogue
+carrier,J3,10,GND,0V,contact,GND,,CD-A = KiCad pad 10; Hirose DM3AT: CD-A/Bは挿入時閉; CAD pad名と照合,https://www.hirose.com/product/download/?distributor=mouser&lang=en&num=DM3AT-SF-PEJM5&type=catalogue
+carrier,J3,9,CD_RAW_N,1.8V,contact,U8 A; 1M PU to 1V8_IO,,CD-B = KiCad pad 9; Hirose DM3AT: CD-A/Bは挿入時閉; CAD pad名と照合,https://www.hirose.com/product/download/?distributor=mouser&lang=en&num=DM3AT-SF-PEJM5&type=catalogue
+carrier,JD1,1,1V8_PDM,1.8V,power-to-mic,U10 output,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD1,2,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD1,3,PDM_CLK_1,1.8V,output-to-mic,U12 pin 6 via own 33 ohm,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD1,4,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD1,5,PDM_DATA_A,1.8V,input-from-mic,U11 S1B; paired with JD2,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD1,6,GND,0V,output-to-mic,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug; LR固定配線を実ネット名で記載,circuits.md#5-pdm8chとマイク小基板
+carrier,JD2,1,1V8_PDM,1.8V,power-to-mic,U10 output,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD2,2,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD2,3,PDM_CLK_2,1.8V,output-to-mic,U12 pin 6 via own 33 ohm,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD2,4,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD2,5,PDM_DATA_A,1.8V,input-from-mic,U11 S1B; paired with JD1,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD2,6,1V8_PDM,1.8V,output-to-mic,1V8_PDM,OFF/isolated,JST GH6; straight-through cable; no hot plug; LR固定配線を実ネット名で記載,circuits.md#5-pdm8chとマイク小基板
+carrier,JD3,1,1V8_PDM,1.8V,power-to-mic,U10 output,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD3,2,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD3,3,PDM_CLK_3,1.8V,output-to-mic,U12 pin 3 via own 33 ohm,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD3,4,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD3,5,PDM_DATA_B,1.8V,input-from-mic,U11 S2B; paired with JD4,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD3,6,GND,0V,output-to-mic,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug; LR固定配線を実ネット名で記載,circuits.md#5-pdm8chとマイク小基板
+carrier,JD4,1,1V8_PDM,1.8V,power-to-mic,U10 output,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD4,2,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD4,3,PDM_CLK_4,1.8V,output-to-mic,U12 pin 3 via own 33 ohm,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD4,4,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD4,5,PDM_DATA_B,1.8V,input-from-mic,U11 S2B; paired with JD3,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD4,6,1V8_PDM,1.8V,output-to-mic,1V8_PDM,OFF/isolated,JST GH6; straight-through cable; no hot plug; LR固定配線を実ネット名で記載,circuits.md#5-pdm8chとマイク小基板
+carrier,JD5,1,1V8_PDM,1.8V,power-to-mic,U10 output,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD5,2,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD5,3,PDM_CLK_5,1.8V,output-to-mic,U13 pin 6 via own 33 ohm,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD5,4,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD5,5,PDM_DATA_C,1.8V,input-from-mic,U11 S3B; paired with JD6,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD5,6,GND,0V,output-to-mic,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug; LR固定配線を実ネット名で記載,circuits.md#5-pdm8chとマイク小基板
+carrier,JD6,1,1V8_PDM,1.8V,power-to-mic,U10 output,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD6,2,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD6,3,PDM_CLK_6,1.8V,output-to-mic,U13 pin 6 via own 33 ohm,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD6,4,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD6,5,PDM_DATA_C,1.8V,input-from-mic,U11 S3B; paired with JD5,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD6,6,1V8_PDM,1.8V,output-to-mic,1V8_PDM,OFF/isolated,JST GH6; straight-through cable; no hot plug; LR固定配線を実ネット名で記載,circuits.md#5-pdm8chとマイク小基板
+carrier,JD7,1,1V8_PDM,1.8V,power-to-mic,U10 output,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD7,2,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD7,3,PDM_CLK_7,1.8V,output-to-mic,U13 pin 3 via own 33 ohm,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD7,4,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD7,5,PDM_DATA_D,1.8V,input-from-mic,U11 S4B; paired with JD8,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD7,6,GND,0V,output-to-mic,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug; LR固定配線を実ネット名で記載,circuits.md#5-pdm8chとマイク小基板
+carrier,JD8,1,1V8_PDM,1.8V,power-to-mic,U10 output,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD8,2,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD8,3,PDM_CLK_8,1.8V,output-to-mic,U13 pin 3 via own 33 ohm,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD8,4,GND,0V,ground,GND,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD8,5,PDM_DATA_D,1.8V,input-from-mic,U11 S4B; paired with JD7,OFF/isolated,JST GH6; straight-through cable; no hot plug,circuits.md#5-pdm8chとマイク小基板
+carrier,JD8,6,1V8_PDM,1.8V,output-to-mic,1V8_PDM,OFF/isolated,JST GH6; straight-through cable; no hot plug; LR固定配線を実ネット名で記載,circuits.md#5-pdm8chとマイク小基板
+carrier,JA1,1,GND,0V,ground,GND,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA1,2,AOUT_1,0-3.3V; nominal DC 1.65V,input-from-adapter,33k + 1uF + BAT54S -> U11 S1A,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA1,3,GND,0V,ground,GND,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA1,4,5V_AN,5V nominal,power-to-adapter,U9 VOUT,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA2,1,GND,0V,ground,GND,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA2,2,AOUT_2,0-3.3V; nominal DC 1.65V,input-from-adapter,33k + 1uF + BAT54S -> U11 S2A,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA2,3,GND,0V,ground,GND,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA2,4,5V_AN,5V nominal,power-to-adapter,U9 VOUT,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA3,1,GND,0V,ground,GND,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA3,2,AOUT_3,0-3.3V; nominal DC 1.65V,input-from-adapter,33k + 1uF + BAT54S -> U11 S3A,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA3,3,GND,0V,ground,GND,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA3,4,5V_AN,5V nominal,power-to-adapter,U9 VOUT,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA4,1,GND,0V,ground,GND,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA4,2,AOUT_4,0-3.3V; nominal DC 1.65V,input-from-adapter,33k + 1uF + BAT54S -> U11 S4A,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA4,3,GND,0V,ground,GND,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,JA4,4,5V_AN,5V nominal,power-to-adapter,U9 VOUT,OFF/isolated,JST GH4; first signal <=0.2Vpp; ADC headroom別途,circuits.md#6-アナログ交換アダプター
+carrier,J2,1,5V_EXT,4.75-5.25V,power,U2 VIN,,電圧ごとに別系列; PH/VH端子番号はメーカー図面に従う,circuits.md
+carrier,J2,2,GND,0V,ground,GND,,,circuits.md
+PWR12,J101,1,12V_BAT,9-16V,power,F101 input,,電圧ごとに別系列; PH/VH端子番号はメーカー図面に従う,circuits.md
+PWR12,J101,2,GND,0V,ground,GND,,,circuits.md
+PWR12,J102,1,5V_EXT,5V nominal,power,5V buck output,,電圧ごとに別系列; PH/VH端子番号はメーカー図面に従う,circuits.md
+PWR12,J102,2,GND,0V,ground,GND,,,circuits.md
+carrier,J1,49,SPR_UART2_TX,1.8V,output from Spresense,U16 pin1 B2,main OFF 0V,Arduino D1 / Serial2 TX,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J1,51,SPR_UART2_RX,1.8V,input to Spresense,U16 pin8 B1Y; 100k to1V8_IO,idle HIGH while powered,Arduino D0 / Serial2 RX; no3.3V direct input,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+carrier,J4,1,3V3_AON,3.3V,power/control,PWR12 J103 pin1,,B4B-PH-K-S; PHR-4; 1to1; see power-control.md,https://order.jst-mfg.com/InternetShop/app/pdf_show.php?kbn=1&key=ePH.pdf
+carrier,J4,2,GND,0V,power/control,PWR12 J103 pin2,,B4B-PH-K-S; PHR-4; 1to1; see power-control.md,https://order.jst-mfg.com/InternetShop/app/pdf_show.php?kbn=1&key=ePH.pdf
+carrier,J4,3,MAIN_RUN,3.3V,power/control,PWR12 J103 pin3,LOW via U101 local100k to GND,B4B-PH-K-S; PHR-4; 1to1; see power-control.md,https://order.jst-mfg.com/InternetShop/app/pdf_show.php?kbn=1&key=ePH.pdf
+carrier,J4,4,INPUT_OK,3.3V,power/control,PWR12 J103 pin4,LOW: isolate U11,pin4 changed from GND; 1to1; no hot plug; 100k pullup at PWR12 and 330k pulldown at carrier,https://order.jst-mfg.com/InternetShop/app/pdf_show.php?kbn=1&key=ePH.pdf
+PWR12,J103,1,3V3_AON,3.3V,power/control,carrier J4 pin1,,B4B-PH-K-S; PHR-4; 1to1; see power-control.md,https://order.jst-mfg.com/InternetShop/app/pdf_show.php?kbn=1&key=ePH.pdf
+PWR12,J103,2,GND,0V,power/control,carrier J4 pin2,,B4B-PH-K-S; PHR-4; 1to1; see power-control.md,https://order.jst-mfg.com/InternetShop/app/pdf_show.php?kbn=1&key=ePH.pdf
+PWR12,J103,3,MAIN_RUN,3.3V,power/control,carrier J4 pin3,LOW via U101 local100k to GND,B4B-PH-K-S; PHR-4; 1to1; see power-control.md,https://order.jst-mfg.com/InternetShop/app/pdf_show.php?kbn=1&key=ePH.pdf
+PWR12,J103,4,INPUT_OK,3.3V,power/control,carrier J4 pin4,LOW: isolate U11,pin4 changed from GND; 1to1; no hot plug; 100k pullup at PWR12 and 330k pulldown at carrier,https://order.jst-mfg.com/InternetShop/app/pdf_show.php?kbn=1&key=ePH.pdf
+carrier,J5,1,3V3_AON,3.3V,debug,external SWD pogo adapter,,独自6パッド; VTREF sense only; AON給電後に接続; ARM10非互換,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,J5,2,SWDIO,3.3V,debug,external SWD pogo adapter,,独自6パッド; VTREF sense only; AON給電後に接続; ARM10非互換,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,J5,3,GND,0V,debug,external SWD pogo adapter,,独自6パッド; VTREF sense only; AON給電後に接続; ARM10非互換,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,J5,4,SWCLK,3.3V,debug,external SWD pogo adapter,,独自6パッド; VTREF sense only; AON給電後に接続; ARM10非互換,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,J5,5,BLE_RESET_N,3.3V,debug,external SWD pogo adapter,,独自6パッド; VTREF sense only; AON給電後に接続; ARM10非互換,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,J5,6,GND,0V,debug,external SWD pogo adapter,,独自6パッド; VTREF sense only; AON給電後に接続; ARM10非互換,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+PDM-mic,JD0,1,1V8_PDM,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+PDM-mic,JD0,2,GND,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+PDM-mic,JD0,3,PDM_CLK,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+PDM-mic,JD0,4,GND,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+PDM-mic,JD0,5,PDM_DATA,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+PDM-mic,JD0,6,LR_SEL,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+A-PUI,JA0,1,GND,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+A-PUI,JA0,2,AOUT,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+A-PUI,JA0,3,GND,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+A-PUI,JA0,4,5V_AN,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+A-CMC,JA0,1,GND,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+A-CMC,JA0,2,AOUT,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+A-CMC,JA0,3,GND,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+A-CMC,JA0,4,5V_AN,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+A-EM272,JA0,1,GND,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+A-EM272,JA0,2,AOUT,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+A-EM272,JA0,3,GND,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+A-EM272,JA0,4,5V_AN,see circuits.md,harness,carrier same pin number,power OFF,1to1 cable; do not reverse pin numbering; MP metal hold-downs to GND,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf

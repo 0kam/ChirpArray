@@ -1,0 +1,5 @@
+{
+  "test": "Remove first SD_CLK segment in memory only",
+  "expected_failure": "('Open copper group', ['J1.83', 'U6.7'])",
+  "board_file_unchanged": true
+}

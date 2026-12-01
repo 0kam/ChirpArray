@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "interface_rows_checked": 96,
+  "interfaces_sha256": "63a5ed5d3d2fb7e8803596a67a4330be9a1a7325f7b5624d183ff8ddb3c9a14f",
+  "harness_document_sha256": "3666c8720a410f1649b5c7af6116569c1fd92c6d609303b912a61f1abaf40867",
+  "scope": "Document pin mapping only; manufactured harness continuity and mating not tested"
+}

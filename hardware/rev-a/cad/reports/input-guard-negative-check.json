@@ -1,0 +1,10 @@
+{
+  "test": "Change carrier J4.4 back to GND in memory; require guard checker rejection",
+  "detected": true,
+  "failure": "('carrier', 'INPUT_OK', {'U19.6', 'R19.1'}, {'U19.6', 'J4.4', 'R19.1'})",
+  "saved_boards_unchanged": true,
+  "PCB_sha256": {
+    "carrier": "0a742e2844b373f3abbbbe41bd6b23f3d9affb1966566f6e7e342d4428371370",
+    "PWR12": "5e47f76a0245fc4790e705c5f06645c62955c5e80bb3fe2036bcaca7ce8c312f"
+  }
+}

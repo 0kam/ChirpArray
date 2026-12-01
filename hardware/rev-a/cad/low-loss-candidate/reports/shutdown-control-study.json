@@ -1,0 +1,29 @@
+{
+  "status": "CHANGE_SPEC_ONLY_NOT_IMPLEMENTED",
+  "current_design": "A18-LOW-LOSS-STUDY",
+  "free_GPIO": {
+    "Arduino": "D8",
+    "connector": "J1",
+    "pin": 73,
+    "signal": "PIN_SPI2_MISO",
+    "internal_GPIO": 30
+  },
+  "source_pin_PDF_sha256": "0820b16fdce1bc591eb935adebb6b0429fb2e60be4f73a04f42e213c2e186e08",
+  "current_netlist_sha256": "0368ff290fa4a4d2a4cc1fbf198dc642906cce47e83e6cf4c8f820ffc34d08de",
+  "enable_voltage_sensitivity": {
+    "GPIO_assumed_high_V": 1.42,
+    "series_max_ohm": 1020,
+    "pull_min_ohm": 98000,
+    "allocated_EN_current_A": 8e-06,
+    "calculated_EN_V": 1.3972967077358107,
+    "margin_over_1p1_V": 0.29729670773581063
+  },
+  "reverse_current_guidance_A": {
+    "TPS7A20_300mA_times_5percent": 0.015,
+    "TPS7A02_200mA_times_5percent": 0.010000000000000002
+  },
+  "added_main_parts": 2,
+  "new_SKUs": 0,
+  "CAD_changed": false,
+  "adoption": false
+}

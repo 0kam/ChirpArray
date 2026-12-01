@@ -1,0 +1,426 @@
+{
+  "status": "TOPOLOGY_STUDY_A18_CAD_EXISTS_NOT_ADOPTED",
+  "baseline_bom_sha256": "e77aa071764efb5433caa20b5a60ed8b5c902e099145b46432a743e121e1d17c",
+  "assumptions": {
+    "microphones": {
+      "PUI": {
+        "sensitivity_dBV_Pa": -24,
+        "snr_dBA": 80,
+        "source_ohm_assumed": 2200
+      },
+      "CMC": {
+        "sensitivity_dBV_Pa": -42,
+        "snr_dBA": 70,
+        "source_ohm_assumed": 2200
+      },
+      "EM272": {
+        "sensitivity_dBV_Pa": -28,
+        "snr_dBA": 80,
+        "source_ohm_assumed": 3900
+      }
+    },
+    "ADC_Rin_ohm_typical": 50000,
+    "ADC_fullscale_Vpp_typical": 0.9,
+    "ADC_fullscale_sine_Vrms": 0.31819805153394637,
+    "ADC_noise_Vrms_A_derived_at_PGA0_20Hz_20kHz": 1.0062305898749053e-05,
+    "low_loss_CA_nominal_uF": 2.2,
+    "low_loss_series_RA_ohm": 1000,
+    "switch_series_ohm_assumed": 20,
+    "low_loss_shunts": "All bias/bleed/clamp loads omitted for comparison, NOT permission to remove them from CAD.",
+    "source_definition": "Microphone terminal voltage under its specified bias/load, before extra electronics load; bias RL is not counted a second time."
+  },
+  "comparison": [
+    {
+      "mic": "PUI",
+      "topology": "A16",
+      "gain_dB": {
+        "20": -4.841394680330343,
+        "100": -4.775880682242229,
+        "1000": -4.773167019024873,
+        "8000": -4.773140032092361,
+        "20000": -4.773139672265997
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 70.63823695607972,
+      "adc_nominal_fullscale_SPL_at_PGA0": 112.82711733789193,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    },
+    {
+      "mic": "PUI",
+      "topology": "A17",
+      "gain_dB": {
+        "20": -14.640416549449176,
+        "100": -13.946316772957736,
+        "1000": -13.91534078672768,
+        "8000": -13.915031747269547,
+        "20000": -13.915027626604509
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 61.96193683020709,
+      "adc_nominal_fullscale_SPL_at_PGA0": 121.96929110559475,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    },
+    {
+      "mic": "PUI",
+      "topology": "active_low_loss",
+      "gain_dB": {
+        "20": -0.429375609618163,
+        "100": -0.3833575026048164,
+        "1000": -0.3814539620900617,
+        "8000": -0.3814350327267956,
+        "20000": -0.3814347803350059
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 74.22879080351397,
+      "adc_nominal_fullscale_SPL_at_PGA0": 108.43540428095713,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    },
+    {
+      "mic": "PUI",
+      "topology": "passive_low_loss",
+      "gain_dB": {
+        "20": -0.578343479601123,
+        "100": -0.5592021185765628,
+        "1000": -0.558410722749053,
+        "8000": -0.5584028530323096,
+        "20000": -0.5584027481026563
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 74.09799068773042,
+      "adc_nominal_fullscale_SPL_at_PGA0": 108.61236104161611,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    },
+    {
+      "mic": "PUI",
+      "topology": "A18_linear",
+      "gain_dB": {
+        "20": -0.438048866917057,
+        "100": -0.3876981902550681,
+        "1000": -0.38581131103571376,
+        "8000": -0.39827350262578615,
+        "20000": -0.4642494643588546
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 74.22558675176197,
+      "adc_nominal_fullscale_SPL_at_PGA0": 108.43976162990278,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    },
+    {
+      "mic": "CMC",
+      "topology": "A16",
+      "gain_dB": {
+        "20": -4.841394680330343,
+        "100": -4.775880682242229,
+        "1000": -4.773167019024873,
+        "8000": -4.773140032092361,
+        "20000": -4.773139672265997
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 53.083633839731725,
+      "adc_nominal_fullscale_SPL_at_PGA0": 130.82711733789193,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    },
+    {
+      "mic": "CMC",
+      "topology": "A17",
+      "gain_dB": {
+        "20": -14.640416549449176,
+        "100": -13.946316772957736,
+        "1000": -13.91534078672768,
+        "8000": -13.915031747269547,
+        "20000": -13.915027626604509
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 44.01973637243429,
+      "adc_nominal_fullscale_SPL_at_PGA0": 139.96929110559475,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    },
+    {
+      "mic": "CMC",
+      "topology": "active_low_loss",
+      "gain_dB": {
+        "20": -0.429375609618163,
+        "100": -0.3833575026048164,
+        "1000": -0.3814539620900617,
+        "8000": -0.3814350327267956,
+        "20000": -0.3814347803350059
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 57.323530329789904,
+      "adc_nominal_fullscale_SPL_at_PGA0": 126.43540428095713,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    },
+    {
+      "mic": "CMC",
+      "topology": "passive_low_loss",
+      "gain_dB": {
+        "20": -0.578343479601123,
+        "100": -0.5592021185765628,
+        "1000": -0.558410722749053,
+        "8000": -0.5584028530323096,
+        "20000": -0.5584027481026563
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 57.15594640375309,
+      "adc_nominal_fullscale_SPL_at_PGA0": 126.61236104161611,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    },
+    {
+      "mic": "CMC",
+      "topology": "A18_linear",
+      "gain_dB": {
+        "20": -0.438048866917057,
+        "100": -0.3876981902550681,
+        "1000": -0.38581131103571376,
+        "8000": -0.39827350262578615,
+        "20000": -0.4642494643588546
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 57.31940814400155,
+      "adc_nominal_fullscale_SPL_at_PGA0": 126.43976162990278,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    },
+    {
+      "mic": "EM272",
+      "topology": "A16",
+      "gain_dB": {
+        "20": -4.983838190893447,
+        "100": -4.919139541902256,
+        "1000": -4.9164597123587255,
+        "8000": -4.9164330619208325,
+        "20000": -4.916432706581072
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 66.81578912662522,
+      "adc_nominal_fullscale_SPL_at_PGA0": 116.97041003122578,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    },
+    {
+      "mic": "EM272",
+      "topology": "A17",
+      "gain_dB": {
+        "20": -14.782860060012277,
+        "100": -14.089575632617766,
+        "1000": -14.058633480061536,
+        "8000": -14.058324777098019,
+        "20000": -14.058320660919588
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 57.86079704431455,
+      "adc_nominal_fullscale_SPL_at_PGA0": 126.1125837989286,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    },
+    {
+      "mic": "EM272",
+      "topology": "active_low_loss",
+      "gain_dB": {
+        "20": -0.5718191201812657,
+        "100": -0.5266163622648448,
+        "1000": -0.5247466554239156,
+        "8000": -0.524728062555269,
+        "20000": -0.5247278146500832
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 70.8571442336978,
+      "adc_nominal_fullscale_SPL_at_PGA0": 112.57869697429098,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    },
+    {
+      "mic": "EM272",
+      "topology": "passive_low_loss",
+      "gain_dB": {
+        "20": -0.8497417822011135,
+        "100": -0.831762393275435,
+        "1000": -0.8310191425846041,
+        "8000": -0.8310117516691383,
+        "20000": -0.8310116531235135
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 70.58704655672821,
+      "adc_nominal_fullscale_SPL_at_PGA0": 112.88496946145166,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    },
+    {
+      "mic": "EM272",
+      "topology": "A18_linear",
+      "gain_dB": {
+        "20": -0.5804923774801619,
+        "100": -0.530957049915098,
+        "1000": -0.5291040043695671,
+        "8000": -0.5415665324542602,
+        "20000": -0.6075424986739332
+      },
+      "adc_plus_mic_only_snr_ceiling_dBA_at_PGA0": 70.85331745811548,
+      "adc_nominal_fullscale_SPL_at_PGA0": 112.58305432323662,
+      "qualification": "Linear comparison only; clipping, DC headroom, frequency-dependent mic noise and all other electronics noise excluded."
+    }
+  ],
+  "A18_linear_model": {
+    "CA_plus_CB_F": 2e-06,
+    "CF_F": 1e-09,
+    "RA_ohm": 1000,
+    "adapter_R3_ohm": 100,
+    "U11_Ron_ohm_assumed": 20,
+    "DA": "DA1-4 DNP in CAD/BOM; no external diode load or overload protection. Switch/PCB leakage still requires evaluation."
+  },
+  "A18_source_bleed": {
+    "status": "NOT_ADOPTED_EXISTING_R7_R6_R5_PATH_FOUND",
+    "position": "AOUT before RA and coupling capacitor; NOT ANA_IN or ADC",
+    "ohm": 10000,
+    "nominal_extra_loss_dB_ignoring_other_load": 0.08642747565285157,
+    "four_channel_current_mA_at_1_65V": 0.66,
+    "five_V_input_extra_mW_ignoring_LDO_and_DCDC_loss": 3.3,
+    "sleep_current_added_A": 0,
+    "discharge_tau_s_allocation": 0.028398997,
+    "residual_V_after_250ms_from_3_6V": 0.000540944455121971,
+    "scope": "Discharges CA+CB while U24 is ON and source amplifier is unpowered/high impedance with no sustained back-feed. Total adapter power-down, source energy and LDO behavior are separate; 250ms is not yet an approved main-off delay."
+  },
+  "A18_control_stable_DC": {
+    "sources": [
+      "https://www.ti.com/lit/ds/symlink/sn74aup1g97.pdf",
+      "https://www.ti.com/lit/ds/symlink/tmux1111.pdf",
+      "https://www.ti.com/lit/ds/symlink/tmux1574.pdf"
+    ],
+    "temperature_C": [
+      -25,
+      85
+    ],
+    "IO_rail_V": [
+      1.62,
+      1.98
+    ],
+    "U24_supply_V": [
+      4.5,
+      5.5
+    ],
+    "R20_ohm": 120000,
+    "resistance_tolerance_plus_temperature_allocation_fraction": 0.02,
+    "sink_current_uA_max": 19.076734693877547,
+    "old_100k_sink_current_uA_max": 22.44408163265306,
+    "source_load_uA_max": 2.24,
+    "VOH_min_V": 1.52,
+    "VOL_max_V": 0.1,
+    "U24_HIGH_margin_V": 0.030000000000000027,
+    "U24_LOW_margin_V": 0.77,
+    "U11_HIGH_margin_V": 0.32000000000000006,
+    "U11_LOW_margin_V": 0.35,
+    "scope": "Both rails stable and U19 actively driving. TI 20 uA load specification. Excludes startup, brownout, ground shift, dynamic loading and floating output; R20 alone is not a guaranteed HIGH against worst-case input leakage."
+  },
+  "low_loss_cap_sensitivity": [
+    {
+      "C_uF": 1.1,
+      "carrier_only_dB_20Hz": -0.2785329652316846
+    },
+    {
+      "C_uF": 2.2,
+      "carrier_only_dB_20Hz": -0.21410646895109858
+    },
+    {
+      "C_uF": 2.42,
+      "carrier_only_dB_20Hz": -0.21034990916644344
+    }
+  ],
+  "series_RA_noise_uVrms_unweighted": {
+    "1000": {
+      "8000": 0.36248537541881604,
+      "20000": 0.5735704726365541
+    },
+    "15000": {
+      "8000": 1.403899822240818,
+      "20000": 2.221428888397691
+    },
+    "33000": {
+      "8000": 2.0823199475472447,
+      "20000": 3.294911512265111
+    }
+  },
+  "DC_sensitivity_not_ADC_model": {
+    "A17_nominal_offset_V": -0.08546580990853336,
+    "ground_bleed_offsets_V": {
+      "1000000.0": -0.04285714285714304,
+      "10000000.0": -0.004477611940298498
+    },
+    "no_external_DC_load": "Ideal zero added offset only; switch/diode leakage and PCB leakage remain unevaluated."
+  },
+  "overload_counterexample": {
+    "source_supply_V": 1.827,
+    "carrier_gain": 0.9780907668231612,
+    "assumed_ADC_VCM_range_V": [
+      0.81,
+      0.99
+    ],
+    "DVDD_min_V": 1.62,
+    "symmetric_halfrail_min_V": -0.0834859154929577,
+    "symmetric_halfrail_max_V": 1.8834859154929577,
+    "full_rail_step_min_V": -0.9769718309859154,
+    "full_rail_step_max_V": 2.7769718309859153,
+    "interpretation": "A 1.8V amplifier alone does not qualify an AC-coupled input. A long asymmetric clipped waveform can make a full-rail step; startup initial charge also matters."
+  },
+  "passive_adapter_removal_candidates": {
+    "A-PUI": {
+      "C1": "CL10B105KP8NNNC",
+      "C2": "CL10B105KP8NNNC",
+      "C6": "CL10B105KP8NNNC",
+      "C7": "CC1210MKX7R6BB476",
+      "C8": "CL10B104KB8NNNC",
+      "R2": "0603WAF1003T5E",
+      "R4": "0603WAF1002T5E",
+      "R5": "0603WAF1002T5E",
+      "R6": "0603WAF1002T5E",
+      "R7": "0603WAF0000T5E",
+      "UA1": "OPA376AIDBVR",
+      "UA2": "TPS7A2033PDBVR"
+    },
+    "A-CMC": {
+      "C1": "CL10B105KP8NNNC",
+      "C2": "CL10B105KP8NNNC",
+      "C6": "CL10B105KP8NNNC",
+      "C7": "CC1210MKX7R6BB476",
+      "C8": "CL10B104KB8NNNC",
+      "R2": "0603WAF1003T5E",
+      "R4": "0603WAF1002T5E",
+      "R5": "0603WAF1002T5E",
+      "R6": "0603WAF1002T5E",
+      "R7": "0603WAF0000T5E",
+      "UA1": "OPA376AIDBVR",
+      "UA2": "TPS7A2033PDBVR"
+    },
+    "A-EM272": {
+      "C1": "CL10B105KP8NNNC",
+      "C2": "CL10B105KP8NNNC",
+      "C6": "CL10B105KP8NNNC",
+      "C7": "CC1210MKX7R6BB476",
+      "C8": "CL10B104KB8NNNC",
+      "R2": "0603WAF1003T5E",
+      "R4": "0603WAF1002T5E",
+      "R5": "0603WAF1002T5E",
+      "R6": "0603WAF1002T5E",
+      "R7": "0603WAF0000T5E",
+      "UA1": "OPA376AIDBVR",
+      "UA2": "TPS7A2033PDBVR"
+    }
+  },
+  "passive_adapter_power_saving": {
+    "OPA376_typical_4ch_mA": 3.04,
+    "midrail_dividers_4ch_mA": 0.66,
+    "5V_input_4ch_mW_excluding_LDO_Iq": 18.5,
+    "sleep_saving_claimed": false,
+    "assembly_components_removed_per_adapter": 12,
+    "additional_PCB_feature_removed": "JP1; not a PCBA placement"
+  },
+  "single_shunt_candidate": {
+    "status": "NORMAL_SEQUENCE_CANDIDATE_NOT_ADOPTED",
+    "part": "TMUX1112PWR",
+    "supply_V_range_required": [
+      4.5,
+      5.5
+    ],
+    "source_terminal": "GND",
+    "drain_terminal": "ANA_IN before U11",
+    "source_step_allocation_V": 3.6,
+    "series_min_ohm": 1078.0,
+    "Ron_at_datasheet_10mA_test_max_ohm_125C": 4.9,
+    "calculated_current_mA": 3.3244066857512236,
+    "calculated_clamped_excursion_V": 0.016289592760180993,
+    "logic_VIH_at_5V_min_V": 1.49,
+    "logic_VIL_at_5V_max_V": 0.87,
+    "typical_charge_injection_pC": -1.5,
+    "typical_charge_step_mV_if_1nF_node_cap": -1.5,
+    "cap_upper_allocation_F": 2.53e-06,
+    "clamp_discharge_tau_upper_s": 0.0028510570000000006,
+    "qualification": "Ron is specified with S at 0V and 10mA drawn from D (Figure 7-1), permitting an IR drop below ground in that test. Applying this to a smaller transient current is an engineering estimate, not a measured full transient guarantee. Charge injection is typical only. U19 logic margin, rail sequencing, overload and RF parasitics remain to be closed."
+  },
+  "required_before_adoption": [
+    "Choose and prove the ordinary startup/shutdown connection states, including capacitor precharge and negative switch-terminal voltage.",
+    "Set microphone-specific useful gain/headroom. Nonzero PGA SNR cannot be inferred from the 0dB specification.",
+    "Check large-signal input limits; microphone AOP is not the recorder maximum SPL.",
+    "Qualify impedance/20cm cable, leakage, filter matching and PCB parasitics; then create and verify one CAD candidate.",
+    "Price the final topology and JLC assembly, not only the deleted amplifier."
+  ]
+}

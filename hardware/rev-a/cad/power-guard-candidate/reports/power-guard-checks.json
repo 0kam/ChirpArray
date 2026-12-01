@@ -1,0 +1,433 @@
+{
+  "revision": "A17-POWER-GUARD",
+  "manufacturing_ready": false,
+  "hardware_tested": false,
+  "analog_adoption": "HOLD: DC-bias loading and high-gain headroom unresolved",
+  "boards": {
+    "carrier": {
+      "erc": 0,
+      "drc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "size_nominal_mm": [
+        120.0,
+        94.0
+      ],
+      "geometry": {
+        "via_count": 471,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 156,
+          "0.650/0.250": 2,
+          "0.500/0.250": 313
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.1,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0
+      },
+      "copper": {
+        "connected_physical_pads_per_net": {
+          "1V8_IO": 43,
+          "1V8_PDM": 23,
+          "1V8_SD": 11,
+          "3V3_AON": 18,
+          "3V3_SD": 8,
+          "5V_AN": 7,
+          "5V_EXT": 3,
+          "5V_SYS": 16,
+          "ACP_CLK_DMIC": 6,
+          "ACP_MICA": 3,
+          "ACP_MICB": 3,
+          "ACP_MICC": 3,
+          "ACP_MICD": 3,
+          "ANA_GUARD_ON_5V": 6,
+          "ANA_GUARD_ON_IO": 2,
+          "ANA_IN_1": 4,
+          "ANA_IN_2": 4,
+          "ANA_IN_3": 4,
+          "ANA_IN_4": 4,
+          "ANA_RAW_1": 3,
+          "ANA_RAW_2": 3,
+          "ANA_RAW_3": 3,
+          "ANA_RAW_4": 3,
+          "ANA_RC_1": 2,
+          "ANA_RC_2": 2,
+          "ANA_RC_3": 2,
+          "ANA_RC_4": 2,
+          "ANA_REF_1": 4,
+          "ANA_REF_2": 4,
+          "ANA_REF_3": 4,
+          "ANA_REF_4": 4,
+          "AN_PWR": 3,
+          "AON_POR_N": 2,
+          "AOUT_1": 2,
+          "AOUT_2": 2,
+          "AOUT_3": 2,
+          "AOUT_4": 2,
+          "BLE_DCC": 2,
+          "BLE_DEC4": 3,
+          "BLE_LC_MID": 2,
+          "BLE_LINK_EN": 3,
+          "BLE_RESET_N": 3,
+          "BLE_RUN_CLK": 3,
+          "BLE_RUN_DATA": 3,
+          "BLE_RX": 3,
+          "BLE_TX": 2,
+          "CD_RAW_N": 3,
+          "CT_AN": 2,
+          "CT_SD": 2,
+          "DISCHARGE_1V8": 2,
+          "DISCHARGE_5V": 2,
+          "GND": 201,
+          "INPUT_OK": 3,
+          "MAIN_OFF": 3,
+          "MAIN_RUN": 3,
+          "MIC_ARM_CLK": 2,
+          "MIC_INPUT_OK": 2,
+          "MIC_MODE": 3,
+          "MIC_PATH_EN_N": 4,
+          "MIC_POWER_ARMED": 2,
+          "MIC_SWITCH_EN_N": 4,
+          "PDM_CLK_1": 2,
+          "PDM_CLK_2": 2,
+          "PDM_CLK_3": 2,
+          "PDM_CLK_4": 2,
+          "PDM_CLK_5": 2,
+          "PDM_CLK_6": 2,
+          "PDM_CLK_7": 2,
+          "PDM_CLK_8": 2,
+          "PDM_DATA_A": 4,
+          "PDM_DATA_B": 4,
+          "PDM_DATA_C": 4,
+          "PDM_DATA_D": 4,
+          "PDM_PWR": 3,
+          "PDM_RX_A": 2,
+          "PDM_RX_B": 2,
+          "PDM_RX_C": 2,
+          "PDM_RX_D": 2,
+          "RTC_INT_N": 3,
+          "RTC_OSCI": 2,
+          "RTC_OSCO": 2,
+          "RTC_SCL": 3,
+          "RTC_SDA": 3,
+          "SD_A_CLK": 2,
+          "SD_A_CMD": 2,
+          "SD_A_DAT0": 2,
+          "SD_A_DAT1": 2,
+          "SD_A_DAT2": 2,
+          "SD_A_DAT3": 2,
+          "SD_A_PWR": 3,
+          "SD_CARD_CLK": 2,
+          "SD_CARD_CMD": 2,
+          "SD_CARD_DAT0": 2,
+          "SD_CARD_DAT1": 2,
+          "SD_CARD_DAT2": 2,
+          "SD_CARD_DAT3": 2,
+          "SD_CARD_PWR": 3,
+          "SD_CD_N": 3,
+          "SD_CLK": 2,
+          "SD_CMD": 2,
+          "SD_DAT0": 2,
+          "SD_DAT1": 2,
+          "SD_DAT2": 2,
+          "SD_DAT3": 2,
+          "SD_DETECT_EN": 3,
+          "SD_IO_EN_N": 4,
+          "SD_SW": 2,
+          "SD_VSET": 2,
+          "SPR_UART2_RX": 3,
+          "SPR_UART2_TX": 2,
+          "SWCLK": 2,
+          "SWDIO": 2,
+          "U12_CLK1": 3,
+          "U12_CLK2": 3,
+          "U13_CLK1": 3,
+          "U13_CLK2": 3
+        },
+        "scope": "Native copper connectivity only; no electrical or timing validation."
+      },
+      "pcba_components": 164
+    },
+    "PWR12": {
+      "erc": 0,
+      "drc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "size_nominal_mm": [
+        50.0,
+        50.0
+      ],
+      "geometry": {
+        "via_count": 81,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 50,
+          "0.500/0.250": 17,
+          "0.650/0.250": 12,
+          "0.650/0.300": 2
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.08,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [
+          {
+            "via_uuid": "6b523b0e-02e0-4350-b7d2-4166434b00ae",
+            "via_mm": [
+              21.78,
+              28.5
+            ],
+            "pad": "U102.4",
+            "mask_bbox_to_hole_mm": 0.08
+          }
+        ],
+        "footprints_back_side": 0
+      },
+      "copper": {
+        "connected_physical_pads_per_net": {
+          "/12V_BAT": 2,
+          "/3V3_AON": 9,
+          "/5V_EXT": 6,
+          "/BAT_FUSED": 2,
+          "/BST_5V": 2,
+          "/BST_AON": 2,
+          "/FB_5V": 3,
+          "/FB_AON": 4,
+          "/GND": 48,
+          "/INPUT_DIV_MID": 2,
+          "/INPUT_OK": 3,
+          "/INPUT_SENSE": 3,
+          "/INTVCC_AON": 2,
+          "/MAIN_RUN": 3,
+          "/PMOS_GATE": 3,
+          "/RT_AON": 2,
+          "/SS_5V": 2,
+          "/SS_AON": 2,
+          "/SW_5V": 3,
+          "/SW_AON": 3,
+          "/VIN_PROTECTED": 14,
+          "/VIN_RESERVE": 22
+        },
+        "scope": "Native copper connectivity only; no electrical or timing validation."
+      },
+      "pcba_components": 62
+    },
+    "PDM-mic": {
+      "erc": 0,
+      "drc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "size_nominal_mm": [
+        18.0,
+        18.0
+      ],
+      "geometry": {
+        "via_count": 17,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 17
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.175,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0
+      },
+      "copper": {
+        "connected_physical_pads_per_net": {
+          "/1V8_PDM": 3,
+          "/GND": 6,
+          "/LR_SEL": 2,
+          "/MIC_DATA": 2,
+          "/PDM_CLK": 2,
+          "/PDM_DATA": 2
+        },
+        "scope": "Native copper connectivity only; no electrical or timing validation."
+      },
+      "pcba_components": 4
+    },
+    "A-PUI": {
+      "erc": 0,
+      "drc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "size_nominal_mm": [
+        31.999999999999996,
+        24.0
+      ],
+      "geometry": {
+        "via_count": 23,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 23
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.107391,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0
+      },
+      "copper": {
+        "connected_physical_pads_per_net": {
+          "/3V0_BIAS": 3,
+          "/3V3_AMP": 5,
+          "/5V_AN": 7,
+          "/AMP_FB": 4,
+          "/AMP_IN": 3,
+          "/AMP_OUT": 4,
+          "/AOUT": 2,
+          "/BIAS_FILTER": 3,
+          "/GND": 16,
+          "/MIC_PLUS": 3,
+          "/VREF": 5
+        },
+        "scope": "Native copper connectivity only; no electrical or timing validation."
+      },
+      "pcba_components": 20
+    },
+    "A-CMC": {
+      "erc": 0,
+      "drc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "size_nominal_mm": [
+        31.999999999999996,
+        24.0
+      ],
+      "geometry": {
+        "via_count": 22,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 22
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.107391,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0
+      },
+      "copper": {
+        "connected_physical_pads_per_net": {
+          "/2V0_BIAS": 3,
+          "/3V3_AMP": 5,
+          "/5V_AN": 7,
+          "/AMP_FB": 4,
+          "/AMP_IN": 3,
+          "/AMP_OUT": 4,
+          "/AOUT": 2,
+          "/BIAS_FILTER": 3,
+          "/GND": 16,
+          "/MIC_PLUS": 3,
+          "/VREF": 5
+        },
+        "scope": "Native copper connectivity only; no electrical or timing validation."
+      },
+      "pcba_components": 20
+    },
+    "A-EM272": {
+      "erc": 0,
+      "drc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "size_nominal_mm": [
+        31.999999999999996,
+        24.0
+      ],
+      "geometry": {
+        "via_count": 24,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 24
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.11,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0
+      },
+      "copper": {
+        "connected_physical_pads_per_net": {
+          "/3V3_AMP": 5,
+          "/5V_AN": 5,
+          "/AMP_FB": 4,
+          "/AMP_IN": 3,
+          "/AMP_OUT": 4,
+          "/AOUT": 2,
+          "/BIAS_FILTER": 3,
+          "/GND": 13,
+          "/MIC_PLUS": 3,
+          "/VREF": 5
+        },
+        "scope": "Native copper connectivity only; no electrical or timing validation."
+      },
+      "pcba_components": 17
+    }
+  },
+  "sha256": {
+    "recording-nets.csv": "ccd5cd4de8809dec18be466e32600f204aa368ebcb71e49aeacfc7ce901f28f3",
+    "carrier_sd_power.kicad_sch": "0157c8b98ad4377ad907015472a18c9b49c8d5b5b4d9b691fccbc96666ff0f85",
+    "carrier.kicad_pro": "12238c459f528fff027d18c6b634f100d21ad40e3f39e4da8303dae0885df08c",
+    "ChirpArray.kicad_sym": "a26160a6d6fea91662e64fdacb133e9c6645cd182cef28f782f5f87d181595fb",
+    "recording-bom.csv": "262089773193a182a0aa0a467dd3ffde60721591b53083ff2931ee9ab106c92d",
+    "A-CMC.kicad_sch": "cd41c9c22bf6495fd33ec41ef6652e06d18e138c3fc6e7827249d9c10d3d8764",
+    "carrier_mic_guard.kicad_sch": "05d376c40c87a1d442860ef7b8c74cf9dbce456be81f1b3635c43750275fab0a",
+    "PDM-mic.kicad_pro": "945775438199718f19601287ca5c3d896c5f2b6ed35af9ac66f657a284e3840a",
+    "A-EM272.kicad_pro": "9e7c7fbef18478ae2623022815ca6c1b65e2552e955a0f8dbb56fae5f5a46ded",
+    "carrier_analog_guard.kicad_sch": "ef4ab591ff02113c04112a097cd62f0fbe78ea6b0a4cc6c588e4a42381fe8518",
+    "PDM-mic.kicad_sch": "785f832afeb95ff7e4401b6c6764d804d4270adf4dca17ab39f5c08158fe8c26",
+    "PWR12.kicad_prl": "f67a9f00918d08f840052b957be9e5ecc41157e9518705927a792caec1ed3093",
+    "A-PUI.kicad_pcb": "b7da9fe3077d94ff2321c04e4f00c0842c51ce9fe8d022cf5fd95047a5552d90",
+    "carrier_spresense.kicad_sch": "55d38297430dce551c282e8f4472d0946b6d63db06e78bede3f4657118e39255",
+    "A-EM272.kicad_sch": "e1c7046ee641976942accc327a7bf2454dec41ffc6f3390a179ce3f96a428c21",
+    "PWR12.kicad_pcb": "9fde8f1604b764212624687ea7f3dbdcc0a79f1bd50925edd9626b34a0baf8ca",
+    "A-PUI.kicad_prl": "2da6ace4ae76aadb15e89b6a220eec57026df72c54a67e8d96c5e0500f650dc5",
+    "carrier.kicad_sch": "8b2759c4085892e4d02870a73ede9a11d2648a86b7ec40312c842f62e0ea9e73",
+    "A-CMC.kicad_pro": "16b4e725d7f3714160e66a7465b5649bf32f1c3d95cd5e9c0227a521de95d066",
+    "carrier_pdm.kicad_sch": "fd16ef4aec47ee36b0ae151908f32c1e6580d3a542485b2fe3c92a3fb3b68082",
+    "carrier_mic_mode.kicad_sch": "bd9b90f044b3e9620b194192dd630396a0aa3d2a16b6739456542eebf14661db",
+    "placement.csv": "aa97ed7a89f2c394683dbf0da5c897bb9d75613caf827f542393024d68edd7b7",
+    "carrier.kicad_prl": "405cafbacb54803b3f73763dc74689efbd89dc27687e7baff0108179d2fca4fe",
+    "A-PUI.kicad_sch": "a0f9d0b91053cb9ccb93ec049cbaabe7e1847da9e01912077cec483b23952c38",
+    "carrier_control.kicad_sch": "af2928ffc066d0edababca337c445748ee46573361cf8c4f1f2be6d8b7dac193",
+    "PDM-mic.kicad_pcb": "a189c65942e6f96d53765f66990c2adc109ab0f50ccc99686f24f38e29dd36d9",
+    "A-EM272.kicad_pcb": "b900580ba4c0e3af8adeb0a3d0d48690b156547e84b974082618bd16eccb2c08",
+    "carrier_analog.kicad_sch": "711575669d91415bd82a7c230afee7d1fe9af14df1d424751ccdceba1f977dd8",
+    "PDM-mic.kicad_prl": "c60aede574a30ef0161351b33f78f9dca6bfb3efbf281fa0f93383aae14fa6de",
+    "PWR12.kicad_sch": "70d864286d40e247aad6735ec87dbd5992e7bca591fb1631c7c567bc5e6d1274",
+    "carrier_sd_bus.kicad_sch": "b8c227f62fa7bfed94ca0774a31a8ea068a1a4412e20bff38e1c0c45625c42b7",
+    "carrier.kicad_pcb": "90a449bc11fdd47979c928b401b85df578c97557eb025d6e0ee0816401301047",
+    "A-EM272.kicad_prl": "7e3de529b67d1f3dd9fe0c34ba15ab55888937b8867d2c8ca261ff1873d7c6f0",
+    "PWR12.kicad_pro": "08c3877e71cf99905278f72029619b27fa351cf21fa9d0238b75e42cf899ad97",
+    "A-CMC.kicad_pcb": "4b737a86c7e38e03894ee865d8c43207db4ce85be4029ccd0482264a33c11e18",
+    "carrier_pdm_receiver.kicad_sch": "4f5965631262df1b367f1777ef5beb1b4e0a5b01ca59936f6a74fa0d3b8fcd56",
+    "A-CMC.kicad_prl": "5c5b2fe26eb55865e579f31e2e345d6887317117684c05a5b6d3eddf7837a7e5",
+    "A-PUI.kicad_pro": "6e9e3e43c60e2b75c98621d0bb1a8afd2c43517ccf757cbee2a189a8ba412ea0",
+    "BOM-candidate/A-PUI-BOM.csv": "d6cbc49b8cc9eeac3cb6e4ca579cf13bb209fa8199aec63b3359b027abd5cd7b",
+    "BOM-candidate/PWR12-CPL-UNCONFIRMED.csv": "b0e7838ccb2c4b4448617d4173842fd8a2e7367ea00d8ecbbe8c4659186cefd6",
+    "BOM-candidate/A-CMC-BOM.csv": "3c003d6144a035e9334b58f6107ff10e228c197cf558ce46e9068e5f6a3bd9d4",
+    "BOM-candidate/A-CMC-CPL-UNCONFIRMED.csv": "e5f41f4c6cd75eac2054ad0c3cfa8b2c3646191f94911d8b20905c2cb2fd3205",
+    "BOM-candidate/A-EM272-BOM.csv": "2a2b597b5b56354f7731c551e19da6702c0bd12f9b5a6847df321ef737d29c45",
+    "BOM-candidate/PDM-mic-BOM.csv": "e10235d87e4cd63d541642ceb94a94db2566b66a7430d875768d171411acc04d",
+    "BOM-candidate/PWR12-BOM.csv": "12306eeff6225c10a5d2421c6c08543e31c03c88a41a958c9dd384e7de8c499a",
+    "BOM-candidate/A-EM272-CPL-UNCONFIRMED.csv": "8f9219aba4b954f3612c38daaa7c9dd111152b3f48cd4eddb173462863c85823",
+    "BOM-candidate/PDM-mic-CPL-UNCONFIRMED.csv": "ce977146a269756cf006836f400cb16de1401629d98f204241d3868af836544d",
+    "BOM-candidate/A-PUI-CPL-UNCONFIRMED.csv": "e5f41f4c6cd75eac2054ad0c3cfa8b2c3646191f94911d8b20905c2cb2fd3205",
+    "BOM-candidate/carrier-BOM.csv": "5cf28302eda6b4c2a3000e60619b05045426db36ba92c71cd929a310edf582a5",
+    "BOM-candidate/carrier-CPL-UNCONFIRMED.csv": "44a96a5d386a8375bccce335f295c417f3e48c9e282625d84bc457e22d8cd963",
+    "ChirpArray.pretty/L_TDK_SPM5030T.kicad_mod": "6704af0137500d54d0e65af9ca261c89852917deacd32b670653a5bde437781f",
+    "ChirpArray.pretty/D_ST_SMB_Flat.kicad_mod": "884cddc73452db8396d6d76a22bcaa112517e82bbda93e7ba9af83768d9e4525",
+    "ChirpArray.pretty/L_Coilcraft_XFL3010.kicad_mod": "ef965c0ede0fa8c564356104deed65d69429d43b16564f7d1df2b49d360f7073",
+    "ChirpArray.pretty/SWD_Pogo_2x03_P2.54mm.kicad_mod": "58fa7853acf6f6ea8fd43b06cff8743a51903b9da53c2292be28e7e86dfc42df",
+    "ChirpArray.pretty/Harwin_M50-3600542.kicad_mod": "8d3ce3d07930076e5b372e289433e5188fa707ce54c578c91fe0a0eeddecfe62",
+    "ChirpArray.pretty/L_Cjiang_FXL0530.kicad_mod": "bfb5f5e84f4645da97fe99d303b6a7a37343f607ee666efa142fd3f552bcd482",
+    "ChirpArray.pretty/E73_2G4M04S1B_Study.kicad_mod": "4ba726c0c9b4ba709d61fbcc2cadc79c5950dc5a751eb8da206e4385c188fbf8",
+    "ChirpArray.pretty/TI_DCK0006A.kicad_mod": "f0c54cf059b9d0727839da3c4b648996a9619f1c7718afaac3a7eea0640b943b",
+    "ChirpArray.pretty/L_Murata_DFE201612E.kicad_mod": "5fb46d460c61463281f1acd7e84e51470e57e208be67894343460e858d973a5e",
+    "ChirpArray.pretty/Raytac_MDBT42Q_RevA.kicad_mod": "3aed3ee2ca1a86f40fcb0ef9efcc8c898b7dccf1645e3a5bc4374a0d3bc901a2",
+    "ChirpArray.pretty/IM73D122V01.kicad_mod": "d040061ce830d3e2c449514e71ef70504b73f32b6b6c7594b86717c892aeedde",
+    "ChirpArray.pretty/TI_DCT0008A.kicad_mod": "22ecc35683e5485e2b0e96c04f139907ffd0ca061c235ecc8963728a80e012e7",
+    "ChirpArray.pretty/L_TDK_VLS3015CX.kicad_mod": "010bf1ffc7bff9b39d04d2869606f962f80344a89bd7c159ad872bc6ce6bbfcd",
+    "ChirpArray.pretty/ECM_Lead_Wire_Pads.kicad_mod": "2ef55000ace99c97d681fd2b0e0c28bab51759e832cf6ed1cedbd683ecc51c52",
+    "reports/A-PUI-positions.csv": "42f50f5017d1a5fdd69d7ef84304a6cef61bb1a24e0c9c455d4d3b298fe2eefa",
+    "reports/A-EM272-positions.csv": "3ab32f8cb252a50f9c81150c85a58aaab8a65b9879b6dda7273d16b8134594f4",
+    "reports/A-CMC-positions.csv": "7e7f15fff4afe26b3f29f10810df5bd645bb6a671ac6830d6afb053a75797a5a",
+    "reports/PDM-mic-positions.csv": "14f2ba203575b35b2945b855edcf7bb0f8865703a49602a4a0e989bacca39f17",
+    "reports/carrier-positions.csv": "9f8b3f40fec06225184b5e885442f2f2a35e7b3fadf3352c7ce6d05508fe2a2a",
+    "reports/PWR12-positions.csv": "93066b2759530a946fdbffa69275bf93f5f48b001997b1b5e601a8442e342996"
+  }
+}

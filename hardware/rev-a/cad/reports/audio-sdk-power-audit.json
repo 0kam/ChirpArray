@@ -1,0 +1,139 @@
+{
+  "date": "2026-09-20",
+  "scope": "Read-only source and installed archive audit; no firmware build, flash, or hardware timing test",
+  "installed_sdk_build": "SDK3.4.7-bb9c667",
+  "public_source_tag": "v3.4.7",
+  "nuttx_submodule_commit": "a98b7ce090a0db5aa36c0feced496592735c5c57",
+  "whole_build_source_identity_proven": false,
+  "source_files": [
+    {
+      "url": "https://github.com/sonydevworld/spresense/blob/v3.4.7/sdk/modules/audio/manager/audio_manager.cpp",
+      "sha256": "a5d219d9b0d3e86ad6ed2f2e62663df585ea3002ed4b3c77e3219e9aaa081df3"
+    },
+    {
+      "url": "https://github.com/SPRESENSE/nuttx/blob/a98b7ce090a0db5aa36c0feced496592735c5c57/boards/arm/cxd56xx/common/src/cxd56_audio.c",
+      "sha256": "3c4a3063956c52542fd856eafdc88c7ff0efe3a7545010cb5278eb19ed6cb6c0"
+    },
+    {
+      "url": "https://github.com/SPRESENSE/nuttx/blob/a98b7ce090a0db5aa36c0feced496592735c5c57/boards/arm/cxd56xx/drivers/audio/cxd56_audio.c",
+      "sha256": "c42dde9734d08040538a7985adfb32c6cbfd988188a48c734ba6141acbfee5f4"
+    },
+    {
+      "url": "https://github.com/SPRESENSE/nuttx/blob/a98b7ce090a0db5aa36c0feced496592735c5c57/boards/arm/cxd56xx/drivers/audio/cxd56_audio_analog.c",
+      "sha256": "3afed673116b63f9e444504ec8dca0d619118574f8477e5022534f32b6158554"
+    }
+  ],
+  "installed_files": [
+    {
+      "path_relative_to_SPRESENSE_package": "hardware/spresense/3.4.7/libraries/Audio/Audio.cpp",
+      "sha256": "082d76cbd029f2d267447811df0b4a5a36d8af592b829b9f4300dd5dde06dbba"
+    },
+    {
+      "path_relative_to_SPRESENSE_package": "tools/spresense-sdk/3.4.7/spresense/release/nuttx/include/nuttx/config.h",
+      "sha256": "38ec4da7b7e1bf302b1701c456226e4108e0fa9c56e69af62f567bf1bdb0021d"
+    },
+    {
+      "path_relative_to_SPRESENSE_package": "tools/spresense-sdk/3.4.7/spresense/release/nuttx/include/nuttx/version.h",
+      "sha256": "8e291372351770f20bcebdbfdab9966158ba824395c4f55945a85917c1930aec"
+    },
+    {
+      "path_relative_to_SPRESENSE_package": "tools/spresense-sdk/3.4.7/spresense/release/nuttx/libs/libmodules.a",
+      "sha256": "ed0012f72a4c6ba2686d9d0328bbdda5dc9a863c7cd91bb143c3de43fccd152e"
+    },
+    {
+      "path_relative_to_SPRESENSE_package": "tools/spresense-sdk/3.4.7/spresense/release/nuttx/libs/libdrivers.a",
+      "sha256": "57dc3d1531349ef8b6df9905148eb018eceeceffa3c3ecbf5a3184d01104a13e"
+    },
+    {
+      "path_relative_to_SPRESENSE_package": "tools/spresense-sdk/3.4.7/spresense/release/nuttx/libs/libboard.a",
+      "sha256": "15df685f10a95a8355febf8ce5287e7d521be553a41877f56b6503078955cad0"
+    }
+  ],
+  "installed_call_checks": [
+    {
+      "archive": "libmodules.a",
+      "section": ".text._ZN5Wien212AudioManager18deactivateRecorderEv",
+      "required_callees": [
+        "powerOffBaseBand"
+      ],
+      "relocations": [
+        "4: R_ARM_THM_CALL\tcxd56_audio_dis_i2s_io",
+        "c: R_ARM_THM_CALL\tWien2::AudioManager::powerOffBaseBand(unsigned char)"
+      ],
+      "passed": true
+    },
+    {
+      "archive": "libmodules.a",
+      "section": ".text._ZN5Wien212AudioManager16powerOffBaseBandEh",
+      "required_callees": [
+        "cxd56_audio_dis_input",
+        "cxd56_audio_poweroff"
+      ],
+      "relocations": [
+        "10: R_ARM_THM_CALL\tcxd56_audio_dis_input",
+        "24: R_ARM_THM_CALL\tcxd56_audio_dis_output",
+        "40: R_ARM_THM_CALL\tcxd56_audio_poweroff"
+      ],
+      "passed": true
+    },
+    {
+      "archive": "libdrivers.a",
+      "section": ".text.cxd56_audio_poweroff",
+      "required_callees": [
+        "cxd56_audio_analog_poweroff"
+      ],
+      "relocations": [
+        "a: R_ARM_THM_CALL\tcxd56_audio_power_off",
+        "12: R_ARM_THM_CALL\tcxd56_audio_analog_poweroff",
+        "1a: R_ARM_THM_CALL\tcxd56_audio_irq_disable",
+        "1e: R_ARM_THM_CALL\tcxd56_audio_irq_detach",
+        "22: R_ARM_THM_CALL\tboard_audio_finalize"
+      ],
+      "passed": true
+    },
+    {
+      "archive": "libdrivers.a",
+      "section": ".text.cxd56_audio_analog_poweroff",
+      "required_callees": [
+        "board_aca_power_control"
+      ],
+      "relocations": [
+        "2: R_ARM_THM_CALL\tcxd56_audio_clock_disable",
+        "6: R_ARM_THM_CALL\tcxd56_audio_aca_poweroff",
+        "12: R_ARM_THM_CALL\tboard_aca_power_control"
+      ],
+      "passed": true
+    },
+    {
+      "archive": "libboard.a",
+      "section": ".text.board_aca_power_control",
+      "required_callees": [
+        "board_power_control",
+        "cxd56_gpio_write"
+      ],
+      "relocations": [
+        "10: R_ARM_THM_CALL\tcxd56_gpio_config",
+        "28: R_ARM_THM_CALL\tcxd56_gpio_write",
+        "3a: R_ARM_THM_CALL\tboard_power_control",
+        "50: R_ARM_THM_CALL\tboard_power_control",
+        "5a: R_ARM_THM_CALL\tcxd56_gpio_write",
+        "6c: R_ARM_THM_CALL\tcxd56_gpio_write",
+        "7e: R_ARM_THM_CALL\tboard_power_control",
+        "96: R_ARM_THM_CALL\tboard_power_control"
+      ],
+      "passed": true
+    }
+  ],
+  "manually_reviewed_arguments": [
+    "deactivateRecorder passes BB_POWER_INPUT=1",
+    "analog_poweroff passes target=3 and en=false to board_aca_power_control",
+    "board_aca_power_control asserts reset before AVDD/DVDD removal; DVDD uses POWER_AUDIO_DVDD=PMIC_LSW(2)=0x104"
+  ],
+  "requirement": "Isolate U11 before calling setReadyMode; normal recorder shutdown can turn off audio DVDD before that API returns.",
+  "unresolved": [
+    "U11 OFF timing and rail-collapse hardware interlock",
+    "BAT54S cold-temperature clamp margin",
+    "Unexpected loss of audio DVDD"
+  ],
+  "manufacturing_release": false
+}

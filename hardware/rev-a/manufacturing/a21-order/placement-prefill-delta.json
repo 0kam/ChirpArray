@@ -1,0 +1,82 @@
+[
+  {
+    "board": "carrier",
+    "reference": "U25",
+    "mpn": "SN74AUP1G126DBVR",
+    "before": {
+      "Designator": "U25",
+      "Mid X": "88.000000",
+      "Mid Y": "49.000000",
+      "Layer": "Top",
+      "Rotation": "0.000000"
+    },
+    "after": {
+      "Designator": "U25",
+      "Mid X": "88.000000",
+      "Mid Y": "49.000000",
+      "Layer": "Top",
+      "Rotation": "180.000000"
+    },
+    "basis": "Prior JLC model correction; current preview still required"
+  },
+  {
+    "board": "carrier",
+    "reference": "U26",
+    "mpn": "SN74AUP1G126DBVR",
+    "before": {
+      "Designator": "U26",
+      "Mid X": "88.000000",
+      "Mid Y": "58.000000",
+      "Layer": "Top",
+      "Rotation": "0.000000"
+    },
+    "after": {
+      "Designator": "U26",
+      "Mid X": "88.000000",
+      "Mid Y": "58.000000",
+      "Layer": "Top",
+      "Rotation": "180.000000"
+    },
+    "basis": "Prior JLC model correction; current preview still required"
+  },
+  {
+    "board": "A-EM272",
+    "reference": "UA3",
+    "mpn": "TPS22918DBVR",
+    "before": {
+      "Designator": "UA3",
+      "Mid X": "9.000000",
+      "Mid Y": "6.000000",
+      "Layer": "Top",
+      "Rotation": "0.000000"
+    },
+    "after": {
+      "Designator": "UA3",
+      "Mid X": "9.000000",
+      "Mid Y": "6.000000",
+      "Layer": "Top",
+      "Rotation": "180.000000"
+    },
+    "basis": "Prior JLC model correction; current preview still required"
+  },
+  {
+    "board": "PDM-MP34",
+    "reference": "JD0",
+    "mpn": "BM06B-GHS-TBT(LF)(SN)",
+    "before": {
+      "Designator": "JD0",
+      "Mid X": "9.000000",
+      "Mid Y": "5.000000",
+      "Layer": "Top",
+      "Rotation": "0.000000"
+    },
+    "after": {
+      "Designator": "JD0",
+      "Mid X": "9.000000",
+      "Mid Y": "5.000000",
+      "Layer": "Top",
+      "Rotation": "180.000000"
+    },
+    "basis": "Prior JLC model correction; current preview still required"
+  }
+]

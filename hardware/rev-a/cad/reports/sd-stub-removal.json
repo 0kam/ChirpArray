@@ -1,0 +1,292 @@
+{
+  "stage": "A-routing-7",
+  "reason": "Remove DNP pull-up stubs; retain TXS02612 internal CMD/DAT pull-ups",
+  "source": "https://www.ti.com/lit/ds/symlink/txs02612.pdf#page=4",
+  "before_sha256": "71726bb48267d7a1baf03645c0b2982f808726f09f6a56b7efad762958a54ace",
+  "after_sha256": "a987597e396598501b4adab0ee3c3434e94c735c302f0047fb325a6e1d3a7472",
+  "removed_refs": [
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14"
+  ],
+  "lanes": {
+    "CMD": {
+      "main_length_mm": 6.9346,
+      "removed_items": 7,
+      "removed_segment_length_mm": 13.4627,
+      "kept_track_uuids": [
+        "19a1f63a-4c55-425f-951c-7b930641a721",
+        "3339bc01-3367-44ed-8297-d0cbfa803e73",
+        "65730692-8a19-4c36-a5ff-aa2156ef5e26",
+        "6b3b37ba-a86f-4718-8538-ed05cb621791",
+        "6c4860a0-b853-4326-b639-72a467af3606",
+        "747009cd-80d2-45fe-b716-09e0a2efe860",
+        "7be2ccff-8a44-4b9f-81ee-76f42c6ef87a",
+        "89031fef-8b79-433b-8769-a917a1757248"
+      ]
+    },
+    "DAT0": {
+      "main_length_mm": 5.5214,
+      "removed_items": 11,
+      "removed_segment_length_mm": 19.5515,
+      "kept_track_uuids": [
+        "1a813ff8-bc9b-442b-a130-9febd2433f0d",
+        "31fdaefb-230e-44d4-8d40-be53c3f1cd7a",
+        "872f6f2f-2d7f-4761-9229-099f455603b4"
+      ]
+    },
+    "DAT1": {
+      "main_length_mm": 10.2796,
+      "removed_items": 6,
+      "removed_segment_length_mm": 20.2796,
+      "kept_track_uuids": [
+        "1690538b-2529-4858-9200-43698e29be9f",
+        "195e6238-8e6c-43b0-bb7b-828c268d66f1",
+        "1fb3d755-3bcf-45ca-b745-b95e576ba57c",
+        "6995ffcf-98f6-42f2-a2e5-fa92dad39bb0",
+        "bdd2c117-c4c6-4a2f-9b0b-b4cd8a3b6d95",
+        "cb58dcda-c819-430f-8b54-8171861a942e",
+        "cd3b7c21-a7e1-4605-9842-b412f7056e89",
+        "db7fc03a-d78e-434f-99fa-7b4e0ed248ad"
+      ]
+    },
+    "DAT2": {
+      "main_length_mm": 4.1513,
+      "removed_items": 9,
+      "removed_segment_length_mm": 12.1133,
+      "kept_track_uuids": [
+        "35005982-8883-4c91-ab8c-5c744b1a574e",
+        "46288148-1d88-4ac8-9d86-af56e831d371",
+        "4abc65f6-5706-4b32-ac40-78b4e82ac6d1"
+      ]
+    },
+    "DAT3": {
+      "main_length_mm": 3.9028,
+      "removed_items": 10,
+      "removed_segment_length_mm": 14.9112,
+      "kept_track_uuids": [
+        "277061f2-008b-4246-a5ab-2aec23b09011",
+        "8574fbfc-6cc9-498b-90e4-27bd3ccf5254",
+        "ea9dd4d0-5c9c-40fd-be3a-f51dc167a9ed"
+      ]
+    }
+  },
+  "removed_tracks": [
+    {
+      "net": "SD_CARD_CMD",
+      "uuid": "8e55fc4d-7317-4701-9f25-afbcf41ce93e"
+    },
+    {
+      "net": "SD_CARD_CMD",
+      "uuid": "af2fc4c8-980d-4efb-aaab-fd259f528cfa"
+    },
+    {
+      "net": "SD_CARD_CMD",
+      "uuid": "34a60162-1667-4eb1-a64e-10f0c68b40c4"
+    },
+    {
+      "net": "SD_CARD_CMD",
+      "uuid": "45a2d8a2-d6fa-4096-847d-5e2904b03e9c"
+    },
+    {
+      "net": "SD_CARD_CMD",
+      "uuid": "c6fe65f5-a598-49bc-ba1c-286c17281964"
+    },
+    {
+      "net": "SD_CARD_CMD",
+      "uuid": "c7045c9b-e9de-4a28-9c12-d6fb71f96cd5"
+    },
+    {
+      "net": "SD_CARD_CMD",
+      "uuid": "e5108046-ca6f-4733-890d-2fad775da5c4"
+    },
+    {
+      "net": "SD_CARD_DAT0",
+      "uuid": "08c652ee-1447-4392-93f5-85c565b5c0d4"
+    },
+    {
+      "net": "SD_CARD_DAT0",
+      "uuid": "adec71e5-c239-4ad9-8e63-3ec29d9752f7"
+    },
+    {
+      "net": "SD_CARD_DAT0",
+      "uuid": "9abc25ac-be7a-4af5-8c93-cba5eb8529f4"
+    },
+    {
+      "net": "SD_CARD_DAT0",
+      "uuid": "e8ea28e6-5fe6-4687-b428-9cc6c70151ae"
+    },
+    {
+      "net": "SD_CARD_DAT0",
+      "uuid": "05dd6380-1626-413c-a6a5-ebec4b5b6539"
+    },
+    {
+      "net": "SD_CARD_DAT0",
+      "uuid": "1bb43645-2031-4474-9f56-c426f837674c"
+    },
+    {
+      "net": "SD_CARD_DAT0",
+      "uuid": "79ef433e-de4a-4cf4-a7bb-23a9c9958c4f"
+    },
+    {
+      "net": "SD_CARD_DAT0",
+      "uuid": "952c29c3-f17b-41d2-b524-0ce326733b5b"
+    },
+    {
+      "net": "SD_CARD_DAT0",
+      "uuid": "9a77a41e-803b-4e44-84d0-30384b2d4378"
+    },
+    {
+      "net": "SD_CARD_DAT0",
+      "uuid": "a5d97e63-6f9d-4032-9181-0e72ecb29c67"
+    },
+    {
+      "net": "SD_CARD_DAT0",
+      "uuid": "a873ed64-03cd-40ee-97c2-d36a5cdce647"
+    },
+    {
+      "net": "SD_CARD_DAT1",
+      "uuid": "0490f912-02fc-4e90-9302-740943ebc1d4"
+    },
+    {
+      "net": "SD_CARD_DAT1",
+      "uuid": "ccfe10d1-c4e7-4ebe-882b-8d984dfce27b"
+    },
+    {
+      "net": "SD_CARD_DAT1",
+      "uuid": "050bf101-de8e-4134-8c06-827c0e1a08bc"
+    },
+    {
+      "net": "SD_CARD_DAT1",
+      "uuid": "a63e10f3-6975-40c9-8947-84c41ee6428c"
+    },
+    {
+      "net": "SD_CARD_DAT1",
+      "uuid": "cdb9a44e-9b15-4b73-964f-bfa5e1b24dfe"
+    },
+    {
+      "net": "SD_CARD_DAT1",
+      "uuid": "d53138cc-0255-4601-bb11-bd29b5de79a7"
+    },
+    {
+      "net": "SD_CARD_DAT2",
+      "uuid": "a25f6ae6-2dc6-48ca-b795-72e2e643f571"
+    },
+    {
+      "net": "SD_CARD_DAT2",
+      "uuid": "dd039092-0594-487b-a558-ef953c1bd0f3"
+    },
+    {
+      "net": "SD_CARD_DAT2",
+      "uuid": "23097383-5a05-405c-b3f7-6bbd4494070e"
+    },
+    {
+      "net": "SD_CARD_DAT2",
+      "uuid": "d75d11ed-c570-42f1-bc79-1ac74fc68401"
+    },
+    {
+      "net": "SD_CARD_DAT2",
+      "uuid": "6a14dfa7-bef0-4d72-b1ad-179dfd57d2e9"
+    },
+    {
+      "net": "SD_CARD_DAT2",
+      "uuid": "782cd2c5-c8f6-423a-bd4f-ece03150b597"
+    },
+    {
+      "net": "SD_CARD_DAT2",
+      "uuid": "984013a5-4f2c-4fa0-b0cc-58c7b86ed8e3"
+    },
+    {
+      "net": "SD_CARD_DAT2",
+      "uuid": "ad02b82c-b688-49e6-9079-f39604a45460"
+    },
+    {
+      "net": "SD_CARD_DAT2",
+      "uuid": "f777d5fd-c641-4df4-81e9-c8aaf169b19c"
+    },
+    {
+      "net": "SD_CARD_DAT3",
+      "uuid": "94e6c6b8-71fe-445b-af3b-c9e54b0a658f"
+    },
+    {
+      "net": "SD_CARD_DAT3",
+      "uuid": "debf927f-efb7-4a5f-a476-522a524c4454"
+    },
+    {
+      "net": "SD_CARD_DAT3",
+      "uuid": "65e5f2d8-c21a-4657-acc8-81667ab2517f"
+    },
+    {
+      "net": "SD_CARD_DAT3",
+      "uuid": "7122a6a8-dddf-44b3-8e32-57d85b6e005d"
+    },
+    {
+      "net": "SD_CARD_DAT3",
+      "uuid": "1b8c0f36-510b-43bf-a10f-948b2cfcaba7"
+    },
+    {
+      "net": "SD_CARD_DAT3",
+      "uuid": "29b39a5b-c3a3-4c79-a2c6-fe791f67ab63"
+    },
+    {
+      "net": "SD_CARD_DAT3",
+      "uuid": "ac2010ed-e78a-4bb7-b035-54d0e8077112"
+    },
+    {
+      "net": "SD_CARD_DAT3",
+      "uuid": "b25dfce8-36c4-46e6-8f30-130d5cee1308"
+    },
+    {
+      "net": "SD_CARD_DAT3",
+      "uuid": "efde6e1f-5f04-44a6-8ff4-06a7132cee0a"
+    },
+    {
+      "net": "SD_CARD_DAT3",
+      "uuid": "fa5dee9a-d639-4190-8aa1-19d11fd2b64f"
+    },
+    {
+      "net": "3V3_SD",
+      "uuid": "2d32e42f-d69d-47d7-b036-3012e7d9f777"
+    },
+    {
+      "net": "3V3_SD",
+      "uuid": "5614c0f6-d546-45bd-88e7-0ef5508f6a7e"
+    },
+    {
+      "net": "3V3_SD",
+      "uuid": "82f2c6ba-a953-4f58-8bf7-e6fdaba293b3"
+    },
+    {
+      "net": "3V3_SD",
+      "uuid": "9e088e7e-6188-4475-b180-b02fae61fc08"
+    },
+    {
+      "net": "3V3_SD",
+      "uuid": "e0befb62-7a91-4446-91d3-d69a7736e23a"
+    },
+    {
+      "net": "3V3_SD",
+      "uuid": "e5689c8a-e4e6-497a-8fb7-9f67cf0e5229"
+    },
+    {
+      "net": "3V3_SD",
+      "uuid": "8df83c14-95e6-4d39-9606-b497e9498211"
+    },
+    {
+      "net": "3V3_SD",
+      "uuid": "068f1824-a221-4c8a-9a3f-03aea2247d8b"
+    },
+    {
+      "net": "3V3_SD",
+      "uuid": "16cb8000-6859-491a-8372-8aacebcc69a1"
+    },
+    {
+      "net": "3V3_SD",
+      "uuid": "2dd81370-1b86-49d3-b6ca-5fcd524a950f"
+    }
+  ],
+  "all_physical_pads_connected": true,
+  "hardware_signal_integrity_tested": false
+}

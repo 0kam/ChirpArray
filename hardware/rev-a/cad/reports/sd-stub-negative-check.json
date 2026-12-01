@@ -1,0 +1,7 @@
+{
+  "test": "Add a diagonal 1.414 mm track at J3.5 on SD_CARD_CLK in memory only",
+  "detected": "('SD_CARD_CLK', 'Tracks outside card signal path', {'b31947d8-05a8-49e8-8ac0-ee33a0cb284a'})",
+  "saved_pcb_unchanged": true,
+  "pcb_sha256": "a987597e396598501b4adab0ee3c3434e94c735c302f0047fb325a6e1d3a7472",
+  "electrical_signal_integrity_test": false
+}

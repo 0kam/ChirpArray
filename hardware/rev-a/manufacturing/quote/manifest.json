@@ -1,0 +1,147 @@
+{
+  "status": "QUOTE_ONLY_NOT_RELEASED",
+  "order_placed": false,
+  "design_revision": "A-routing-11-RTC-QA",
+  "kicad_version": "10.0.5",
+  "origin": "lower-left board corner; mm; +X right, +Y up; top-view CCW rotation",
+  "limitations": [
+    "Supplier stock and pricing not confirmed",
+    "JLC rotation preview pending",
+    "Panel/rails/stencil/profile acceptance pending",
+    "Analog power-off/temperature qualification pending",
+    "Input guard, recovery latch and reserve bank routed; transient, leakage and clamp qualification pending",
+    "Hardware and recording synchronization not tested"
+  ],
+  "boards": {
+    "carrier": {
+      "size_mm": [
+        90,
+        80
+      ],
+      "layers": 4,
+      "pcb_sha256": "b7eecc0ebbdbda68aca0845b26fdcdadcfabe0d598be652372c69a8b48dbbc7c",
+      "zip_sha256": "7dd352d0ed05086e16d7ddf31da07a84cdb44302b476c58b37c27681b2018286",
+      "SMT_placements": 129,
+      "SMT_unique_parts": 54,
+      "omitted_refs": [
+        "J2",
+        "J4",
+        "J5"
+      ],
+      "DRC": "all zero",
+      "bom_sha256": "7f25836978616274f9d4d44ce70584e1c15c1e26f69ceb1eff08a81b422a375a",
+      "cpl_sha256": "1d0d20ad5a3dece96677db99703345e1ffdd02928c65df6f39be3eaf740d3f31"
+    },
+    "PWR12": {
+      "size_mm": [
+        50,
+        38
+      ],
+      "layers": 4,
+      "pcb_sha256": "0960c1c4d0e60809f5346bfb9bf7463658a4ed88e488491e89aaf4f87fc45b2b",
+      "zip_sha256": "aef65f1a3c06011a3b5731a82971e1e96fac3a98ceb62f419d3028a0c3792f29",
+      "SMT_placements": 49,
+      "SMT_unique_parts": 27,
+      "omitted_refs": [
+        "J101",
+        "J102",
+        "J103"
+      ],
+      "DRC": "all zero",
+      "bom_sha256": "60378f5b40bfb53279ba6839df3c9b0664f1d103fb6900d788fdb48540930c3e",
+      "cpl_sha256": "95c378589952837f8b76f0e7d30cb0d78dfa6ac6b5f7671f3892ad521d576046"
+    },
+    "PDM-mic": {
+      "size_mm": [
+        18,
+        18
+      ],
+      "layers": 2,
+      "pcb_sha256": "237be9e7c17c38e7988f0d9e6329d8038df95c976c9fb4849694ffd3427189b5",
+      "zip_sha256": "ad63b91914711a4ea2c7febe8b1e93d3090c95044619408897b0257c6e370595",
+      "SMT_placements": 4,
+      "SMT_unique_parts": 4,
+      "omitted_refs": [],
+      "DRC": "all zero",
+      "bom_sha256": "bbbe561273e512a09d453b3afcb13bb84cd4ea6e336fe283097c02749ad14732",
+      "cpl_sha256": "2aaed6cdd2283568205242d68f2353f6c0eaaf64c7b69972f0cfb8626a27b86e"
+    },
+    "A-PUI": {
+      "size_mm": [
+        32,
+        24
+      ],
+      "layers": 2,
+      "pcb_sha256": "5366a895884ea03e1edd2bb5c772a41552e4d19c5fa7d1c16c4d775d1f0250f1",
+      "zip_sha256": "886967aa3b8c689524d55c0ce5bac2dfae9cd4acfca82f2cab508d7f88ddc76c",
+      "SMT_placements": 20,
+      "SMT_unique_parts": 12,
+      "omitted_refs": [
+        "JP1",
+        "MA1"
+      ],
+      "DRC": "all zero",
+      "bom_sha256": "fd1a846b3a395d0e5f4f4110e0b714aaa363d1b5ceb9591b5f50db044c75d45e",
+      "cpl_sha256": "b668e46e2d95ca83e23d0b4ad3d29c15445d057cd996e4bf63bf7d2d591dbeba"
+    },
+    "A-CMC": {
+      "size_mm": [
+        32,
+        24
+      ],
+      "layers": 2,
+      "pcb_sha256": "faa89f72f0ad4bd85ee4d7248954103d24c94e243bf353a4b82dc29037867afe",
+      "zip_sha256": "6fedf094f7be5be8158c0282c0f9830ede7952964e27b7cda1bc3a99885e896f",
+      "SMT_placements": 20,
+      "SMT_unique_parts": 12,
+      "omitted_refs": [
+        "JP1",
+        "MA1"
+      ],
+      "DRC": "all zero",
+      "bom_sha256": "33158d9751e7f58013dbf470037c071b071739871ec7a84f52530c52d8d61e30",
+      "cpl_sha256": "b668e46e2d95ca83e23d0b4ad3d29c15445d057cd996e4bf63bf7d2d591dbeba"
+    },
+    "A-EM272": {
+      "size_mm": [
+        32,
+        24
+      ],
+      "layers": 2,
+      "pcb_sha256": "6afe62067a4d6891c5562c255b1beecdf346ac9687ab9f69e7333c01b5ee7389",
+      "zip_sha256": "9e46255659e6e8d829a2cf4cc7c7c6dedc8594faa275eeba665baac6d3c4c9ee",
+      "SMT_placements": 17,
+      "SMT_unique_parts": 11,
+      "omitted_refs": [
+        "JP1",
+        "MA1"
+      ],
+      "DRC": "all zero",
+      "bom_sha256": "80b1f37a27b51060a55d8c74238daa7fca3413aaa0c90f85abcf0211419bf711",
+      "cpl_sha256": "12b6bff83bc9c9b7cb8b719879f1c8438c7a15ce0c96c873be8104468cf2104a"
+    }
+  },
+  "sources": {
+    "A-CMC.kicad_pro": "16b4e725d7f3714160e66a7465b5649bf32f1c3d95cd5e9c0227a521de95d066",
+    "A-CMC.kicad_sch": "dda32c088c03247937953c921e674681c2a071241b9c998a8ac47c10930bebcd",
+    "A-EM272.kicad_pro": "9e7c7fbef18478ae2623022815ca6c1b65e2552e955a0f8dbb56fae5f5a46ded",
+    "A-EM272.kicad_sch": "74b2b4c745393a3a854841ec7cf172a88a8a4b4f622bd69d1e4b39e71e911764",
+    "A-PUI.kicad_pro": "6e9e3e43c60e2b75c98621d0bb1a8afd2c43517ccf757cbee2a189a8ba412ea0",
+    "A-PUI.kicad_sch": "9fe1077291954ddcb22f6fe903ea608ac2a30a97ec1b2a16e3e6c32d8b86ae35",
+    "PDM-mic.kicad_pro": "945775438199718f19601287ca5c3d896c5f2b6ed35af9ac66f657a284e3840a",
+    "PDM-mic.kicad_sch": "151598f61d9a1ebd88dcf8e628ed28b5b43813b2a59d33ed20922c0d6d79a7e7",
+    "PWR12.kicad_pro": "48bdae24c13a3286387b69a4c4472a327c5da61c759d239d539e0e79739fef24",
+    "PWR12.kicad_sch": "1e8365459bab581d4f795f166c59c48407e6ce445b099a37559e0108cd9db195",
+    "carrier.kicad_pro": "12238c459f528fff027d18c6b634f100d21ad40e3f39e4da8303dae0885df08c",
+    "carrier.kicad_sch": "0cecd3887d6670f4470a7b1c295f16a6ffa8be643c8ed3e41ea2649696cbed11",
+    "carrier_analog.kicad_sch": "ba9735e161b0f7ba86dbdffb8eac6cad04c43d66dc09a6117b0d5100fdfa8233",
+    "carrier_control.kicad_sch": "6dc90baba1258657e7d81fa3c6d5e9492af13a6bec6c2d274a44994bda060282",
+    "carrier_mic_guard.kicad_sch": "0388be06696456dbf78ab6aaff41571d53122df2ea6cb941c73ce346e35ad384",
+    "carrier_mic_mode.kicad_sch": "d40e80d71bc20b953ea3ea2c155ffe454253ead503430fc2f4e1db629ec1962d",
+    "carrier_pdm.kicad_sch": "161fa7bbc3e405fb9c526d128fdf5a75fe9b059658269f74ecabef259dcce631",
+    "carrier_sd_bus.kicad_sch": "c5b7b5d386c0d318ab29c2b51556ef7fd754845c3c6c56dbccca717bc7b3fc95",
+    "carrier_sd_power.kicad_sch": "8cab1a726f5bddbf30e28098099630bc50964e9fbd235ba5b7a82fb147f2db66",
+    "carrier_spresense.kicad_sch": "9391ddad56b145284fafb26afb115a3b562c317ac7be9bfc7d305fd5cb9681ce",
+    "recording-bom.csv": "c721050c57970ad1a52d3616d003978d908e0d8599961e8a3cb8b02a4b427a64"
+  }
+}

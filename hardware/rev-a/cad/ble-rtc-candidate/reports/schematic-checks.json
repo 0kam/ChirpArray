@@ -1,0 +1,9 @@
+{
+  "revision": "A12-BLE-RTC-STUDY",
+  "erc_violations": 0,
+  "unrelated_connectivity_unchanged": true,
+  "symbol_footprint_pin_sets_match": true,
+  "extracted_pins": 608,
+  "hardware_tested": false,
+  "manufacturing_ready": false
+}

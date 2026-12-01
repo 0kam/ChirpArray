@@ -1,0 +1,19 @@
+{
+  "revision": "A-routing-10",
+  "unique_MPNs": 81,
+  "included_component_refs": 246,
+  "quantity_without_attrition": 1370,
+  "quote_quantities": {
+    "carrier": 5,
+    "PWR12": 5,
+    "PDM-mic": 40,
+    "A-PUI": 5,
+    "A-CMC": 5,
+    "A-EM272": 5
+  },
+  "order_quantities_approved": false,
+  "matches_current_recording_BOM": true,
+  "supplier_code_candidates": 19,
+  "quote_BOM_supplier_IDs": 18,
+  "parts_registration_report": "parts-registration-a-routing-10.json"
+}

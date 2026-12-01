@@ -1,0 +1,201 @@
+{
+  "status": "PARTIAL_COST_IMPACT_NOT_ORDER_QUOTE",
+  "checked_date": "2026-09-24",
+  "BOM_sha256": {
+    "input-review-candidate/BOM-candidate/carrier-BOM.csv": "1fa807dcafa55fc89b05851aa9b22b071e8960b2543a7ab9fdb2a20332129093",
+    "low-loss-candidate/BOM-candidate/carrier-BOM.csv": "d0deaf8b2c8286719ec73e147f15ad4b11aedd12d9d7406f7ec81eb4938a9b66"
+  },
+  "placements_before": 136,
+  "placements_after": 139,
+  "solder_joint_delta_per_carrier": 16,
+  "changes": [
+    {
+      "reference": "C31",
+      "old_MPN": "",
+      "new_MPN": "CL10B104KB8NNNC",
+      "old_JLC": "",
+      "new_JLC": "C1591"
+    },
+    {
+      "reference": "CB1",
+      "old_MPN": "",
+      "new_MPN": "CL10B105KP8NNNC",
+      "old_JLC": "",
+      "new_JLC": "C95843"
+    },
+    {
+      "reference": "CB2",
+      "old_MPN": "",
+      "new_MPN": "CL10B105KP8NNNC",
+      "old_JLC": "",
+      "new_JLC": "C95843"
+    },
+    {
+      "reference": "CB3",
+      "old_MPN": "",
+      "new_MPN": "CL10B105KP8NNNC",
+      "old_JLC": "",
+      "new_JLC": "C95843"
+    },
+    {
+      "reference": "CB4",
+      "old_MPN": "",
+      "new_MPN": "CL10B105KP8NNNC",
+      "old_JLC": "",
+      "new_JLC": "C95843"
+    },
+    {
+      "reference": "CF1",
+      "old_MPN": "",
+      "new_MPN": "CL10B102KB8NNNC",
+      "old_JLC": "",
+      "new_JLC": "C1588"
+    },
+    {
+      "reference": "CF2",
+      "old_MPN": "",
+      "new_MPN": "CL10B102KB8NNNC",
+      "old_JLC": "",
+      "new_JLC": "C1588"
+    },
+    {
+      "reference": "CF3",
+      "old_MPN": "",
+      "new_MPN": "CL10B102KB8NNNC",
+      "old_JLC": "",
+      "new_JLC": "C1588"
+    },
+    {
+      "reference": "CF4",
+      "old_MPN": "",
+      "new_MPN": "CL10B102KB8NNNC",
+      "old_JLC": "",
+      "new_JLC": "C1588"
+    },
+    {
+      "reference": "DA1",
+      "old_MPN": "BAT54S,215",
+      "new_MPN": "",
+      "old_JLC": "C47546",
+      "new_JLC": ""
+    },
+    {
+      "reference": "DA2",
+      "old_MPN": "BAT54S,215",
+      "new_MPN": "",
+      "old_JLC": "C47546",
+      "new_JLC": ""
+    },
+    {
+      "reference": "DA3",
+      "old_MPN": "BAT54S,215",
+      "new_MPN": "",
+      "old_JLC": "C47546",
+      "new_JLC": ""
+    },
+    {
+      "reference": "DA4",
+      "old_MPN": "BAT54S,215",
+      "new_MPN": "",
+      "old_JLC": "C47546",
+      "new_JLC": ""
+    },
+    {
+      "reference": "R20",
+      "old_MPN": "0603WAF1003T5E",
+      "new_MPN": "0603WAF1203T5E",
+      "old_JLC": "C25803",
+      "new_JLC": "C25808"
+    },
+    {
+      "reference": "R25",
+      "old_MPN": "",
+      "new_MPN": "0603WAF1001T5E",
+      "old_JLC": "",
+      "new_JLC": "C21190"
+    },
+    {
+      "reference": "RA1",
+      "old_MPN": "AC0603FR-0733KL",
+      "new_MPN": "0603WAF1001T5E",
+      "old_JLC": "C138282",
+      "new_JLC": "C21190"
+    },
+    {
+      "reference": "RA2",
+      "old_MPN": "AC0603FR-0733KL",
+      "new_MPN": "0603WAF1001T5E",
+      "old_JLC": "C138282",
+      "new_JLC": "C21190"
+    },
+    {
+      "reference": "RA3",
+      "old_MPN": "AC0603FR-0733KL",
+      "new_MPN": "0603WAF1001T5E",
+      "old_JLC": "C138282",
+      "new_JLC": "C21190"
+    },
+    {
+      "reference": "RA4",
+      "old_MPN": "AC0603FR-0733KL",
+      "new_MPN": "0603WAF1001T5E",
+      "old_JLC": "C138282",
+      "new_JLC": "C21190"
+    },
+    {
+      "reference": "RB1",
+      "old_MPN": "0603WAF1004T5E",
+      "new_MPN": "",
+      "old_JLC": "C22935",
+      "new_JLC": ""
+    },
+    {
+      "reference": "RB2",
+      "old_MPN": "0603WAF1004T5E",
+      "new_MPN": "",
+      "old_JLC": "C22935",
+      "new_JLC": ""
+    },
+    {
+      "reference": "RB3",
+      "old_MPN": "0603WAF1004T5E",
+      "new_MPN": "",
+      "old_JLC": "C22935",
+      "new_JLC": ""
+    },
+    {
+      "reference": "RB4",
+      "old_MPN": "0603WAF1004T5E",
+      "new_MPN": "",
+      "old_JLC": "C22935",
+      "new_JLC": ""
+    },
+    {
+      "reference": "U24",
+      "old_MPN": "",
+      "new_MPN": "TMUX1112PWR",
+      "old_JLC": "",
+      "new_JLC": "C2877031"
+    }
+  ],
+  "five_carrier_example": {
+    "quantity": 5,
+    "U24_displayed_unit_USD": 2.149,
+    "U24_five_units_USD": 10.745000000000001,
+    "U24_one_Extended_feeder_USD": 3.07,
+    "incremental_SMT_fee_USD": 0.128,
+    "subtotal_U24_feeder_and_incremental_SMT_USD": 13.943000000000001
+  },
+  "excluded": [
+    "other component price changes",
+    "loss allowance and purchase minima",
+    "removed feeder fee credits",
+    "PCB fabrication or DFM price changes",
+    "tax, shipping, exchange-rate spread, coupons",
+    "MP34 extra board job"
+  ],
+  "sources": [
+    "https://jlcpcb.com/help/article/pcb-assembly-price",
+    "https://jlcpcb.com/partdetail/TexasInstruments-TMUX1112PWR/C2877031"
+  ]
+}

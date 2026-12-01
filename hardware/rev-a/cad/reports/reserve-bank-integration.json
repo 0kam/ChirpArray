@@ -1,0 +1,30 @@
+{
+  "stage": "reserve bank integration; not hardware qualification",
+  "boards": {
+    "PWR12": {
+      "added_refs": [
+        "D103",
+        "R107",
+        "C130",
+        "C131",
+        "C132",
+        "C133",
+        "C134",
+        "C135",
+        "C136",
+        "C137",
+        "C138",
+        "C139"
+      ],
+      "PCB_sha256": "3429126b47e97521fd92ca276c91643a63a55a29e5685f331f61ee577c9dde53",
+      "rules_preserved": true
+    }
+  },
+  "design_revision": "A-routing-10",
+  "all_project_rules_preserved": true,
+  "other_five_PCBs_unchanged": true,
+  "PWR12_track_and_via_count": 354,
+  "final_DRC_violations": 0,
+  "final_unconnected_items": 0,
+  "final_schematic_parity": 0
+}

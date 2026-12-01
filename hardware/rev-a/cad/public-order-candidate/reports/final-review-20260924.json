@@ -1,0 +1,173 @@
+{
+  "date": "2026-09-24",
+  "revision": "A13-public-order-candidate",
+  "decision": "HOLD_NO_MANUFACTURING_RELEASE",
+  "hardware_tested": false,
+  "firmware_built_or_flashed": false,
+  "package_hashes_match_manifest": {
+    "carrier": {
+      "pcb_sha256": true,
+      "gerber_zip_sha256": true,
+      "bom_sha256": true,
+      "cpl_sha256": true
+    },
+    "PWR12": {
+      "pcb_sha256": true,
+      "gerber_zip_sha256": true,
+      "bom_sha256": true,
+      "cpl_sha256": true
+    },
+    "PDM-mic": {
+      "pcb_sha256": true,
+      "gerber_zip_sha256": true,
+      "bom_sha256": true,
+      "cpl_sha256": true
+    },
+    "A-PUI": {
+      "pcb_sha256": true,
+      "gerber_zip_sha256": true,
+      "bom_sha256": true,
+      "cpl_sha256": true
+    },
+    "A-CMC": {
+      "pcb_sha256": true,
+      "gerber_zip_sha256": true,
+      "bom_sha256": true,
+      "cpl_sha256": true
+    },
+    "A-EM272": {
+      "pcb_sha256": true,
+      "gerber_zip_sha256": true,
+      "bom_sha256": true,
+      "cpl_sha256": true
+    }
+  },
+  "firmware_sources": [
+    {
+      "path": "/Users/okamoto/Library/Arduino15/packages/SPRESENSE/hardware/spresense/3.4.7/libraries/Audio/Audio.cpp",
+      "sha256": "082d76cbd029f2d267447811df0b4a5a36d8af592b829b9f4300dd5dde06dbba"
+    },
+    {
+      "path": "/Users/okamoto/Library/Arduino15/packages/SPRESENSE/hardware/spresense/3.4.7/libraries/Audio/Audio.h",
+      "sha256": "347f46c2dbad1b36e34404af97ba39a82d0e36d72d549fbf508fe1e5579ea072"
+    },
+    {
+      "path": "/Users/okamoto/Library/Arduino15/packages/SPRESENSE/hardware/spresense/3.4.7/libraries/SDHCI/src/SDHCI.cpp",
+      "sha256": "f92b3133eed289587eb6eb54139898a29bd471a146e72b79a86e53f584f28390"
+    },
+    {
+      "path": "/Users/okamoto/Library/Arduino15/packages/SPRESENSE/hardware/spresense/3.4.7/libraries/MemoryUtil/memutil/mem_layout.h",
+      "sha256": "be78e831879ef221e61d69d5bd7dbf978ef1409bb7d71fdd6fee368e24346586"
+    },
+    {
+      "path": "/private/tmp/chirparray-final-review/nuttx-a98b7ce090a0db5aa36c0feced496592735c5c57/boards/arm/cxd56xx/spresense/src/cxd56_sdcard.c",
+      "sha256": "caa2b407c26538d7e134682b5e1dd4bbeb194a7861197dd62e568d71f16e5875"
+    },
+    {
+      "path": "/private/tmp/chirparray-final-review/nuttx-a98b7ce090a0db5aa36c0feced496592735c5c57/boards/arm/cxd56xx/drivers/audio/cxd56_audio_config.c",
+      "sha256": "36ae1a494cd10519a28a618309c48ca14a9f17f2214d1319649b39d4cf5ea451"
+    }
+  ],
+  "nuttx_public_commit": "a98b7ce090a0db5aa36c0feced496592735c5c57",
+  "sdk_scope": "Source review only; public NuttX commit is the SDK v3.4.7 submodule. Full identity with installed binary is not asserted.",
+  "module_pin_map_checked": {
+    "E73": {
+      "0": "GND",
+      "1": "GND",
+      "2": "GND",
+      "3": "NC_U14_3",
+      "4": "NC_U14_4",
+      "5": "NC_U14_5",
+      "6": "RTC_SCL",
+      "7": "RTC_SDA",
+      "8": "NC_U14_8",
+      "9": "NC_U14_9",
+      "10": "NC_U14_10",
+      "11": "NC_U14_11",
+      "12": "BLE_DEC4",
+      "13": "BLE_DCC",
+      "14": "NC_U14_14",
+      "15": "GND",
+      "16": "3V3_AON",
+      "17": "NC_U14_17",
+      "18": "NC_U14_18",
+      "19": "NC_U14_19",
+      "20": "NC_U14_20",
+      "21": "RTC_INT_N",
+      "22": "BLE_TX",
+      "23": "BLE_RX",
+      "24": "NC_U14_24",
+      "25": "NC_U14_25",
+      "26": "BLE_RUN_DATA",
+      "27": "BLE_RUN_CLK",
+      "28": "MAIN_RUN",
+      "29": "BLE_LINK_EN",
+      "30": "NC_U14_30",
+      "31": "NC_U14_31",
+      "32": "NC_U14_32",
+      "33": "NC_U14_33",
+      "34": "NC_U14_34",
+      "35": "NC_U14_35",
+      "36": "BLE_RESET_N",
+      "37": "SWCLK",
+      "38": "SWDIO",
+      "39": "NC_U14_39",
+      "40": "NC_U14_40",
+      "41": "NC_U14_41",
+      "42": "GND",
+      "43": "GND"
+    },
+    "PCF85063A": {
+      "1": "RTC_OSCI",
+      "2": "RTC_OSCO",
+      "3": "RTC_INT_N",
+      "4": "GND",
+      "5": "RTC_SDA",
+      "6": "RTC_SCL",
+      "7": "NC_U15_CLKOUT",
+      "8": "3V3_AON"
+    }
+  },
+  "calculations": {
+    "pcm_8ch_48k_16bit": {
+      "bytes_per_second": 768000,
+      "bytes_per_768_sample_frame": 12288,
+      "default_fifo_bytes": 163840,
+      "default_fifo_seconds": 0.21333333333333335,
+      "recording_input_pool_segment_bytes": 16384,
+      "fat32_limit_minutes_ignoring_header": 93.20675553385416
+    },
+    "mic_clock": {
+      "frequency_Hz": 3072000,
+      "period_ns": 325.5208333333333,
+      "IM73_high_low_min_ns": 156.25,
+      "CXD_high_low_min_ns": 130.20833333333334,
+      "maximum_high_width_error_from_half_period_allowed_by_IM73_ns": 6.510416666666667,
+      "note": "No full clock-path timing guarantee; buffer/cable pulse-width distortion remains unqualified."
+    },
+    "pdm_dc": {
+      "LDO_1V8_min_V": 1.76,
+      "LDO_1V8_max_V": 1.84,
+      "mic_VOH_min_at_LDO_min_V": 1.232,
+      "mic_VOL_max_at_LDO_max_V": 0.552,
+      "note": "Compare against measured and specified audio DVDD, not connector IO supply. No claim that the worst-case microphone output actually occurs."
+    },
+    "reserve": {
+      "selected_hold_us": 79.70219993069486,
+      "allocated_isolation_budget_us": 75,
+      "headroom_us": 4.70219993069486,
+      "headroom_percent_of_budget": 6.269599907593149,
+      "additional_capacitance_reduction_fraction_to_75us": 0.05899711594891566,
+      "with_additional_10pct_capacitance_loss_us": 71.73197993762538,
+      "qualification": "Typical C(V) and engineering allocations; not a guaranteed minimum."
+    }
+  },
+  "unresolved": [
+    "Analog negative-transient and independent audio-DVDD shutdown protection",
+    "PDM duty-cycle and DC/timing margins",
+    "Full JLC placement/process sign-off including microphone port/paste",
+    "Reproducible initial SWD programming and production firmware",
+    "BLE supplied-variant/certification correspondence",
+    "Power transient, standby, 8ch/4ch synchronization and noise qualification"
+  ]
+}

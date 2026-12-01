@@ -1,0 +1,124 @@
+{
+  "revision": "A19-LDO-ENABLE-STUDY",
+  "status": "ANALYTICAL_COMPARISON_ONLY",
+  "netlist_sha256": "4d78dfe051825c94e41ebaa62f5b61dccf6c3faf7a270b0e85899d76deddf5c0",
+  "input_current_allocation": {
+    "max_resistor_voltage_V": 9.1,
+    "resistor_min_ohm": 980,
+    "upper_A": 0.009285714285714286,
+    "TI_input_limit_A": 0.01,
+    "normal_single_transition_only": true,
+    "full_shutdown_proven": false
+  },
+  "noise": {
+    "2200ohm_8000Hz": {
+      "source_ohm_assumed": 2200,
+      "bandwidth_Hz": [
+        20,
+        8000
+      ],
+      "Vrms_A": {
+        "before": 7.754419982411238e-07,
+        "after": 8.558765079223287e-07,
+        "R8": 3.6223491695541433e-07
+      },
+      "electronics_noise_increase_dB": 0.8572357433833213
+    },
+    "2200ohm_20000Hz": {
+      "source_ohm_assumed": 2200,
+      "bandwidth_Hz": [
+        20,
+        20000
+      ],
+      "Vrms_A": {
+        "before": 9.467969012131335e-07,
+        "after": 1.0450052026512857e-06,
+        "R8": 4.422796053516458e-07
+      },
+      "electronics_noise_increase_dB": 0.8572324955237315,
+      "electronics_plus_ADC_PGA0_increase_dB": 0.008308832828467474
+    },
+    "3900ohm_8000Hz": {
+      "source_ohm_assumed": 3900,
+      "bandwidth_Hz": [
+        20,
+        8000
+      ],
+      "Vrms_A": {
+        "before": 7.83401236541492e-07,
+        "after": 8.630943770273387e-07,
+        "R8": 3.6223491695541433e-07
+      },
+      "electronics_noise_increase_dB": 0.8414806904021271
+    },
+    "3900ohm_20000Hz": {
+      "source_ohm_assumed": 3900,
+      "bandwidth_Hz": [
+        20,
+        20000
+      ],
+      "Vrms_A": {
+        "before": 9.565149912006364e-07,
+        "after": 1.0538180971915708e-06,
+        "R8": 4.422796053516458e-07
+      },
+      "electronics_noise_increase_dB": 0.8414774286485059,
+      "electronics_plus_ADC_PGA0_increase_dB": 0.008307336440476452
+    }
+  },
+  "extra_signal_loss_dB": [
+    {
+      "f_Hz": 1000,
+      "source_ohm": 2200,
+      "loss_dB": 3.4589512152954597e-07
+    },
+    {
+      "f_Hz": 8000,
+      "source_ohm": 2200,
+      "loss_dB": 2.2135187869954356e-05
+    },
+    {
+      "f_Hz": 20000,
+      "source_ohm": 2200,
+      "loss_dB": 0.000138339677798645
+    },
+    {
+      "f_Hz": 24000,
+      "source_ohm": 2200,
+      "loss_dB": 0.0001992052877891731
+    },
+    {
+      "f_Hz": 1000,
+      "source_ohm": 3900,
+      "loss_dB": 5.546360141213037e-07
+    },
+    {
+      "f_Hz": 8000,
+      "source_ohm": 3900,
+      "loss_dB": 3.549423719911107e-05
+    },
+    {
+      "f_Hz": 20000,
+      "source_ohm": 3900,
+      "loss_dB": 0.00022181830633179054
+    },
+    {
+      "f_Hz": 24000,
+      "source_ohm": 3900,
+      "loss_dB": 0.000319402871076409
+    }
+  ],
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/opa376.pdf"
+  ],
+  "limitations": [
+    "The 3.6V and 5.5V rail allocations must be checked against the final power design.",
+    "This current bound does not prove reverse-feed rail voltage, output-pin stress or the full stop sequence.",
+    "No hot-plug, repetitive switching, ringing or capacitor energy-pumping guarantee.",
+    "OPA376 permits beyond-rail inputs with <=10mA in section 7.3.5; no functional recording is claimed during this transient.",
+    "A18 white-noise/ideal-unity-buffer assumptions are inherited, including omitted 1/f, LDO and EMI noise.",
+    "13pF and 6.5pF are typical input capacitances. Their sum-to-ground model is a sensitivity case, not a guaranteed maximum.",
+    "ADC PGA0 typical 20Hz-20kHz noise is only used for the 20kHz comparison, not as a 16kHz measurement."
+  ],
+  "R8_white_noise_nV_per_sqrt_Hz_at_25C": 4.057785106927177
+}

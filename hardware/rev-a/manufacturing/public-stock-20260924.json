@@ -1,0 +1,12 @@
+{
+  "observed_date_JST": "2026-09-24 11:00-11:14",
+  "source": "JLCPCB rendered part-detail stock panels",
+  "allocated": false,
+  "purchased": false,
+  "parts": [
+    {"mpn":"B2B-PH-K-S(LF)(SN)","jlc":"C131337","stock":211668,"available_order_qty":207536,"unit_USD_1plus":0.0353,"url":"https://jlcpcb.com/partdetail/C131337","decision":"retain existing exact JST MPN and footprint; include THT in assembly BOM/CPL"},
+    {"mpn":"B4B-PH-K-S(LF)(SN)","jlc":"C131334","stock":131740,"available_order_qty":109184,"unit_USD_1plus":0.0454,"url":"https://jlcpcb.com/partdetail/C131334","decision":"retain existing exact JST MPN and footprint; C160257 is unavailable and not selected"},
+    {"mpn":"B2P-VH(LF)(SN)","jlc":"C160315","stock":326145,"available_order_qty":307822,"unit_USD_1plus":0.0621,"url":"https://jlcpcb.com/partdetail/C160315","decision":"retain existing exact JST MPN and footprint; include THT in assembly BOM/CPL"}
+  ],
+  "limitations":["These are public stock observations, not assembly allocation or a completed quotation.","BOM/CPL preview and assembly cost remain to be confirmed."]
+}

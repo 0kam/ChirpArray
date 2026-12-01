@@ -1,0 +1,30 @@
+{
+  "revision": "A20-PDM-ENABLE",
+  "status": "STEADY_STATE_ALLOCATION_ONLY",
+  "netlist_sha256": "713a74a6adf17324f9bd8bcd3aa69be369f421effb04ded49f2a2cf067c000d6",
+  "IO_rail_V": [
+    1.65,
+    1.95
+  ],
+  "EN_leakage_allocation_A": 1e-06,
+  "max_buffer_load_A": 1.7581632653061225e-05,
+  "EN_high_min_V": 1.5499999999999998,
+  "EN_low_max_V": 0.1,
+  "conservative_EN_high_requirement_V": 1.1,
+  "high_margin_V": 0.44999999999999973,
+  "low_margin_V": 0.19999999999999998,
+  "IO_off_EN_upper_with_allocated_leakage_V": 0.19584000000000001,
+  "R28_nominal_on_current_A": 1.5e-05,
+  "limitations": [
+    "EN 1 uA is an allocation, not a newly guaranteed all-voltage TI limit.",
+    "R28 limits IO-off leakage without relying on the LDO internal 500k typical resistor.",
+    "Intermediate IO supply ramps, boot transients and output discharge duration need measurement.",
+    "D11 must be push-pull and meet AUP input transition <=200 ns/V.",
+    "These control parts do not sit in the audio signal path. Actual EMI/SNR is unmeasured."
+  ],
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/sn74aup1g126.pdf",
+    "https://www.ti.com/lit/ds/symlink/tps7a20.pdf",
+    "https://www.sony-semicon.com/files/62/pdf/p-28_CXD5602GG_technical_manual.pdf"
+  ]
+}

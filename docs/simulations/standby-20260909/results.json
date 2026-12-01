@@ -1,0 +1,282 @@
+{
+  "model": "static engineering scenarios, not measured or statistical confidence bounds",
+  "battery_voltage": 12,
+  "bms_ua": 0,
+  "cases": {
+    "low": {
+      "main_no_led": 50,
+      "led_vf": 3.0,
+      "modified_main": 5,
+      "eta": 0.95,
+      "buck_on": 10,
+      "buck_off": 1,
+      "protection": 0.1,
+      "extension": 0.1,
+      "rtc": 0.045,
+      "ldo": 5,
+      "control": 0.1,
+      "isolation": 0.02
+    },
+    "base": {
+      "main_no_led": 80,
+      "led_vf": 2.7,
+      "modified_main": 6,
+      "eta": 0.85,
+      "buck_on": 12,
+      "buck_off": 2,
+      "protection": 1,
+      "extension": 0.5,
+      "rtc": 0.05,
+      "ldo": 5,
+      "control": 0.5,
+      "isolation": 0.2
+    },
+    "high": {
+      "main_no_led": 150,
+      "led_vf": 2.4,
+      "modified_main": 12,
+      "eta": 0.65,
+      "buck_on": 20,
+      "buck_off": 5,
+      "protection": 5,
+      "extension": 3,
+      "rtc": 0.4,
+      "ldo": 15,
+      "control": 4,
+      "isolation": 2
+    }
+  },
+  "constants": {
+    "main_v": 3.7,
+    "rtc_v": 3.3,
+    "led_ohm": 4700,
+    "feedback_bottom_ohm": 102000,
+    "rtc_preload_ohm": 316000
+  },
+  "results": {
+    "A_stock": {
+      "low": {
+        "current_ua": 78.24503838862908,
+        "power_mw": 0.938940460663549,
+        "charge_30d_mah": 56.33642763981294,
+        "energy_30d_wh": 0.6760371316777553,
+        "charge_365d_ah": 0.6854265362843908,
+        "battery20ah_30d_percent": 0.28168213819906474,
+        "breakdown_battery_ua": {
+          "common_protection": 0.1,
+          "off_5v_converter": 1,
+          "bms": 0,
+          "main_without_led": 16.2280701754386,
+          "power_led": 48.338932437476686,
+          "on_3v7_converter": 10,
+          "feedback_divider": 2.5455796353629174,
+          "extension_residual": 0.032456140350877204
+        }
+      },
+      "base": {
+        "current_ua": 124.22584807807145,
+        "power_mw": 1.4907101769368574,
+        "charge_30d_mah": 89.44261061621144,
+        "energy_30d_wh": 1.0733113273945374,
+        "charge_365d_ah": 1.0882184291639059,
+        "battery20ah_30d_percent": 0.4472130530810572,
+        "breakdown_battery_ua": {
+          "common_protection": 1,
+          "off_5v_converter": 2,
+          "bms": 0,
+          "main_without_led": 29.01960784313726,
+          "power_led": 77.17980809345015,
+          "on_3v7_converter": 12,
+          "feedback_divider": 2.845059592464437,
+          "extension_residual": 0.18137254901960786
+        }
+      },
+      "high": {
+        "current_ua": 237.5030593797803,
+        "power_mw": 2.8500367125573636,
+        "charge_30d_mah": 171.00220275344182,
+        "energy_30d_wh": 2.0520264330413016,
+        "charge_365d_ah": 2.0805268001668753,
+        "battery20ah_30d_percent": 0.8550110137672092,
+        "breakdown_battery_ua": {
+          "common_protection": 5,
+          "off_5v_converter": 5,
+          "bms": 0,
+          "main_without_led": 71.15384615384615,
+          "power_led": 131.20567375886526,
+          "on_3v7_converter": 20,
+          "feedback_divider": 3.7204625439919554,
+          "extension_residual": 1.423076923076923
+        }
+      }
+    },
+    "A_no_led": {
+      "low": {
+        "current_ua": 29.906105951152394,
+        "power_mw": 0.35887327141382874,
+        "charge_30d_mah": 21.532396284829723,
+        "energy_30d_wh": 0.2583887554179567,
+        "charge_365d_ah": 0.261977488132095,
+        "battery20ah_30d_percent": 0.10766198142414864,
+        "breakdown_battery_ua": {
+          "common_protection": 0.1,
+          "off_5v_converter": 1,
+          "bms": 0,
+          "main_without_led": 16.2280701754386,
+          "power_led": 0,
+          "on_3v7_converter": 10,
+          "feedback_divider": 2.5455796353629174,
+          "extension_residual": 0.032456140350877204
+        }
+      },
+      "base": {
+        "current_ua": 47.0460399846213,
+        "power_mw": 0.5645524798154556,
+        "charge_30d_mah": 33.87314878892734,
+        "energy_30d_wh": 0.40647778546712804,
+        "charge_365d_ah": 0.41212331026528265,
+        "battery20ah_30d_percent": 0.1693657439446367,
+        "breakdown_battery_ua": {
+          "common_protection": 1,
+          "off_5v_converter": 2,
+          "bms": 0,
+          "main_without_led": 29.01960784313726,
+          "power_led": 0,
+          "on_3v7_converter": 12,
+          "feedback_divider": 2.845059592464437,
+          "extension_residual": 0.18137254901960786
+        }
+      },
+      "high": {
+        "current_ua": 106.29738562091502,
+        "power_mw": 1.2755686274509803,
+        "charge_30d_mah": 76.5341176470588,
+        "energy_30d_wh": 0.9184094117647058,
+        "charge_365d_ah": 0.9311650980392155,
+        "battery20ah_30d_percent": 0.38267058823529404,
+        "breakdown_battery_ua": {
+          "common_protection": 5,
+          "off_5v_converter": 5,
+          "bms": 0,
+          "main_without_led": 71.15384615384615,
+          "power_led": 0,
+          "on_3v7_converter": 20,
+          "feedback_divider": 3.7204625439919554,
+          "extension_residual": 1.423076923076923
+        }
+      }
+    },
+    "A_modified": {
+      "low": {
+        "current_ua": 15.300842793257656,
+        "power_mw": 0.18361011351909187,
+        "charge_30d_mah": 11.016606811145513,
+        "energy_30d_wh": 0.13219928173374615,
+        "charge_365d_ah": 0.13403538286893707,
+        "battery20ah_30d_percent": 0.05508303405572757,
+        "breakdown_battery_ua": {
+          "common_protection": 0.1,
+          "off_5v_converter": 1,
+          "bms": 0,
+          "main_without_led": 1.62280701754386,
+          "power_led": 0,
+          "on_3v7_converter": 10,
+          "feedback_divider": 2.5455796353629174,
+          "extension_residual": 0.032456140350877204
+        }
+      },
+      "base": {
+        "current_ua": 20.202902729719337,
+        "power_mw": 0.24243483275663202,
+        "charge_30d_mah": 14.546089965397924,
+        "energy_30d_wh": 0.17455307958477506,
+        "charge_365d_ah": 0.1769774279123414,
+        "battery20ah_30d_percent": 0.07273044982698962,
+        "breakdown_battery_ua": {
+          "common_protection": 1,
+          "off_5v_converter": 2,
+          "bms": 0,
+          "main_without_led": 2.1764705882352944,
+          "power_led": 0,
+          "on_3v7_converter": 12,
+          "feedback_divider": 2.845059592464437,
+          "extension_residual": 0.18137254901960786
+        }
+      },
+      "high": {
+        "current_ua": 40.83584715937657,
+        "power_mw": 0.49003016591251886,
+        "charge_30d_mah": 29.40180995475113,
+        "energy_30d_wh": 0.35282171945701357,
+        "charge_365d_ah": 0.3577220211161387,
+        "battery20ah_30d_percent": 0.14700904977375565,
+        "breakdown_battery_ua": {
+          "common_protection": 5,
+          "off_5v_converter": 5,
+          "bms": 0,
+          "main_without_led": 5.692307692307692,
+          "power_led": 0,
+          "on_3v7_converter": 20,
+          "feedback_divider": 3.7204625439919554,
+          "extension_residual": 1.423076923076923
+        }
+      }
+    },
+    "B_rtc_off": {
+      "low": {
+        "current_ua": 16.708037974683545,
+        "power_mw": 0.20049645569620253,
+        "charge_30d_mah": 12.029787341772153,
+        "energy_30d_wh": 0.14435744810126583,
+        "charge_365d_ah": 0.14636241265822786,
+        "battery20ah_30d_percent": 0.06014893670886076,
+        "breakdown_battery_ua": {
+          "common_protection": 0.1,
+          "off_5v_converter": 1,
+          "bms": 0,
+          "rtc": 0.045,
+          "rtc_ldo": 5,
+          "preload": 10.443037974683545,
+          "wake_hold_control": 0.1,
+          "io_isolation": 0.02
+        }
+      },
+      "base": {
+        "current_ua": 19.193037974683545,
+        "power_mw": 0.23031645569620252,
+        "charge_30d_mah": 13.818987341772152,
+        "energy_30d_wh": 0.16582784810126583,
+        "charge_365d_ah": 0.16813101265822786,
+        "battery20ah_30d_percent": 0.06909493670886076,
+        "breakdown_battery_ua": {
+          "common_protection": 1,
+          "off_5v_converter": 2,
+          "bms": 0,
+          "rtc": 0.05,
+          "rtc_ldo": 5,
+          "preload": 10.443037974683545,
+          "wake_hold_control": 0.5,
+          "io_isolation": 0.2
+        }
+      },
+      "high": {
+        "current_ua": 41.84303797468354,
+        "power_mw": 0.5021164556962024,
+        "charge_30d_mah": 30.12698734177215,
+        "energy_30d_wh": 0.3615238481012658,
+        "charge_365d_ah": 0.3665450126582278,
+        "battery20ah_30d_percent": 0.15063493670886074,
+        "breakdown_battery_ua": {
+          "common_protection": 5,
+          "off_5v_converter": 5,
+          "bms": 0,
+          "rtc": 0.4,
+          "rtc_ldo": 15,
+          "preload": 10.443037974683545,
+          "wake_hold_control": 4,
+          "io_isolation": 2
+        }
+      }
+    }
+  }
+}

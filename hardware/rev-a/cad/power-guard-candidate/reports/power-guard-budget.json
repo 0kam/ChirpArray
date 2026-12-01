@@ -1,0 +1,87 @@
+{
+  "revision": "A17-POWER-GUARD",
+  "status": "CONDITIONAL_MODEL_ONLY",
+  "hold": {
+    "A16": {
+      "count": 10,
+      "load_5V_A": 1,
+      "power_W": 6.85,
+      "diode_drop_allocation_V": 1,
+      "path_resistance_allocation_ohm": 0.3,
+      "capacitance_factor": 0.5508000000000001,
+      "allocated_minimum_precharged_cap_V": 8.5,
+      "start_cap_V": 8.5,
+      "end_cap_V": 7.3425,
+      "start_bus_V": 7.215183977799736,
+      "effective_C_at_start_uF": 67.00095909888286,
+      "hold_us": 79.70219993069486
+    },
+    "A17": {
+      "count": 20,
+      "load_5V_A": 1,
+      "power_W": 6.85,
+      "diode_drop_allocation_V": 1,
+      "path_resistance_allocation_ohm": 0.3,
+      "capacitance_factor": 0.5508000000000001,
+      "allocated_minimum_precharged_cap_V": 8.5,
+      "start_cap_V": 8.5,
+      "end_cap_V": 7.3425,
+      "start_bus_V": 7.215183977799736,
+      "effective_C_at_start_uF": 134.00191819776572,
+      "hold_us": 159.40439986138972
+    },
+    "isolation_budget_us": 80,
+    "budget_allocations_us": {
+      "sense_and_board": 10,
+      "TPS3808E_max_at_5pct_overdrive": 50,
+      "logic_translator_ADG_and_load": 1,
+      "unvalidated_margin": 19
+    }
+  },
+  "charge": {
+    "nominal_uF": 440,
+    "allocated_upper_uF": 556.6,
+    "99pct_s": 0.8594023446126714,
+    "required_wait_s": 2
+  },
+  "sleep": {
+    "IR_linear_extrapolation_12V_uA": 52.72344555705116,
+    "prior_10_caps_uA": 26.380847504711575,
+    "mixed_baseline_plus_IR_sensitivity_uA": 74.93344555705116,
+    "is_typical_or_guaranteed": false
+  },
+  "analog": {
+    "nominal": {
+      "dc_V": 0.8145341900914667,
+      "adc_internal_vcm_V": 0.9,
+      "dc_offset_V": -0.08546580990853336,
+      "fast_step_gain": 0.20722647207953968,
+      "minus_3_6V_step_V": 0.06851889060512384,
+      "plus_3_6V_step_V": 1.5605494895778094
+    },
+    "min_fast_step_V": -0.09643278008526279,
+    "max_fast_step_V": 1.7119717785638775,
+    "max_abs_dc_offset_V": 0.268340552729344,
+    "A16_typical_gain": 0.5906674542232723,
+    "gain_change_dB": -9.0979561692804,
+    "nominal_highpass_Hz": 8.41158838139613,
+    "reference_dividers_current_mA": 3.6
+  },
+  "leakage_allocations": {
+    "ADG_uA": 38,
+    "U11_per_path_uA": 2,
+    "two_path_ADC_uA": 4,
+    "ANA_IN_bound_with_rail_floating_V": 0.23256000000000002,
+    "ADC_idle_bound_V": 0.19176,
+    "guaranteed_for_actual_conditions": false
+  },
+  "critical_limits": [
+    "ADC input impedance and VCM are typical only; an open-input corner is a comparison, not a guaranteed device model.",
+    "External DC bias and 47k ADC pulldowns shift MICx away from internal VCM. High PGA gain may saturate. Do not auto-compensate insertion loss by raising PGA.",
+    "ADG isolation leakage table is measured at specified terminal/rail voltages; 38 uA is an allocation for the collapse trajectory, not a matching specification.",
+    "TMUX powered-off source leakage is specified with drain held at zero; the two-path 4 uA model does not establish drain leakage at arbitrary voltage.",
+    "Switch charge injection is typical only. No worst-case spike bound or SPICE/bench validation.",
+    "159 us energy estimate does not prove the converters or audio DVDD remain within regulation.",
+    "Bias-capacitance, rail sequencing, clamp diode leakage and PCB contamination are excluded from the linear small-signal model."
+  ]
+}

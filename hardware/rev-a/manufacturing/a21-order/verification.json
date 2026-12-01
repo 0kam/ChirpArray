@@ -1,0 +1,123 @@
+{
+  "verified_at": "2026-09-25",
+  "scope": "Read-only integrity and existing static-report validation; no hardware or factory approval",
+  "frozen_packages": {
+    "pdm-enable-candidate": {
+      "files_verified": 578,
+      "unchanged": true
+    },
+    "claude-response-candidate": {
+      "files_verified": 815,
+      "unchanged": true
+    }
+  },
+  "boards": {
+    "carrier": {
+      "bom_rows": 47,
+      "placements": 146,
+      "hashes_match": true,
+      "zip_crc_pass": true,
+      "bom_cpl_refs_match": true,
+      "all_top": true,
+      "cpl_reproduces_model_corrections": true,
+      "existing_erc_drc_unconnected_parity": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "PWR12": {
+      "bom_rows": 30,
+      "placements": 52,
+      "hashes_match": true,
+      "zip_crc_pass": true,
+      "bom_cpl_refs_match": true,
+      "all_top": true,
+      "cpl_reproduces_model_corrections": true,
+      "existing_erc_drc_unconnected_parity": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "PDM-mic": {
+      "bom_rows": 4,
+      "placements": 4,
+      "hashes_match": true,
+      "zip_crc_pass": true,
+      "bom_cpl_refs_match": true,
+      "all_top": true,
+      "cpl_reproduces_model_corrections": true,
+      "existing_erc_drc_unconnected_parity": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "A-PUI": {
+      "bom_rows": 13,
+      "placements": 22,
+      "hashes_match": true,
+      "zip_crc_pass": true,
+      "bom_cpl_refs_match": true,
+      "all_top": true,
+      "cpl_reproduces_model_corrections": true,
+      "existing_erc_drc_unconnected_parity": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "A-CMC": {
+      "bom_rows": 13,
+      "placements": 22,
+      "hashes_match": true,
+      "zip_crc_pass": true,
+      "bom_cpl_refs_match": true,
+      "all_top": true,
+      "cpl_reproduces_model_corrections": true,
+      "existing_erc_drc_unconnected_parity": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "A-EM272": {
+      "bom_rows": 14,
+      "placements": 20,
+      "hashes_match": true,
+      "zip_crc_pass": true,
+      "bom_cpl_refs_match": true,
+      "all_top": true,
+      "cpl_reproduces_model_corrections": true,
+      "existing_erc_drc_unconnected_parity": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "PDM-MP34": {
+      "bom_rows": 5,
+      "placements": 5,
+      "hashes_match": true,
+      "zip_crc_pass": true,
+      "bom_cpl_refs_match": true,
+      "all_top": true,
+      "cpl_reproduces_model_corrections": true,
+      "existing_erc_drc_unconnected_parity": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "factory_cam_approved": false,
+  "hardware_tested": false
+}

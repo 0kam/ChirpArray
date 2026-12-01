@@ -1,0 +1,130 @@
+﻿board,reference,value,mpn,footprint,source,sheet,dnp,pcb_feature
+carrier,U14,E73-2G4M04S1B,E73-2G4M04S1B,ChirpArray:E73_2G4M04S1B_Study,https://www.cdebyte.com/pdf-down.aspx?id=2984,carrier_control,False,False
+carrier,U15,PCF85063ATT,PCF85063ATT/AJ,Package_SO:TSSOP-8_3x3mm_P0.65mm,https://www.nxp.com/docs/en/data-sheet/PCF85063A.pdf,carrier_control,False,False
+carrier,U16,TXU0202DCUR,TXU0202DCUR,Package_SO:VSSOP-8_2.3x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/txu0202.pdf,carrier_control,False,False
+carrier,U17,SN74AUP1G74DCUR,SN74AUP1G74DCUR,Package_SO:VSSOP-8_2.3x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/sn74aup1g74.pdf,carrier_control,False,False
+carrier,U18,TPS3839K33DBZR,TPS3839K33DBZR,Package_TO_SOT_SMD:SOT-23,https://www.ti.com/lit/ds/symlink/tps3839.pdf,carrier_control,False,False
+carrier,Q1,AO3400A,AO3400A,Package_TO_SOT_SMD:SOT-23,https://www.aosmd.com/res/data_sheets/AO3400A.pdf,carrier_control,False,False
+carrier,Q2,AO3400A,AO3400A,Package_TO_SOT_SMD:SOT-23,https://www.aosmd.com/res/data_sheets/AO3400A.pdf,carrier_control,False,False
+carrier,R140,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_control,False,False
+carrier,R141,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_control,False,False
+carrier,R142,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_control,False,False
+carrier,R143,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_control,False,False
+carrier,R144,1M,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_control,False,False
+carrier,R145,1M,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_control,False,False
+carrier,R146,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_control,False,False
+carrier,R147,4.7k,RC0603FR-074K7L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_control,False,False
+carrier,R148,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_control,False,False
+carrier,R150,470,RC0805FR-07470RL,Resistor_SMD:R_0805_2012Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_control,False,False
+carrier,R151,1k,RC0805FR-071KL,Resistor_SMD:R_0805_2012Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_control,False,False
+carrier,L14,10uH,LQM18DN100M70L,Inductor_SMD:L_0603_1608Metric,https://www.murata.com/products/inductor/power/overview/lineup/info/lqm,carrier_control,False,False
+carrier,L15,15nH,LQG15HS15NJ02D,Inductor_SMD:L_0402_1005Metric,https://www.murata.com/-/media/webrenewal/support/referencedesign/nrf/200416-referencedesign-nordic-nrf5-flyer.ashx?la=en,carrier_control,False,False
+carrier,Y1,32.768kHz,ABS07-32.768KHZ-7-T,Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm,https://abracon.com/Resonators/ABS07.pdf,carrier_control,False,False
+carrier,C140,10uF,CL31B106KBHNNNE,Capacitor_SMD:C_1206_3216Metric,https://product.samsungsem.com/mlcc/CL31B106KBHNNN.do,carrier_control,False,False
+carrier,C141,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_control,False,False
+carrier,C142,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,carrier_control,False,False
+carrier,C145,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_control,False,False
+carrier,C146,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_control,False,False
+carrier,C147,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_control,False,False
+carrier,C148,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_control,False,False
+carrier,C149,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_control,False,False
+carrier,J2,B2B-PH-K-S(LF)(SN),B2B-PH-K-S(LF)(SN),Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf,carrier_control,False,False
+carrier,J4,B4B-PH-K-S(LF)(SN),B4B-PH-K-S(LF)(SN),Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf,carrier_control,False,False
+carrier,J5,PCB pogo pads,PCB pogo pads,ChirpArray:SWD_Pogo_2x03_P2.54mm,../power-control.md,carrier_control,False,True
+carrier,U2,LM66100DCKR,LM66100DCKR,Package_TO_SOT_SMD:SOT-363_SC-70-6,https://www.ti.com/lit/ds/symlink/lm66100.pdf,carrier_control,False,False
+carrier,C150,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,carrier_control,False,False
+carrier,C151,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,carrier_control,False,False
+carrier,J1,Spresense DF40 100-pin,DF40HC(3.0)-100DS-0.4V(51),Connector_Hirose_DF40:Hirose_DF40HC(3.0)-100DS-0.4V_2x50_P0.4mm,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf,carrier_spresense,False,False
+carrier,U3,TPS62840DLCR,TPS62840DLCR,Package_SON:Texas_VSON-HR-8_1.5x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/tps62840.pdf,carrier_sd_power,False,False
+carrier,C3,10uF,CL31B106KBHNNNE,Capacitor_SMD:C_1206_3216Metric,https://product.samsungsem.com/mlcc/CL31B106KBHNNN.do,carrier_sd_power,False,False
+carrier,C4,22uF,CL32B226KAJNNNE,Capacitor_SMD:C_1210_3225Metric,https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do,carrier_sd_power,False,False
+carrier,C5,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_sd_power,False,False
+carrier,R3,267k,RC0603FR-07267KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_sd_power,False,False
+carrier,R4,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_sd_power,False,False
+carrier,L3,2.2uH,DFE201612E-2R2M=P2,ChirpArray:L_Murata_DFE201612E,https://datasheet.lcsc.com/datasheet/pdf/9a2227c0960d033e774a76ebdabff58d.pdf?productCode=C337892,carrier_sd_power,False,False
+carrier,U4,TPS22918DBVR,TPS22918DBVR,Package_TO_SOT_SMD:SOT-23-6,https://www.ti.com/lit/ds/symlink/tps22918.pdf,carrier_sd_power,False,False
+carrier,C6,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,carrier_sd_power,False,False
+carrier,C7,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,carrier_sd_power,False,False
+carrier,C8,1nF,CL10B102KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B102KB8NNN.do,carrier_sd_power,False,False
+carrier,R5,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_sd_power,False,False
+carrier,U8,SN74AUP1G126DBVR,SN74AUP1G126DBVR,Package_TO_SOT_SMD:SOT-23-5,https://www.ti.com/lit/ds/symlink/sn74aup1g126.pdf,carrier_sd_power,False,False
+carrier,C9,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_sd_power,False,False
+carrier,R6,1M,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_sd_power,False,False
+carrier,R7,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_sd_power,False,False
+carrier,R8,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_sd_power,False,False
+carrier,U5,TMUX1574PWR,TMUX1574PWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,carrier_sd_bus,False,False
+carrier,U6,TMUX1574PWR,TMUX1574PWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,carrier_sd_bus,False,False
+carrier,U7,TXS02612RTWR,TXS02612RTWR,Package_DFN_QFN:Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm,https://www.ti.com/lit/ds/symlink/txs02612.pdf,carrier_sd_bus,False,False
+carrier,J3,DM3AT-SF-PEJM5,DM3AT-SF-PEJM5,Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5,https://www.hirose.com/product/download/?distributor=mouser&lang=en&num=DM3AT-SF-PEJM5&type=catalogue,carrier_sd_bus,False,False
+carrier,C10,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_sd_bus,False,False
+carrier,C11,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_sd_bus,False,False
+carrier,C12,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_sd_bus,False,False
+carrier,C13,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_sd_bus,False,False
+carrier,C14,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_sd_bus,False,False
+carrier,C15,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_sd_bus,False,False
+carrier,R9,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_sd_bus,False,False
+carrier,U9,TPS22918DBVR,TPS22918DBVR,Package_TO_SOT_SMD:SOT-23-6,https://www.ti.com/lit/ds/symlink/tps22918.pdf,carrier_mic_mode,False,False
+carrier,U10,TPS7A2018PDBVR,TPS7A2018PDBVR,Package_TO_SOT_SMD:SOT-23-5,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,carrier_mic_mode,False,False
+carrier,C16,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,carrier_mic_mode,False,False
+carrier,C17,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,carrier_mic_mode,False,False
+carrier,C18,1nF,CL10B102KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B102KB8NNN.do,carrier_mic_mode,False,False
+carrier,R15,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_mic_mode,False,False
+carrier,C19,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,carrier_mic_mode,False,False
+carrier,C20,4.7uF,CL21B475KAFNNNE,Capacitor_SMD:C_0805_2012Metric,https://product.samsungsem.com/mlcc/CL21B475KAFNNN.do,carrier_mic_mode,False,False
+carrier,C21,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_mic_mode,False,False
+carrier,R16,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_mic_mode,False,False
+carrier,U11,TMUX1574PWR,TMUX1574PWR,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,carrier_mic_mode,False,False
+carrier,C22,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_mic_mode,False,False
+carrier,R17,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_mic_mode,False,False
+carrier,SW1,ANA / PDM,JS102011SAQN,Button_Switch_SMD:SW_SPDT_CK_JS102011SAQN,https://www.ckswitches.com/media/1422/js.pdf,carrier_mic_mode,False,False
+carrier,JA1,ANALOG 1,BM04B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,carrier_analog,False,False
+carrier,RA1,33k,AC0603FR-0733KL,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/component-documentation/download/specsheet/AC0603FR-0733KL,carrier_analog,False,False
+carrier,CA1,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,carrier_analog,False,False
+carrier,RB1,1M,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_analog,False,False
+carrier,DA1,BAT54S,"BAT54S,215",Package_TO_SOT_SMD:SOT-23,https://assets.nexperia.com/documents/data-sheet/BAT54S.pdf,carrier_analog,False,False
+carrier,JA2,ANALOG 2,BM04B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,carrier_analog,False,False
+carrier,RA2,33k,AC0603FR-0733KL,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/component-documentation/download/specsheet/AC0603FR-0733KL,carrier_analog,False,False
+carrier,CA2,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,carrier_analog,False,False
+carrier,RB2,1M,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_analog,False,False
+carrier,DA2,BAT54S,"BAT54S,215",Package_TO_SOT_SMD:SOT-23,https://assets.nexperia.com/documents/data-sheet/BAT54S.pdf,carrier_analog,False,False
+carrier,JA3,ANALOG 3,BM04B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,carrier_analog,False,False
+carrier,RA3,33k,AC0603FR-0733KL,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/component-documentation/download/specsheet/AC0603FR-0733KL,carrier_analog,False,False
+carrier,CA3,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,carrier_analog,False,False
+carrier,RB3,1M,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_analog,False,False
+carrier,DA3,BAT54S,"BAT54S,215",Package_TO_SOT_SMD:SOT-23,https://assets.nexperia.com/documents/data-sheet/BAT54S.pdf,carrier_analog,False,False
+carrier,JA4,ANALOG 4,BM04B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,carrier_analog,False,False
+carrier,RA4,33k,AC0603FR-0733KL,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/component-documentation/download/specsheet/AC0603FR-0733KL,carrier_analog,False,False
+carrier,CA4,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,carrier_analog,False,False
+carrier,RB4,1M,RC0603FR-071ML,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_analog,False,False
+carrier,DA4,BAT54S,"BAT54S,215",Package_TO_SOT_SMD:SOT-23,https://assets.nexperia.com/documents/data-sheet/BAT54S.pdf,carrier_analog,False,False
+carrier,U12,SN74LVC2G125DCTR,SN74LVC2G125DCTR,ChirpArray:TI_DCT0008A,https://www.ti.com/lit/ds/symlink/sn74lvc2g125.pdf,carrier_pdm,False,False
+carrier,U13,SN74LVC2G125DCTR,SN74LVC2G125DCTR,ChirpArray:TI_DCT0008A,https://www.ti.com/lit/ds/symlink/sn74lvc2g125.pdf,carrier_pdm,False,False
+carrier,C23,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_pdm,False,False
+carrier,C24,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_pdm,False,False
+carrier,R18,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_pdm,False,False
+carrier,RD1,33,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_pdm,False,False
+carrier,JD1,PDM 1 / L,BM06B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,carrier_pdm,False,False
+carrier,RD2,33,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_pdm,False,False
+carrier,JD2,PDM 2 / R,BM06B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,carrier_pdm,False,False
+carrier,RD3,33,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_pdm,False,False
+carrier,JD3,PDM 3 / L,BM06B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,carrier_pdm,False,False
+carrier,RD4,33,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_pdm,False,False
+carrier,JD4,PDM 4 / R,BM06B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,carrier_pdm,False,False
+carrier,RD5,33,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_pdm,False,False
+carrier,JD5,PDM 5 / L,BM06B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,carrier_pdm,False,False
+carrier,RD6,33,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_pdm,False,False
+carrier,JD6,PDM 6 / R,BM06B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,carrier_pdm,False,False
+carrier,RD7,33,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_pdm,False,False
+carrier,JD7,PDM 7 / L,BM06B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,carrier_pdm,False,False
+carrier,RD8,33,RC0603FR-0733RL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_pdm,False,False
+carrier,JD8,PDM 8 / R,BM06B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,carrier_pdm,False,False
+carrier,U21,SN74AUP1G17DBVR,SN74AUP1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,https://www.ti.com/lit/ds/symlink/sn74aup1g17.pdf,carrier_mic_guard,False,False
+carrier,U22,SN74AUP1G14DBVR,SN74AUP1G14DBVR,Package_TO_SOT_SMD:SOT-23-5,https://www.ti.com/lit/ds/symlink/sn74aup1g14.pdf,carrier_mic_guard,False,False
+carrier,U20,SN74AUP1G74DCUR,SN74AUP1G74DCUR,Package_SO:VSSOP-8_2.3x2mm_P0.5mm,https://www.ti.com/lit/ds/symlink/sn74aup1g74.pdf,carrier_mic_guard,False,False
+carrier,U19,SN74AUP1G97DCKR,SN74AUP1G97DCKR,ChirpArray:TI_DCK0006A,https://www.ti.com/lit/ds/symlink/sn74aup1g97.pdf,carrier_mic_guard,False,False
+carrier,C25,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_mic_guard,False,False
+carrier,C26,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_mic_guard,False,False
+carrier,C27,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_mic_guard,False,False
+carrier,C28,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,carrier_mic_guard,False,False
+carrier,R19,330k,RC0603FR-07330KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_mic_guard,False,False
+carrier,R20,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,carrier_mic_guard,False,False

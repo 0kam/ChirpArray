@@ -1,0 +1,96 @@
+(session "PDM-MP34"
+  (base_design "PDM-MP34")
+  (placement
+    (resolution um 10)
+    (component 
+      (place H2 150000 -25000 front 0)
+      (place H1 30000 -25000 front 0)
+    )
+    (component "Capacitor_SMD:C_0603_1608Metric"
+      (place CD1 145000 -78000 front 0)
+      (place CD2 118000 -78000 front 0)
+    )
+    (component "Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical"
+      (place JD0 90000 -130000 front 0)
+    )
+    (component "Resistor_SMD:R_0603_1608Metric"
+      (place RD0 62000 -84000 front 0)
+    )
+    (component "ChirpArray:MP34DT06J_ST_Fig12"
+      (place UD1 90000 -50000 front 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "KiCad's Pcbnew")
+      (host_version "10.0.5")
+    )
+    (library_out 
+      (padstack "Via[0-1]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+      (net "/1V8_PDM"
+        (wire
+          (path F.Cu 2000
+            114442 -85259
+            114442 -82192
+            110250 -78000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            58750 -149500
+            58750 -152080
+            67170 -160500
+            112007 -160500
+            114442 -158065
+            114442 -85259
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            114442 -85259
+            129991 -85259
+            137250 -78000
+          )
+        )
+        (wire
+          (path F.Cu 2000
+            105000 -74000
+            106250 -74000
+            110250 -78000
+          )
+        )
+      )
+      (net "/PDM_DATA"
+        (wire
+          (path F.Cu 2000
+            70250 -84000
+            108750 -122500
+            108750 -149500
+          )
+        )
+      )
+      (net "/MIC_DATA"
+        (wire
+          (path F.Cu 2000
+            75000 -74000
+            63750 -74000
+            53750 -84000
+          )
+        )
+      )
+    )
+  )
+)

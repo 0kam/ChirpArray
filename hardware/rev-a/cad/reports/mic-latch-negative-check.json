@@ -1,0 +1,10 @@
+{
+  "test": "Bypass U20 by connecting U19.6 to INPUT_OK in memory; require rejection",
+  "detected": true,
+  "failure": "('carrier', 'INPUT_OK', {'U19.6', 'U21.2', 'R19.1', 'J4.4'}, {'U21.2', 'R19.1', 'J4.4'})",
+  "saved_boards_unchanged": true,
+  "PCB_sha256": {
+    "carrier": "d386a69789fbf75c7f9ea99b51c5b4692469afb8a08988903ebd69ffdba790b5",
+    "PWR12": "5e47f76a0245fc4790e705c5f06645c62955c5e80bb3fe2036bcaca7ce8c312f"
+  }
+}

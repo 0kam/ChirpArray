@@ -1,0 +1,116 @@
+{
+  "revision": "A19-LDO-ENABLE-STUDY",
+  "quote_updated": false,
+  "boards": {
+    "carrier": {
+      "placements_before": 139,
+      "placements_after": 143,
+      "added": {
+        "C32": {
+          "Manufacturer Part Number": "CL10B104KB8NNNC",
+          "LCSC Part #": "C1591"
+        },
+        "R26": {
+          "Manufacturer Part Number": "0603WAF1001T5E",
+          "LCSC Part #": "C21190"
+        },
+        "R27": {
+          "Manufacturer Part Number": "0603WAF1003T5E",
+          "LCSC Part #": "C25803"
+        },
+        "U25": {
+          "Manufacturer Part Number": "SN74AUP1G126DBVR",
+          "LCSC Part #": "C2675512"
+        }
+      },
+      "new_per_board_LCSC_ids": [],
+      "added_SMT_joints": 11,
+      "BOM_sha256": "bb380f3a4f3af30918f2358324a6e565263f0e120135f987702ea2e58d87e5ae"
+    },
+    "PWR12": {
+      "placements_before": 52,
+      "placements_after": 52,
+      "added": {},
+      "new_per_board_LCSC_ids": [],
+      "added_SMT_joints": 0,
+      "BOM_sha256": "6b2b47a93f39baa5a7cc951a3bd0f33d9d138639fe3ea0b73ad3c7880141d1e6"
+    },
+    "PDM-mic": {
+      "placements_before": 4,
+      "placements_after": 4,
+      "added": {},
+      "new_per_board_LCSC_ids": [],
+      "added_SMT_joints": 0,
+      "BOM_sha256": "de8b3096add0e585a1892d5a358e5ee1f71e5e24f5fd3fbc62851377fb3c1aff"
+    },
+    "A-PUI": {
+      "placements_before": 20,
+      "placements_after": 22,
+      "added": {
+        "R8": {
+          "Manufacturer Part Number": "0603WAF1001T5E",
+          "LCSC Part #": "C21190"
+        },
+        "R9": {
+          "Manufacturer Part Number": "0603WAF1002T5E",
+          "LCSC Part #": "C25804"
+        }
+      },
+      "new_per_board_LCSC_ids": [
+        "C21190"
+      ],
+      "added_SMT_joints": 4,
+      "BOM_sha256": "b64a26ba8996a0147ebfae1516bb40e6361a2497994629c0f6e1c98ea4894622"
+    },
+    "A-CMC": {
+      "placements_before": 20,
+      "placements_after": 22,
+      "added": {
+        "R8": {
+          "Manufacturer Part Number": "0603WAF1001T5E",
+          "LCSC Part #": "C21190"
+        },
+        "R9": {
+          "Manufacturer Part Number": "0603WAF1002T5E",
+          "LCSC Part #": "C25804"
+        }
+      },
+      "new_per_board_LCSC_ids": [
+        "C21190"
+      ],
+      "added_SMT_joints": 4,
+      "BOM_sha256": "cbeada015fccb163f024c32a1cdb8d51966e759af79deba17c277141be6b314d"
+    },
+    "A-EM272": {
+      "placements_before": 17,
+      "placements_after": 20,
+      "added": {
+        "C3": {
+          "Manufacturer Part Number": "CL10B105KP8NNNC",
+          "LCSC Part #": "C95843"
+        },
+        "R8": {
+          "Manufacturer Part Number": "0603WAF1001T5E",
+          "LCSC Part #": "C21190"
+        },
+        "UA3": {
+          "Manufacturer Part Number": "TPS22918DBVR",
+          "LCSC Part #": "C131941"
+        }
+      },
+      "new_per_board_LCSC_ids": [
+        "C131941",
+        "C21190"
+      ],
+      "added_SMT_joints": 10,
+      "BOM_sha256": "59d45e1961e9bc04f23b6b65466283bcde6b47b1d55c7db335c6a24c38070f80"
+    }
+  },
+  "scope": [
+    "The main board reuses four existing BOM SKUs, including U8/U25=AUP126. No new main-board part type.",
+    "Each analog daughter adds C21190 (R8); PUI/CMC also reuse their own 10k C25804 (R9). EM272 reuses main-board TPS22918 and existing 1uF capacitor SKU. Basic classification is from existing project data; live stock is not refreshed here.",
+    "Extra component units still cost money. Loss allowances, MOQ, assembly fees, shipping/tax and FX require a new quote.",
+    "MP34 remains an unchanged separate comparison job and is not absorbed into these six board deltas.",
+    "Local CPLs include new raw rotations and do not constitute JLC placement approval."
+  ]
+}

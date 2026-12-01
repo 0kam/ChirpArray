@@ -1,0 +1,53 @@
+{
+  "revision": "A17-MP34-EVAL",
+  "native_checks": "PASS",
+  "erc": 0,
+  "drc": 0,
+  "unconnected": 0,
+  "parity": 0,
+  "manufacturing_ready": false,
+  "hardware_tested": false,
+  "jlc_rotation_verified": false,
+  "footprint_reference": "ST DS12698 Rev3 Fig1 (bottom view), Fig11, Fig12 (PCB top view)",
+  "geometry": {
+    "via_count": 8,
+    "via_sizes_diameter_drill_mm": {
+      "0.600/0.300": 8
+    },
+    "all_vias_tented_top_bottom": true,
+    "minimum_mask_bbox_to_via_hole_mm": 0.4,
+    "contact_or_overlap_count": 0,
+    "less_than_0_10_mm": [],
+    "footprints_back_side": 0
+  },
+  "copper": {
+    "connected_physical_pads_per_net": {
+      "/1V8_PDM": 4,
+      "/GND": 10,
+      "/LR_SEL": 2,
+      "/MIC_DATA": 2,
+      "/PDM_CLK": 2,
+      "/PDM_DATA": 2
+    },
+    "scope": "Native copper connectivity only; no electrical or timing validation."
+  },
+  "nominal_size_mm": [
+    18,
+    18
+  ],
+  "limitations": [
+    "A16 AXC input has zero specified DC noise margin with MP34.",
+    "Routed clock/DATA, shared-bus loading and channel mapping require prototype measurement.",
+    "Standard PCBA, MSL3, top-port picking and stencil inspection pending.",
+    "No upload, quote, order or manufacturing approval."
+  ],
+  "sha256": {
+    "BOM-candidate/PDM-MP34-BOM.csv": "ba52035da367294de23b0950f44a5423d51e1687250d289c438084a2478cb562",
+    "BOM-candidate/PDM-MP34-CPL-UNCONFIRMED.csv": "b5834cb77ba0c4c490b12f25d0b5ea2a4781868e0503425322e69ed61534af6b",
+    "ChirpArray.pretty/MP34DT06J_ST_Fig12.kicad_mod": "74e88e4f226048d3cc60419ec47f5b5444004ff7fc366197f7712e73e085f09c",
+    "PDM-MP34.kicad_pcb": "91a3e5fb8052b0a608dae95a260ee2528cc5b4feb29c506fd6de0ba49835d02a",
+    "PDM-MP34.kicad_sch": "c551b3b339573f33ec63a8905bb8963096edc367f17217290c5f5842d4190d12",
+    "recording-bom.csv": "34f8073cf22c28eebe38d34ba46d1f16ad6f6e01efeeefa33bf32bff722dc08b",
+    "recording-nets.csv": "5803fbc1e07e3c30511c21e498753e3bcfb49e5d13c28948b79f5607ac680d54"
+  }
+}

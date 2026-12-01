@@ -1,0 +1,843 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/okamoto/NIES/Ecoacoustics/ChirpArray/hardware/rev-a/cad/low-loss-candidate/A-CMC.kicad_sch</source>
+    <date>2026-09-24T20:56:20</date>
+    <tool>Eeschema 10.0.5</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>A-CMC - recording schematic review</title>
+        <company>ChirpArray</company>
+        <rev>A15-COST</rev>
+        <date>2026-09-09</date>
+        <source>A-CMC.kicad_sch</source>
+        <comment number="1" value="Schematic review only; PCB, PCBA and hardware validation pending"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL10B105KP8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10B105KP8NNNC"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b959211-e37e-5240-ad7c-0b725542d704</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL10B105KP8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10B105KP8NNNC"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>703a4e93-3a47-503f-bd60-9eb381bfff47</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL10B105KP8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10B105KP8NNNC"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f0ce5e99-2f37-54e3-93e9-e5120638a578</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL10B105KP8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10B105KP8NNNC"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>384c95fb-ddbd-5d9d-93c4-1e1c4d9894bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>47uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V</datasheet>
+      <fields>
+        <field name="MPN">CC1210MKX7R6BB476</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC1210MKX7R6BB476"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>70dcbbf6-479b-56c9-ac47-1d4e3543655c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL10B105KP8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10B105KP8NNNC"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0eaba29d-c0ca-5543-9693-a99cbc4ae0bd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>47uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V</datasheet>
+      <fields>
+        <field name="MPN">CC1210MKX7R6BB476</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC1210MKX7R6BB476"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6a71c5d5-0644-5096-ab03-6bfc005453ba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL10B104KB8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10B104KB8NNNC"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74179f45-3a00-524a-9658-6d4ff474e949</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JA0">
+      <value>Cable to carrier JA1..4</value>
+      <footprint>Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical</footprint>
+      <datasheet>https://www.jst-mfg.com/product/pdf/eng/eGH.pdf</datasheet>
+      <fields>
+        <field name="MPN">BM04B-GHS-TBT(LF)(SN)</field>
+        <field name="Footprint">Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical</field>
+        <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/eGH.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="GH4" description=""/>
+      <property name="MPN" value="BM04B-GHS-TBT(LF)(SN)"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e651915d-2443-572e-a0f7-f04762ab09d8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="MP"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP1">
+      <value>Optional bypass; R7 sets gain</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</footprint>
+      <fields>
+        <field name="MPN">PCB solder bridge</field>
+        <field name="Footprint">Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="GainJumper" description="Solder Jumper, 2-pole, closed/bridged"/>
+      <property name="MPN" value="PCB solder bridge"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="solder jumper SPST"/>
+      <property name="ki_fp_filters" value="SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a77abfe-fa3f-5315-b616-100513e3693e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="MA1">
+      <value>CMC-6035-130T</value>
+      <footprint>ChirpArray:ECM_Lead_Wire_Pads</footprint>
+      <datasheet>https://www.sameskydevices.com/product/audio/microphones/electret-condenser-microphones/cmc-6035-130t</datasheet>
+      <fields>
+        <field name="MPN">CMC-6035-130T</field>
+        <field name="Footprint">ChirpArray:ECM_Lead_Wire_Pads</field>
+        <field name="Datasheet">https://www.sameskydevices.com/product/audio/microphones/electret-condenser-microphones/cmc-6035-130t</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="ECM_WIRES" description=""/>
+      <property name="MPN" value="CMC-6035-130T"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f4ee7d3f-2e43-5f6c-be99-7c56908f704b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>100</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/C22775</datasheet>
+      <fields>
+        <field name="MPN">0603WAF1000T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/C22775</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="0603WAF1000T5E"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cf19e4ab-5506-53bb-8b45-b0d9e0d4dd15</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/C25803</datasheet>
+      <fields>
+        <field name="MPN">0603WAF1003T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/C25803</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="0603WAF1003T5E"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>453287b0-5f20-54e9-9008-750e8444b669</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>100</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/C22775</datasheet>
+      <fields>
+        <field name="MPN">0603WAF1000T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/C22775</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="0603WAF1000T5E"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fbcfef80-b9bb-50b3-b404-b3f6a7fdf66b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/C25804</datasheet>
+      <fields>
+        <field name="MPN">0603WAF1002T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/C25804</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="0603WAF1002T5E"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>025d5953-350e-5046-8bbd-d60e6e6d0c4d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/C25804</datasheet>
+      <fields>
+        <field name="MPN">0603WAF1002T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/C25804</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="0603WAF1002T5E"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c0409c9f-5d4f-5cd7-b112-00dc584762f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/C25804</datasheet>
+      <fields>
+        <field name="MPN">0603WAF1002T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/C25804</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="0603WAF1002T5E"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>44ca544f-6803-56d8-8268-85a0853327b1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>0</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/C21189</datasheet>
+      <fields>
+        <field name="MPN">0603WAF0000T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/C21189</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="0603WAF0000T5E"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f1f6e0e5-f6fc-5363-ae21-02f0919b6c95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RL1">
+      <value>2.2k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/C4190</datasheet>
+      <fields>
+        <field name="MPN">0603WAF2201T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/C4190</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="0603WAF2201T5E"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>71f4f66e-33bf-5f8f-91cf-15ff94eda6c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UA1">
+      <value>OPA376AIDBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/opa376.pdf</datasheet>
+      <fields>
+        <field name="MPN">OPA376AIDBVR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/opa376.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="OPA376" description="Single Low-Noise, Low Quiescent Current, Precision Operational Amplifier e-trim Series, SOT-23-5"/>
+      <property name="MPN" value="OPA376AIDBVR"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="single opamp"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c7f01a8-b595-57c5-b87d-ef6581d00eb3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UA2">
+      <value>TPS7A2033PDBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps7a20.pdf</datasheet>
+      <fields>
+        <field name="MPN">TPS7A2033PDBVR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps7a20.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="TPS7A20" description="300 mA Low Dropout Voltage Regulator, Fixed Output, 1.6..6.0Vin, Low-Noise (7μV RMS), 6.5μA IQ LDO, SOT-23"/>
+      <property name="MPN" value="TPS7A2033PDBVR"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="Single Output LDO Low-Iq Texas-Instruments"/>
+      <property name="ki_fp_filters" value="*SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>923cb478-06bd-54a8-b64b-627acf481756</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="UA3">
+      <value>TPS7A0220PDBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps7a02.pdf</datasheet>
+      <fields>
+        <field name="MPN">TPS7A0220PDBVR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps7a02.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="TPS7A20" description="300 mA Low Dropout Voltage Regulator, Fixed Output, 1.6..6.0Vin, Low-Noise (7μV RMS), 6.5μA IQ LDO, SOT-23"/>
+      <property name="MPN" value="TPS7A0220PDBVR"/>
+      <property name="Sheetname" value="A-CMC"/>
+      <property name="Sheetfile" value="A-CMC.kicad_sch"/>
+      <property name="ki_keywords" value="Single Output LDO Low-Iq Texas-Instruments"/>
+      <property name="ki_fp_filters" value="*SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2908d60f-9b73-5236-89ec-9daf89c13ba8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="ChirpArray" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="ECM_WIRES">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ECM_WIRES</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+_/_SIGNAL" type="passive"/>
+        <pin num="2" name="-_/_CASE" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="GH4">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">GH4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="AOUT" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="5V" type="passive"/>
+        <pin num="MP" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="GainJumper">
+      <description>Solder Jumper, 2-pole, closed/bridged</description>
+      <footprints>
+        <fp>SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">SolderJumper_2_Bridged</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Solder Jumper, 2-pole, closed/bridged</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="OPA376">
+      <description>Single Low-Noise, Low Quiescent Current, Precision Operational Amplifier e-trim Series, SOT-23-5</description>
+      <docs>http://www.ti.com/lit/ds/symlink/opa376.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">OPA376xxDBV</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/opa376.pdf</field>
+        <field name="Description">Single Low-Noise, Low Quiescent Current, Precision Operational Amplifier e-trim Series, SOT-23-5</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="output"/>
+        <pin num="2" name="V-" type="power_in"/>
+        <pin num="3" name="+" type="input"/>
+        <pin num="4" name="-" type="input"/>
+        <pin num="5" name="V+" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="TPS7A20">
+      <description>300 mA Low Dropout Voltage Regulator, Fixed Output, 1.6..6.0Vin, Low-Noise (7μV RMS), 6.5μA IQ LDO, SOT-23</description>
+      <docs>https://www.ti.com/lit/ds/symlink/tps7a20.pdf</docs>
+      <footprints>
+        <fp>*SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS7A20xxxDBV</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps7a20.pdf</field>
+        <field name="Description">300 mA Low Dropout Voltage Regulator, Fixed Output, 1.6..6.0Vin, Low-Noise (7μV RMS), 6.5μA IQ LDO, SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="ChirpArray">
+      <uri>${KIPRJMOD}/ChirpArray.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/2V0_BIAS" class="Default">
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="UA3" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+    </net>
+    <net code="2" name="/3V3_AMP" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="UA1" pin="5" pinfunction="V+_5" pintype="power_in"/>
+      <node ref="UA2" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+    </net>
+    <net code="3" name="/5V_AN" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="JA0" pin="4" pinfunction="5V_4" pintype="passive"/>
+      <node ref="UA2" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="UA2" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="UA3" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="UA3" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="4" name="/AMP_FB" class="Default">
+      <node ref="JP1" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="UA1" pin="4" pinfunction="-_4" pintype="input"/>
+    </net>
+    <net code="5" name="/AMP_IN" class="Default">
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="UA1" pin="3" pinfunction="+_3" pintype="input"/>
+    </net>
+    <net code="6" name="/AMP_OUT" class="Default">
+      <node ref="JP1" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="UA1" pin="1" pintype="output"/>
+    </net>
+    <net code="7" name="/AOUT" class="Default">
+      <node ref="JA0" pin="2" pinfunction="AOUT_2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+    </net>
+    <net code="8" name="/BIAS_FILTER" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="RL1" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="JA0" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="JA0" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="JA0" pin="MP" pinfunction="SHIELD_MP" pintype="passive"/>
+      <node ref="MA1" pin="2" pinfunction="-_/_CASE_2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="UA1" pin="2" pinfunction="V-_2" pintype="power_in"/>
+      <node ref="UA2" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="UA3" pin="2" pinfunction="GND_2" pintype="power_in"/>
+    </net>
+    <net code="10" name="/MIC_PLUS" class="Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="MA1" pin="1" pinfunction="+_/_SIGNAL_1" pintype="passive"/>
+      <node ref="RL1" pin="2" pintype="passive"/>
+    </net>
+    <net code="11" name="/VREF" class="Default">
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+    </net>
+    <net code="12" name="unconnected-(UA2-NC-Pad4)" class="Default">
+      <node ref="UA2" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+    <net code="13" name="unconnected-(UA3-NC-Pad4)" class="Default">
+      <node ref="UA3" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

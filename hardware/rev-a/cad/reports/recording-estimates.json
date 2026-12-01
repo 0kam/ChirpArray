@@ -1,0 +1,286 @@
+{
+  "model": "first-order linear estimates; physical validation pending",
+  "assumptions": {
+    "adc_rin_ohm_typical": 50000,
+    "bleed_ohm": 1000000,
+    "series_ohm": 33000,
+    "adapter_output_ohm": 100,
+    "coupling_F_nominal": 1e-06,
+    "temperature_K": 298.15,
+    "noise_band_Hz": [
+      20,
+      20000
+    ]
+  },
+  "load_ohm": 47619.04761904761,
+  "passband_gain": 0.589935697009026,
+  "passband_dB": -4.583906477532887,
+  "highpass_Hz": 1.9717148279923327,
+  "RA_only_noise_adc_uVrms": 1.9437765040319617,
+  "RA_only_noise_capsule_uVrms_gain1": 3.2948955519845784,
+  "RA_only_noise_capsule_uVrms_gain4p01": 0.8216697137118649,
+  "effective_capacitance_sweep": [
+    {
+      "cap_uF": 0.5,
+      "highpass_Hz": 3.9434296559846653,
+      "phase_deg_at_20Hz": 11.154019109991014,
+      "phase_deg_at_100Hz": 2.25824867242318
+    },
+    {
+      "cap_uF": 1.0,
+      "highpass_Hz": 1.9717148279923327,
+      "phase_deg_at_20Hz": 5.630353192974112,
+      "phase_deg_at_100Hz": 1.12956301710403
+    },
+    {
+      "cap_uF": 1.1,
+      "highpass_Hz": 1.792468025447575,
+      "phase_deg_at_20Hz": 5.121359695119801,
+      "phase_deg_at_100Hz": 1.0268985582868482
+    }
+  ],
+  "clamp_assumption": {
+    "step_V": 3.3,
+    "VF_assumed_V": 0.24,
+    "resistor_min_ohm": 32670.0,
+    "IF_uA_at_assumed_VF": 93.66391184573001,
+    "VF_datasheet_test": "25 C; <=300 us pulse; duty<=0.02; IF=0.1 mA",
+    "full_temperature_protection": "NOT QUALIFIED"
+  },
+  "upper_clamp_injection": {
+    "four_channels_uA_bound_assumed": 400,
+    "rail_V_if_sunk_only_by_1kohm": 0.4,
+    "note": "transient rail rise; not a steady OFF voltage prediction"
+  },
+  "series_resistance_comparison": [
+    {
+      "RA_ohm": 1000,
+      "gain_dB": -0.19836169331802697,
+      "highpass_Hz": 3.266790934346401,
+      "RA_noise_capsule_uVrms_gain1": 0.5735628882553532,
+      "RA_noise_capsule_uVrms_gain4p01": 0.1430331392157988,
+      "series_current_uA_3p3V_at_assumed_0p24V": 2809.9173553719006
+    },
+    {
+      "RA_ohm": 4700,
+      "gain_dB": -0.8341684178287223,
+      "highpass_Hz": 3.0362044012807075,
+      "RA_noise_capsule_uVrms_gain1": 1.2434569332496275,
+      "RA_noise_capsule_uVrms_gain4p01": 0.31008901078544326,
+      "series_current_uA_3p3V_at_assumed_0p24V": 643.9393939393939
+    },
+    {
+      "RA_ohm": 10000,
+      "gain_dB": -1.6707690246027895,
+      "highpass_Hz": 2.7574076437008523,
+      "RA_noise_capsule_uVrms_gain1": 1.8137719617020598,
+      "RA_noise_capsule_uVrms_gain4p01": 0.45231220990076304,
+      "series_current_uA_3p3V_at_assumed_0p24V": 306.030603060306
+    },
+    {
+      "RA_ohm": 33000,
+      "gain_dB": -4.583906477532887,
+      "highpass_Hz": 1.9717148279923327,
+      "RA_noise_capsule_uVrms_gain1": 3.2948955519845784,
+      "RA_noise_capsule_uVrms_gain4p01": 0.821669713711865,
+      "series_current_uA_3p3V_at_assumed_0p24V": 93.38093930238944
+    }
+  ],
+  "isolated_negative_step_model": {
+    "assumptions": "U11 open; RB=1 Mohm to GND; initial capacitor voltage=step; ideal VF=0.24 V; RA+Rout=33100 ohm; nominal parts",
+    "equation": "t_clamp=Rs*C*ln((step-VF)*RB/(VF*Rs)), if unclamped initial output exceeds VF",
+    "results": [
+      {
+        "step_V": 1.65,
+        "C_uF": 0.5,
+        "ideal_clamp_duration_ms": 85.71125933721561
+      },
+      {
+        "step_V": 1.65,
+        "C_uF": 1,
+        "ideal_clamp_duration_ms": 171.42251867443122
+      },
+      {
+        "step_V": 1.65,
+        "C_uF": 1.1,
+        "ideal_clamp_duration_ms": 188.5647705418744
+      },
+      {
+        "step_V": 3.3,
+        "C_uF": 0.5,
+        "ideal_clamp_duration_ms": 98.53461658876883
+      },
+      {
+        "step_V": 3.3,
+        "C_uF": 1,
+        "ideal_clamp_duration_ms": 197.06923317753765
+      },
+      {
+        "step_V": 3.3,
+        "C_uF": 1.1,
+        "ideal_clamp_duration_ms": 216.77615649529147
+      }
+    ],
+    "qualification": "NOT QUALIFIED; not a diode model, a powered ADC model, or a prediction of its input voltage"
+  },
+  "bias_transition_sensitivity": {
+    "qualification": "Hypothetical DC Thevenin ADC model only. Published AC Rin and bias do not specify shutdown behavior. No protection qualification.",
+    "capacitance_note": "Ideal step amplitude is independent of C; C sets subsequent recovery time. Finite input edge speed is not modeled.",
+    "cases": {
+      "adapter_off_bias_retained": {
+        "RA_ohm": 33000,
+        "source_before_V": 1.65,
+        "source_after_V": 0,
+        "bias_before_V": 0.9,
+        "bias_after_V": 0.9,
+        "Rin_before_ohm": 50000,
+        "Rin_after_ohm": 50000,
+        "initial_node_V": 0.857142857142857,
+        "initial_capacitor_voltage_V": 0.7928571428571429,
+        "unclamped_node_immediately_after_V": -0.11625104292203585,
+        "node_with_ideal_lower_clamp_V": -0.11625104292203585,
+        "ideal_lower_clamp_current_uA": 0.0,
+        "VF_assumed_V": 0.24
+      },
+      "adapter_and_bias_off_Rin_retained": {
+        "RA_ohm": 33000,
+        "source_before_V": 1.65,
+        "source_after_V": 0,
+        "bias_before_V": 0.9,
+        "bias_after_V": 0,
+        "Rin_before_ohm": 50000,
+        "Rin_after_ohm": 50000,
+        "initial_node_V": 0.857142857142857,
+        "initial_capacitor_voltage_V": 0.7928571428571429,
+        "unclamped_node_immediately_after_V": -0.4677347312000135,
+        "node_with_ideal_lower_clamp_V": -0.24,
+        "ideal_lower_clamp_current_uA": 11.66263271471731,
+        "VF_assumed_V": 0.24
+      },
+      "adapter_and_ADC_off_Rin_open": {
+        "RA_ohm": 33000,
+        "source_before_V": 1.65,
+        "source_after_V": 0,
+        "bias_before_V": 0.9,
+        "bias_after_V": 0,
+        "Rin_before_ohm": 50000,
+        "Rin_after_ohm": null,
+        "initial_node_V": 0.857142857142857,
+        "initial_capacitor_voltage_V": 0.7928571428571429,
+        "unclamped_node_immediately_after_V": -0.7674544021461068,
+        "node_with_ideal_lower_clamp_V": -0.24,
+        "ideal_lower_clamp_current_uA": 16.46263271471731,
+        "VF_assumed_V": 0.24
+      },
+      "U11_previously_isolated": {
+        "RA_ohm": 33000,
+        "source_before_V": 1.65,
+        "source_after_V": 0,
+        "bias_before_V": 0,
+        "bias_after_V": 0,
+        "Rin_before_ohm": null,
+        "Rin_after_ohm": null,
+        "initial_node_V": 0,
+        "initial_capacitor_voltage_V": 1.65,
+        "unclamped_node_immediately_after_V": -1.5971348368986544,
+        "node_with_ideal_lower_clamp_V": -0.24,
+        "ideal_lower_clamp_current_uA": 42.35818731117825,
+        "VF_assumed_V": 0.24
+      },
+      "U11_isolated_full_3p3V_charge": {
+        "RA_ohm": 33000,
+        "source_before_V": 3.3,
+        "source_after_V": 0,
+        "bias_before_V": 0,
+        "bias_after_V": 0,
+        "Rin_before_ohm": null,
+        "Rin_after_ohm": null,
+        "initial_node_V": 0,
+        "initial_capacitor_voltage_V": 3.3,
+        "unclamped_node_immediately_after_V": -3.194269673797309,
+        "node_with_ideal_lower_clamp_V": -0.24,
+        "ideal_lower_clamp_current_uA": 92.20712990936555,
+        "VF_assumed_V": 0.24
+      }
+    },
+    "resistance_sweep_bias_retained": [
+      {
+        "RA_ohm": 1000,
+        "source_before_V": 1.65,
+        "source_after_V": 0,
+        "bias_before_V": 0.9,
+        "bias_after_V": 0.9,
+        "Rin_before_ohm": 50000,
+        "Rin_after_ohm": 50000,
+        "initial_node_V": 0.857142857142857,
+        "initial_capacitor_voltage_V": 0.7928571428571429,
+        "unclamped_node_immediately_after_V": -0.7556027200245752,
+        "node_with_ideal_lower_clamp_V": -0.24,
+        "ideal_lower_clamp_current_uA": 479.5574025974027,
+        "VF_assumed_V": 0.24
+      },
+      {
+        "RA_ohm": 4700,
+        "source_before_V": 1.65,
+        "source_after_V": 0,
+        "bias_before_V": 0.9,
+        "bias_after_V": 0.9,
+        "Rin_before_ohm": 50000,
+        "Rin_after_ohm": 50000,
+        "initial_node_V": 0.857142857142857,
+        "initial_capacitor_voltage_V": 0.7928571428571429,
+        "unclamped_node_immediately_after_V": -0.641767026578073,
+        "node_with_ideal_lower_clamp_V": -0.24,
+        "ideal_lower_clamp_current_uA": 92.13857142857144,
+        "VF_assumed_V": 0.24
+      },
+      {
+        "RA_ohm": 10000,
+        "source_before_V": 1.65,
+        "source_after_V": 0,
+        "bias_before_V": 0.9,
+        "bias_after_V": 0.9,
+        "Rin_before_ohm": 50000,
+        "Rin_after_ohm": 50000,
+        "initial_node_V": 0.857142857142857,
+        "initial_capacitor_voltage_V": 0.7928571428571429,
+        "unclamped_node_immediately_after_V": -0.504130965149033,
+        "node_with_ideal_lower_clamp_V": -0.24,
+        "ideal_lower_clamp_current_uA": 31.698330975954754,
+        "VF_assumed_V": 0.24
+      },
+      {
+        "RA_ohm": 33000,
+        "source_before_V": 1.65,
+        "source_after_V": 0,
+        "bias_before_V": 0.9,
+        "bias_after_V": 0.9,
+        "Rin_before_ohm": 50000,
+        "Rin_after_ohm": 50000,
+        "initial_node_V": 0.857142857142857,
+        "initial_capacitor_voltage_V": 0.7928571428571429,
+        "unclamped_node_immediately_after_V": -0.11625104292203585,
+        "node_with_ideal_lower_clamp_V": -0.11625104292203585,
+        "ideal_lower_clamp_current_uA": 0.0,
+        "VF_assumed_V": 0.24
+      }
+    ]
+  },
+  "SD_buck_nominal": {
+    "VIN_V": 5.25,
+    "VOUT_V": 3.3,
+    "L_uH": 2.2,
+    "f_MHz_typical": 1.8,
+    "load_A": 0.5,
+    "ripple_A_pp": 0.3095238095238095,
+    "peak_A": 0.6547619047619048,
+    "note": "nominal PWM estimate; no guaranteed f minimum; not startup/fault qualification"
+  },
+  "recording_data_rate": {
+    "fs_Hz": 48000,
+    "channels": 8,
+    "PCM16_bytes_per_s": 768000,
+    "PCM24_packed_bytes_per_s": 1152000,
+    "PCM32_bytes_per_s": 1536000
+  }
+}

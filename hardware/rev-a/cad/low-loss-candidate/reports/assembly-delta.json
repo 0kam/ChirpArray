@@ -1,0 +1,79 @@
+{
+  "status": "LOCAL_REVIEW_ONLY",
+  "JLC_preview_approved": false,
+  "boards": {
+    "carrier": {
+      "placements_before": 136,
+      "placements_after": 139,
+      "mpns_added": [
+        "0603WAF1001T5E",
+        "0603WAF1203T5E",
+        "TMUX1112PWR"
+      ],
+      "mpns_removed": [
+        "AC0603FR-0733KL",
+        "BAT54S,215"
+      ],
+      "new_raw_CPL_refs": [
+        "C31",
+        "CB1",
+        "CB2",
+        "CB3",
+        "CB4",
+        "CF1",
+        "CF2",
+        "CF3",
+        "CF4",
+        "R25",
+        "U24"
+      ],
+      "BOM_sha256": "d0deaf8b2c8286719ec73e147f15ad4b11aedd12d9d7406f7ec81eb4938a9b66",
+      "CPL_sha256": "53bab369e80236c123c35de0b5e9a280979b3c3801984ae203b1c60f14ef0d2a"
+    },
+    "PWR12": {
+      "placements_before": 52,
+      "placements_after": 52,
+      "mpns_added": [],
+      "mpns_removed": [],
+      "new_raw_CPL_refs": [],
+      "BOM_sha256": "6b2b47a93f39baa5a7cc951a3bd0f33d9d138639fe3ea0b73ad3c7880141d1e6",
+      "CPL_sha256": "c0e79cd571f4bf81c852e99081c976c0da5034e51b8e29b5c230e3b3a88ef3ac"
+    },
+    "PDM-mic": {
+      "placements_before": 4,
+      "placements_after": 4,
+      "mpns_added": [],
+      "mpns_removed": [],
+      "new_raw_CPL_refs": [],
+      "BOM_sha256": "de8b3096add0e585a1892d5a358e5ee1f71e5e24f5fd3fbc62851377fb3c1aff",
+      "CPL_sha256": "ce977146a269756cf006836f400cb16de1401629d98f204241d3868af836544d"
+    },
+    "A-PUI": {
+      "placements_before": 20,
+      "placements_after": 20,
+      "mpns_added": [],
+      "mpns_removed": [],
+      "new_raw_CPL_refs": [],
+      "BOM_sha256": "859ada44f8ac21afc996d50cccb78c4ddb968576913a9b1a3d8ae03207418ec7",
+      "CPL_sha256": "e5f41f4c6cd75eac2054ad0c3cfa8b2c3646191f94911d8b20905c2cb2fd3205"
+    },
+    "A-CMC": {
+      "placements_before": 20,
+      "placements_after": 20,
+      "mpns_added": [],
+      "mpns_removed": [],
+      "new_raw_CPL_refs": [],
+      "BOM_sha256": "8384f9f62707e35c66b52f3499daf5fe5f8e2b5e9e47bad007873d76c9115fa7",
+      "CPL_sha256": "e5f41f4c6cd75eac2054ad0c3cfa8b2c3646191f94911d8b20905c2cb2fd3205"
+    },
+    "A-EM272": {
+      "placements_before": 17,
+      "placements_after": 17,
+      "mpns_added": [],
+      "mpns_removed": [],
+      "new_raw_CPL_refs": [],
+      "BOM_sha256": "fab858c0673dee73a802bbe14786ad9cf5f12ce2fbc0588b423cd353fb1a5eef",
+      "CPL_sha256": "8f9219aba4b954f3612c38daaa7c9dd111152b3f48cd4eddb173462863c85823"
+    }
+  }
+}

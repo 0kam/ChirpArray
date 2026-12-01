@@ -1,0 +1,9 @@
+{
+  "test": "All-board copper check detects a deliberate PDM CLK cut in memory",
+  "result": "PASS",
+  "removed_track_count": 3,
+  "detected": "('Disconnected physical pads', '/PDM_CLK', ['UD1.3'])",
+  "saved_pcb_unchanged": true,
+  "pcb_sha256": "6048ac9e2cd179743e8f5d691255af4d1d0cf502518bf16255f9b66ead60435b",
+  "hardware_test": false
+}

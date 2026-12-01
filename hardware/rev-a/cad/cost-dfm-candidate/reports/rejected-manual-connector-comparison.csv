@@ -1,0 +1,6 @@
+﻿board,Comment,Designator,Footprint,Manufacturer Part Number,LCSC Part #,board_quantity,purchase_quantity
+carrier,B2B-PH-K-S(LF)(SN),J2,JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,B2B-PH-K-S(LF)(SN),C131337,5,5
+carrier,B4B-PH-K-S(LF)(SN),J4,JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,B4B-PH-K-S(LF)(SN),C131334,5,5
+PWR12,B2B-PH-K-S(LF)(SN),J102,JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,B2B-PH-K-S(LF)(SN),C131337,5,5
+PWR12,B2P-VH(LF)(SN),J101,JST_VH_B2P-VH_1x02_P3.96mm_Vertical,B2P-VH(LF)(SN),C160315,5,5
+PWR12,B4B-PH-K-S(LF)(SN),J103,JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,B4B-PH-K-S(LF)(SN),C131334,5,5

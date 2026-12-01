@@ -1,0 +1,67 @@
+{
+  "revision": "A14-analog-unity-candidate",
+  "order_ready": false,
+  "hardware_tested": false,
+  "boards": {
+    "A-PUI": {
+      "kicad_sch": {
+        "a13_sha256": "9fe1077291954ddcb22f6fe903ea608ac2a30a97ec1b2a16e3e6c32d8b86ae35",
+        "candidate_sha256": "d5e0cefc9d5f57a7914c0e58f2173fcb82b57406d31310435c87d98e16f260cb"
+      },
+      "copper_and_placement_unchanged": true,
+      "kicad_pcb": {
+        "a13_sha256": "5366a895884ea03e1edd2bb5c772a41552e4d19c5fa7d1c16c4d775d1f0250f1",
+        "candidate_sha256": "469db3c066f60ba9104d55c1b1e2051d86166d93a49cdbb0ce071530de5bc621"
+      },
+      "validation": {
+        "erc_violations": 0,
+        "drc_violations": 0,
+        "unconnected": 0,
+        "parity": 0,
+        "feedback_connectivity_checked": true,
+        "nominal_opamp_gain": 1.0,
+        "a13_preserved": true
+      }
+    },
+    "A-CMC": {
+      "kicad_sch": {
+        "a13_sha256": "dda32c088c03247937953c921e674681c2a071241b9c998a8ac47c10930bebcd",
+        "candidate_sha256": "9517bb230ae1242cbeadd10922136874a410aa96287ca22b9e37a16bf7869b10"
+      },
+      "copper_and_placement_unchanged": true,
+      "kicad_pcb": {
+        "a13_sha256": "faa89f72f0ad4bd85ee4d7248954103d24c94e243bf353a4b82dc29037867afe",
+        "candidate_sha256": "38e17966e2819d09334beb8a49c5fbaf93283589a4249ec047af1d13b62df01e"
+      },
+      "validation": {
+        "erc_violations": 0,
+        "drc_violations": 0,
+        "unconnected": 0,
+        "parity": 0,
+        "feedback_connectivity_checked": true,
+        "nominal_opamp_gain": 1.0,
+        "a13_preserved": true
+      }
+    },
+    "A-EM272": {
+      "kicad_sch": {
+        "a13_sha256": "74b2b4c745393a3a854841ec7cf172a88a8a4b4f622bd69d1e4b39e71e911764",
+        "candidate_sha256": "b9fb83352e4512a24b56be293eac254fe07f1b130f800f2e425c75f7911c6bb4"
+      },
+      "copper_and_placement_unchanged": true,
+      "kicad_pcb": {
+        "a13_sha256": "6afe62067a4d6891c5562c255b1beecdf346ac9687ab9f69e7333c01b5ee7389",
+        "candidate_sha256": "3b0e4031f0b2b519c2a942fb1cd85c54da31d405fba292dc5fdbcdb6e93c766c"
+      },
+      "validation": {
+        "erc_violations": 0,
+        "drc_violations": 0,
+        "unconnected": 0,
+        "parity": 0,
+        "feedback_connectivity_checked": true,
+        "nominal_opamp_gain": 1.0,
+        "a13_preserved": true
+      }
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "revision": "A18-LOW-LOSS-STUDY",
+  "status": "SEQUENCE_MODEL_NOT_HARDWARE_QUALIFICATION",
+  "source_netlist_sha256": "0368ff290fa4a4d2a4cc1fbf198dc642906cce47e83e6cf4c8f820ffc34d08de",
+  "existing_discharge_path": [
+    "CA/CB",
+    "RA",
+    "R3",
+    "R7=0",
+    "R6",
+    "R5",
+    "GND"
+  ],
+  "extra_AOUT_bleed": "Not adopted: the existing feedback network provides a path.",
+  "U9_QOD_budget": {
+    "R25_ohm": 1000,
+    "R25_min_allocation_ohm": 980,
+    "VOUT_max_assumed_V": 5.5,
+    "branch_current_upper_A": 0.005612244897959183,
+    "R25_power_upper_W": 0.03086734693877551,
+    "four_daughter_total_capacitance_allocation_F": 0.0005560760599999998,
+    "total_stored_energy_allocation_J": 0.008410650407499998,
+    "internal_RPD_sensitivity_ohm": [
+      24,
+      30,
+      60
+    ],
+    "internal_RPD_energy_share_J": {
+      "24": 0.00020105140416334656,
+      "30": 0.0002498212992326732,
+      "60": 0.00048522983120192294
+    },
+    "purpose": "External resistor required by the TPS22918 application guidance for total CL above 200uF; no recording signal attenuation.",
+    "scope": [
+      "Current bound assumes 0<=VOUT<=5.5V and a passive QOD path to GND.",
+      "Capacitance and energy are allocations including all daughter caps, not an equivalent single capacitor or a turn-off time.",
+      "30ohm RPD maximum is specified at VIN=5.0V; 60ohm is a separate sensitivity case, not a guarantee over 4.5-5.5V.",
+      "Limiting U9 QOD current does not by itself bound all LDO reverse currents or prove the complete shutdown sequence."
+    ]
+  },
+  "U24_deletion_comparison": {
+    "decision": "RETAIN_U24_FOR_NORMAL_START_STOP",
+    "initial_source_V": 1.65,
+    "initial_isolated_node_V": 0.9,
+    "final_source_V": 0,
+    "coupling_F": 2e-06,
+    "grounded_F": 1e-09,
+    "capacitive_transfer_ratio": 0.9995002498750625,
+    "isolated_node_final_V": -0.7491754122938529,
+    "TMUX1574_absolute_minimum_V": -0.5,
+    "shunted_step_current_A": 0.0015236863976359773,
+    "shunted_node_excursion_magnitude_V": 0.00746606334841629,
+    "scope": [
+      "Unshunted example starts at nominal recording DC levels and isolates U11 before the source falls.",
+      "Leakage is neglected; no minimum restoring leakage or external bleed is guaranteed.",
+      "Parasitic capacitance is omitted. The negative-limit crossing remains for grounded capacitance below 0.357uF at these initial voltages.",
+      "The series 1.1kohm changes settling time, not this final charge-conservation result.",
+      "Real internal clamping may change the waveform; it is not a specified normal-operation remedy.",
+      "Shunted estimate assumes U24 is already ON with stable power; it is not a full shutdown or rail-ramp qualification.",
+      "This rejects simple deletion, not every possible alternative topology."
+    ]
+  },
+  "capacitance_allocations_F": {
+    "CA_CB": 2.53e-06,
+    "C7": 6.485999999999999e-05,
+    "C2_C8": 1.3915e-06,
+    "C6": 1.265e-06
+  },
+  "resistance_allocation": "nominal +2%; U24 Ron 4.9 ohm",
+  "node_order": [
+    "CA_CB_source",
+    "VREF",
+    "3V3_AMP",
+    "AMP_IN"
+  ],
+  "initial_V": [
+    3.6,
+    3.6,
+    3.6,
+    5.5
+  ],
+  "voltage_after_source_stops_driving_s": {
+    "0.001": [
+      3.599913389122561,
+      3.594855787841798,
+      3.5998270717454566,
+      5.485310839310068
+    ],
+    "0.25": [
+      2.6561594121658327,
+      2.5510637816842547,
+      2.602107959391352,
+      3.264201656543417
+    ],
+    "1": [
+      0.9369374996783988,
+      0.8995783700836459,
+      0.9177018784075022,
+      1.0968435437373845
+    ],
+    "3": [
+      0.05795148731673083,
+      0.05564061830220042,
+      0.05676164909539849,
+      0.06781666424575516
+    ],
+    "5": [
+      0.0035843739013536294,
+      0.0034414436855878553,
+      0.003510780879579286,
+      0.004194547758155967
+    ]
+  },
+  "maximum_dt_halving_difference_V": 4.8420680399008376e-05,
+  "provisional_firmware_allocations": {
+    "isolation_switch_wait_ms": 1,
+    "analog_bias_warmup_ms": 3000,
+    "discard_after_U11_connect_ms": 2000,
+    "analog_power_off_to_main_off_ms": 5000
+  },
+  "switch_datasheet_conditions": {
+    "U11_OFF_max_ns": 95,
+    "U11_ON_max_us": 35,
+    "U11_test_load": "RL=200 ohm, CL=15 pF",
+    "U24_transition_max_ns_at_85C": 18,
+    "U24_test_load": "VS=3V, RL=200 ohm, CL=15 pF",
+    "warning": "Board capacitance, rail ramps, GPIO/latch timing and inter-switch ordering are not these test conditions."
+  },
+  "limitations": [
+    "RC decay assumes U24 remains ON and 5V_SYS/IO rails remain stable.",
+    "LDO disable, amplifier recovery, microphone bias collapse and back-feed are excluded; this is not a guaranteed 5s end-to-end turn-off specification.",
+    "ADC 50k typical AC input is not used in the shutdown RC network.",
+    "Unexpected battery loss is outside this ordinary firmware sequence.",
+    "No actual firmware build, flash, measurement or timing test was performed."
+  ],
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/tmux1574.pdf",
+    "https://www.ti.com/lit/ds/symlink/tmux1111.pdf",
+    "https://www.ti.com/lit/ds/symlink/tps22918.pdf",
+    "https://www.ti.com/lit/ds/symlink/tps7a20.pdf"
+  ]
+}

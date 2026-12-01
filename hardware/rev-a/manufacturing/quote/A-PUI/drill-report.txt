@@ -1,0 +1,24 @@
+Drill report for A-PUI.kicad_pcb
+Created on 2026-09-21T11:34:12
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'A-PUI-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.250mm  0.0098"  (23 holes))
+    T2  1.000mm  0.0394"  (2 holes))
+
+    Total plated holes count 25
+
+
+Drill file 'A-PUI-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  2.200mm  0.0866"  (2 holes))
+
+    Total unplated holes count 2

@@ -1,0 +1,67 @@
+{
+  "status": "STATIC_SOURCE_AUDIT_NOT_FIRMWARE_EXECUTION",
+  "sources": {
+    "Arduino_Audio_cpp": {
+      "path": "/Users/okamoto/Library/Arduino15/packages/SPRESENSE/hardware/spresense/3.4.7/libraries/Audio/Audio.cpp",
+      "sha256": "082d76cbd029f2d267447811df0b4a5a36d8af592b829b9f4300dd5dde06dbba"
+    },
+    "Arduino_Audio_h": {
+      "path": "/Users/okamoto/Library/Arduino15/packages/SPRESENSE/hardware/spresense/3.4.7/libraries/Audio/Audio.h",
+      "sha256": "347f46c2dbad1b36e34404af97ba39a82d0e36d72d549fbf508fe1e5579ea072"
+    },
+    "NuttX_ACA": {
+      "path": "/tmp/chirparray-final-review/nuttx-a98b7ce090a0db5aa36c0feced496592735c5c57/boards/arm/cxd56xx/drivers/audio/cxd56_audio_aca.c",
+      "sha256": "7dce322898043f1277f0ae7deb5c453344cc5f3aa50a274d4a21d3cd1918a5bd"
+    }
+  },
+  "API_units": {
+    "analog_gain": "0.1 dB; allowed 0..210 in 5-unit steps according to Audio.h",
+    "digital_gain": "0.01 dB; nonpositive; do not reuse analog scaling"
+  },
+  "Arduino_helper": "init_mic_gain copies one value to channels 0..3; channels 4..7 are zero.",
+  "analog_hardware_path": "get_input_param maps mic IDs 1..4; mic_gain=min(150,(gain/30)*30), pga_gain=min(60,gain-mic_gain); AS_ACA_INIT_AMIC is passed to fw_as_acacontrol.",
+  "evaluation_settings": [
+    {
+      "dB": 0,
+      "API_argument": 0,
+      "MICGAIN_dB": 0,
+      "PGAGAIN_dB": 0
+    },
+    {
+      "dB": 6,
+      "API_argument": 60,
+      "MICGAIN_dB": 6,
+      "PGAGAIN_dB": 0
+    },
+    {
+      "dB": 9,
+      "API_argument": 90,
+      "MICGAIN_dB": 9,
+      "PGAGAIN_dB": 0
+    },
+    {
+      "dB": 12,
+      "API_argument": 120,
+      "MICGAIN_dB": 12,
+      "PGAGAIN_dB": 0
+    },
+    {
+      "dB": 15,
+      "API_argument": 150,
+      "MICGAIN_dB": 15,
+      "PGAGAIN_dB": 0
+    },
+    {
+      "dB": 21,
+      "API_argument": 210,
+      "MICGAIN_dB": 15,
+      "PGAGAIN_dB": 6
+    }
+  ],
+  "constraints": [
+    "Simple Arduino helper cannot set independent gain per analog channel. Mixed mic sensitivities require a shared conservative gain or explicit SDK per-channel command.",
+    "Source-level existence of analog gain does not specify PGA noise or demonstrate hardware register state.",
+    "Start calibration at 0 dB, then compare 6/9/12/15 dB without changing external buffer gain. No +21 dB SNR guarantee."
+  ],
+  "reference": "https://github.com/SPRESENSE/nuttx/blob/a98b7ce090a0db5aa36c0feced496592735c5c57/boards/arm/cxd56xx/drivers/audio/cxd56_audio_aca.c#L541"
+}

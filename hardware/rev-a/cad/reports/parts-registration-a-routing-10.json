@@ -1,0 +1,83 @@
+{
+  "checked_date": "2026-09-20",
+  "scope": "Exact MPN, manufacturer and package registration. No JLC stock allocation or assembly approval.",
+  "parts": {
+    "CL32B226KAJNNNE": {
+      "supplier_code": "C309062",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "package": "1210",
+      "url": "https://www.lcsc.com/product-detail/C309062.html"
+    },
+    "CRCW2512330RFKEGHP": {
+      "supplier_code": "C1710497",
+      "manufacturer": "Vishay",
+      "package": "2512",
+      "url": "https://www.lcsc.com/product-detail/C1710497.html"
+    },
+    "STPS3L40UF": {
+      "supplier_code": "C167446",
+      "manufacturer": "STMicroelectronics",
+      "package": "SMB Flat / DO-221AA",
+      "url": "https://www.lcsc.com/product-detail/C167446.html"
+    },
+    "TPS3808EG01DBVR": {
+      "supplier_code": "C33144197",
+      "manufacturer": "Texas Instruments",
+      "package": "SOT-23-6",
+      "url": "https://www.lcsc.com/product-detail/C33144197.html"
+    },
+    "SN74AUP1G74DCUR": {
+      "supplier_code": "C140267",
+      "manufacturer": "Texas Instruments",
+      "package": "VSSOP-8, 0.5 mm",
+      "url": "https://www.lcsc.com/product-detail/C140267.html"
+    },
+    "SN74AUP1G97DBVR": {
+      "supplier_code": "C2682138",
+      "manufacturer": "Texas Instruments",
+      "package": "SOT-23-6",
+      "url": "https://www.lcsc.com/product-detail/C2682138.html"
+    },
+    "SN74AUP1G17DBVR": {
+      "supplier_code": "C183012",
+      "manufacturer": "Texas Instruments",
+      "package": "SOT-23-5",
+      "url": "https://www.lcsc.com/product-detail/C183012.html"
+    },
+    "SN74AUP1G14DBVR": {
+      "supplier_code": "C2682131",
+      "manufacturer": "Texas Instruments",
+      "package": "SOT-23-5",
+      "url": "https://www.lcsc.com/product-detail/C2682131.html"
+    },
+    "IM73D122V01XTMA1": {
+      "supplier_code": "C5563886",
+      "manufacturer": "Infineon Technologies",
+      "package": "SMD 4 x 3 x 1.2 mm",
+      "url": "https://jlcpcb.com/partdetail/C5563886",
+      "assembly_listing": "SMT Assembly; Economic and Standard; High difficulty; MSL 1",
+      "stock_display": 1473,
+      "available_order_quantity_display": 1148,
+      "unit_price_USD_at_30": 3.1494,
+      "quantity_40_part_cost_USD_excluding_attrition_and_assembly": 125.976,
+      "stock_reserved": false,
+      "board_specific_assembly_approval": false
+    }
+  },
+  "rejected_candidates": [
+    {
+      "supplier_code": "C167445",
+      "actual_MPN": "STPS3L40S",
+      "reason": "SMC package; not STPS3L40UF SMB Flat"
+    },
+    {
+      "actual_MPN": "STPS3L40UF-MS",
+      "reason": "MSKSEMI, not STMicroelectronics"
+    },
+    {
+      "actual_MPN": "SN74AUP1G74DCUR-JSM",
+      "reason": "JSMSEMI, not Texas Instruments"
+    }
+  ],
+  "order_placed": false
+}

@@ -1,0 +1,50 @@
+{
+  "revision": "A19-LDO-ENABLE-STUDY",
+  "status": "STEADY_STATE_LOGIC_CHECK",
+  "netlist_sha256": "4d78dfe051825c94e41ebaa62f5b61dccf6c3faf7a270b0e85899d76deddf5c0",
+  "shared_IO_rail_required_V": [
+    1.65,
+    1.95
+  ],
+  "GPIO_to_U25": {
+    "high_margin_V": 0.1775,
+    "low_margin_V": 0.17749999999999988,
+    "max_input_load_A": 2.039795918367347e-05
+  },
+  "U25_to_EN": {
+    "allocated_total_load_A": 8e-06,
+    "output_test_current_A": 2e-05,
+    "enable_high_min_V": 1.5418399999999999,
+    "enable_low_max_V": 0.10816,
+    "high_margin_V": 0.4418399999999998,
+    "low_margin_V": 0.19183999999999998
+  },
+  "rejected_direct_GPIO": {
+    "low_V_at_CXD5602_limit": 0.39619343561856674,
+    "LDO_low_max_V": 0.3,
+    "reason": "GPIO VOL=0.4V at its specified drive condition does not meet EN LOW<=0.3V."
+  },
+  "firmware_requirements": [
+    "Configure D8 as push-pull GPIO LOW before asserting AN_PWR; do not use SPI2 or UART0 RTS.",
+    "Keep U11 isolated/U24 shunted and stable IO/5V_SYS supplies during ordinary stop.",
+    "Drive D8 LOW while 5V_AN is still supplied; discharge outputs before AN_PWR LOW.",
+    "Do not float D8 to stop the LDO; its unknown input leakage is not used to prove LOW.",
+    "Verify GPIO transitions at U25 A meet the 200ns/V input transition limit.",
+    "Sleep only after the complete discharge sequence; final delay remains pending."
+  ],
+  "scope": [
+    "GPIO/logic share the same IO rail, so input thresholds track that rail.",
+    "CXD5602 technical manual gives VOH>=VDD18-0.4 and VOL<=0.4 at 2/4mA.",
+    "AUP126 limits apply from -40 to +85C; CXD5602 qualification is -25 to +85C.",
+    "TPS7A20 EN leakage max250nA is specified with EN/VIN=6V; TPS7A02 max10nA has its own test condition.",
+    "The 8uA budget is an explicit allocation. It does not establish all-voltage smart-pulldown transient loading.",
+    "Normal startup holds AN_PWR off until GPIO LOW and supplies have settled. No arbitrary rail-ramp/fault guarantee.",
+    "Buffer and input resistor do not complete the amplifier/bias/LDO discharge proof."
+  ],
+  "sources": [
+    "https://www.sony-semicon.com/files/62/pdf/p-28_CXD5602GG_technical_manual.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74aup1g126.pdf",
+    "https://www.ti.com/lit/ds/symlink/tps7a20.pdf",
+    "https://www.ti.com/lit/ds/symlink/tps7a02.pdf"
+  ]
+}

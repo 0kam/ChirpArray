@@ -1,0 +1,31 @@
+{
+  "revision": "A17-POWER-GUARD",
+  "status": "REJECTED_RECORDING_PERFORMANCE",
+  "manufacturing_ready": false,
+  "hardware_tested": false,
+  "upload_performed": false,
+  "order_placed": false,
+  "changed_board_native_checks": {
+    "carrier": "PASS",
+    "PWR12": "PASS",
+    "PDM-MP34": "PASS"
+  },
+  "visual_review": [
+    "carrier guard schematic p11",
+    "PWR12 schematic",
+    "MP34 schematic",
+    "carrier/PWR12/MP34 top copper and fab PDFs"
+  ],
+  "critical_finding": "Analog DC loading and high-PGA headroom unresolved; no automatic gain compensation approved.",
+  "sha256": {
+    "manufacturing/power-guard-candidate/carrier-top.pdf": "d09903f37259c6c8403b539f2d51ca29c002dbd4e17d5556002f70590dc15b3e",
+    "manufacturing/power-guard-candidate/PWR12-schematic.pdf": "a6dcb7ea85d8bdbeb34864b18f90d19759351278709370b2d59b967225c1162a",
+    "manufacturing/power-guard-candidate/PWR12-top.pdf": "d3868ffba988787e3ab4969106da718ccbdb4bfa4ea2e7c4c55019367b9477af",
+    "manufacturing/power-guard-candidate/carrier-schematic.pdf": "8564005a4140c9c49f1396e053fc2042e7681f0a89995e33857509b7a9bf19ad",
+    "manufacturing/power-guard-candidate/README.md": "24ef72ac5dc40d1a57f33183dc44eca7a7c6b7e0cdd4d9689b05767b27e272b8",
+    "cad/power-guard-candidate/reports/power-guard-checks.json": "5afd2ccb030209c6dbcde41aa7e00170b732470b097836d09b57e5a673a174c9",
+    "cad/power-guard-candidate/reports/power-guard-budget.json": "085aeec4e742ee1a67b8c78ba8b013c84df75fccb8af1d28830f04fc9fbc8814",
+    "cad/pdm-comparison-candidate/reports/mp34-checks.json": "a47a74827b3f90e68eac6f9cc45fd386d63c19fe1b6c0c10a2c7c65fe13c566f"
+  },
+  "decision": "User rejects approximately 9.1 dB additional analog attenuation; prioritize recording performance. Preserve CAD as study history, not an order candidate."
+}

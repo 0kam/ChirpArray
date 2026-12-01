@@ -1,0 +1,270 @@
+(session carrier
+  (base_design carrier)
+  (placement
+    (resolution um 10)
+    (component "Capacitor_SMD:C_0603_1608Metric"
+      (place C16 570000 -330000 front 0)
+      (place C26 605000 -620000 front 0)
+      (place C30 970000 -430000 front 0)
+      (place C145 310000 -360000 front 0)
+      (place C19 473000 -300000 front 0)
+      (place C23 510000 -280000 front 0)
+      (place C24 700000 -280000 front 0)
+      (place C27 605000 -558000 front 0)
+      (place C150 420000 -325000 front 0)
+      (place C10 368000 -457000 front 0)
+      (place C29 910000 -430000 front 0)
+      (place C149 380000 -370000 front 0)
+      (place C28 645000 -645000 front 0)
+      (place C21 540000 -355000 front 0)
+      (place C8 565000 -605000 front 0)
+      (place C9 600000 -770000 front 0)
+      (place C17 650000 -330000 front 0)
+      (place C148 435000 -267000 front 0)
+      (place C147 383000 -427500 front 0)
+      (place C13 363000 -535000 front 0)
+      (place C15 408000 -609000 front 0)
+      (place C11 460000 -463000 front 0)
+      (place C18 600000 -390000 front 0)
+      (place C22 640000 -415000 front 0)
+      (place C141 100000 -250000 front 0)
+      (place C25 530000 -520000 front 0)
+      (place CA2 740000 -520000 front 90)
+      (place C6 495000 -564000 front 90)
+      (place C14 406000 -553000 front 90)
+      (place CA1 740000 -420000 front 90)
+      (place C7 565000 -564000 front 90)
+      (place CA4 740000 -720000 front 90)
+      (place C5 598000 -680000 front 90)
+      (place CA3 740000 -620000 front 90)
+      (place C146 300000 -432500 front 180)
+      (place C142 73000 -150000 front 180)
+      (place C151 420000 -380000 front 180)
+      (place C12 314000 -595000 front 270)
+    )
+    (component "Resistor_SMD:R_0603_1608Metric"
+      (place R143 450000 -420000 front 0)
+      (place R146 270000 -266000 front 0)
+      (place R145 260000 -250000 front 0)
+      (place RB1 690000 -420000 front 0)
+      (place R144 170000 -266000 front 0)
+      (place R148 410000 -290000 front 0)
+      (place RD3 555000 -230000 front 0)
+      (place R19 530000 -540000 front 0)
+      (place R6 645000 -720000 front 0)
+      (place R7 645000 -740000 front 0)
+      (place R23 700000 -30000 front 0)
+      (place R16 490000 -370000 front 0)
+      (place RB4 690000 -720000 front 0)
+      (place RD4 555000 -250000 front 0)
+      (place R147 220000 -266000 front 0)
+      (place RB3 690000 -620000 front 0)
+      (place R20 645000 -530000 front 0)
+      (place R17 690000 -390000 front 0)
+      (place RB2 690000 -520000 front 0)
+      (place R8 645000 -760000 front 0)
+      (place R142 220000 -250000 front 0)
+      (place R18 610000 -280000 front 0)
+      (place R21 440000 -30000 front 0)
+      (place RD8 775000 -250000 front 0)
+      (place R22 570000 -30000 front 0)
+      (place RD7 775000 -230000 front 0)
+      (place R15 650000 -390000 front 0)
+      (place R24 830000 -30000 front 0)
+      (place R141 180000 -250000 front 0)
+      (place R9 460000 -570000 front 0)
+      (place R140 140000 -250000 front 0)
+      (place RD5 685000 -230000 front 180)
+      (place RD6 685000 -250000 front 180)
+      (place RD1 465000 -230000 front 180)
+      (place RD2 465000 -250000 front 180)
+      (place R3 550000 -720000 front 270)
+      (place R4 505000 -720000 front 270)
+      (place R5 495000 -605000 front 270)
+      (place RA3 770000 -620000 front 90)
+      (place RA2 770000 -520000 front 90)
+      (place RA1 770000 -420000 front 90)
+      (place RA4 770000 -720000 front 90)
+    )
+    (component "Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm"
+      (place Y1 310000 -284000 front 0)
+    )
+    (component "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
+      (place U20 600000 -580000 front 0)
+      (place U17 360000 -290000 front 0)
+      (place U16 340000 -430000 front 0)
+    )
+    (component "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
+      (place U23 940000 -470000 front 0)
+      (place U11 620000 -470000 front 0)
+      (place U6 420000 -500000 front 0)
+      (place U5 330000 -500000 front 0)
+    )
+    (component "Inductor_SMD:L_0603_1608Metric"
+      (place L14 73000 -186100 front 180)
+    )
+    (component "Capacitor_SMD:C_1206_3216Metric"
+      (place C140 35000 -195000 front 180)
+      (place C3 493000 -682500 front 180)
+    )
+    (component "Package_TO_SOT_SMD:SOT-23"
+      (place DA2 690000 -550000 front 0)
+      (place DA3 690000 -650000 front 0)
+      (place DA1 690000 -450000 front 0)
+      (place DA4 690000 -750000 front 0)
+      (place U18 380000 -345000 front 0)
+      (place Q2 550000 -420000 front 0)
+      (place Q1 500000 -420000 front 0)
+    )
+    (component "Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical"
+      (place JD2 530000 -90000 front 0)
+      (place JD3 660000 -90000 front 0)
+      (place JD6 530000 -180000 front 0)
+      (place JD7 660000 -180000 front 0)
+      (place JD8 790000 -180000 front 0)
+      (place JD1 400000 -90000 front 0)
+      (place JD5 400000 -180000 front 0)
+      (place JD4 790000 -90000 front 0)
+    )
+    (component "ChirpArray:TI_DCT0008A"
+      (place U12 510000 -250000 front 180)
+      (place U13 730000 -250000 front 180)
+    )
+    (component "Capacitor_SMD:C_1210_3225Metric"
+      (place C4 570000 -645000 front 0)
+    )
+    (component "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+      (place U2 420000 -350000 front 0)
+    )
+    (component "Inductor_SMD:L_0402_1005Metric"
+      (place L15 76000 -168000 front 0)
+    )
+    (component "Connector_Hirose_DF40:Hirose_DF40HC(3.0)-100DS-0.4V_2x50_P0.4mm"
+      (place J1 119000 -591000 front 90)
+    )
+    (component "Package_SON:Texas_VSON-HR-8_1.5x2mm_P0.5mm"
+      (place U3 530000 -690000 front 0)
+    )
+    (component "ChirpArray:E73_2G4M04S1B_Study"
+      (place U14 190000 -85500 front 0)
+    )
+    (component 
+      (place H3 875000 -780000 front 0)
+      (place H4 30000 -770000 front 0)
+      (place H2 870000 -65000 front 0)
+      (place H1 30000 -65000 front 0)
+      (place H7 90000 -780000 front 0)
+      (place H5 90000 -320000 front 0)
+      (place H6 256000 -320000 front 0)
+      (place H8 256000 -780000 front 0)
+    )
+    (component "Package_SO:TSSOP-8_3x3mm_P0.65mm"
+      (place U15 310000 -325000 front 0)
+    )
+    (component "ChirpArray:TI_DCK0006A"
+      (place U19 605000 -530000 front 0)
+    )
+    (component "Package_TO_SOT_SMD:SOT-23-5"
+      (place U8 600000 -740000 front 0)
+      (place U22 645000 -615000 front 0)
+      (place U10 500000 -330000 front 0)
+      (place U21 645000 -570000 front 0)
+    )
+    (component "Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5"
+      (place J3 360000 -710000 front 0)
+    )
+    (component "Capacitor_SMD:C_0805_2012Metric"
+      (place C20 540000 -300000 front 0)
+    )
+    (component "Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical"
+      (place J4 320000 -235000 front 0)
+    )
+    (component "Package_TO_SOT_SMD:SOT-23-6"
+      (place U9 610000 -360000 front 0)
+      (place U4 530000 -580000 front 0)
+    )
+    (component "Resistor_SMD:R_0805_2012Metric"
+      (place R151 550000 -455000 front 0)
+      (place R150 500000 -455000 front 0)
+    )
+    (component "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"
+      (place JA4 830000 -720000 front 90)
+      (place JA2 830000 -520000 front 90)
+      (place JA1 830000 -420000 front 90)
+      (place JA3 830000 -620000 front 90)
+    )
+    (component "ChirpArray:Harwin_M50-3600542"
+      (place J5 940000 -150000 front 0)
+    )
+    (component "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
+      (place J2 30000 -240000 front 0)
+    )
+    (component "ChirpArray:L_Murata_DFE201612E"
+      (place L3 560000 -690000 front 0)
+    )
+    (component "Button_Switch_SMD:SW_SPDT_CK_JS102011SAQN"
+      (place SW1 800000 -320000 front 0)
+    )
+    (component "Package_DFN_QFN:Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
+      (place U7 360000 -580000 front 180)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "KiCad's Pcbnew")
+      (host_version "10.0.5")
+    )
+    (library_out 
+      (padstack "Via[0-3]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle In1.Cu 6000 0 0)
+        )
+        (shape
+          (circle In2.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-3]_650:250_um"
+        (shape
+          (circle F.Cu 6500 0 0)
+        )
+        (shape
+          (circle In1.Cu 6500 0 0)
+        )
+        (shape
+          (circle In2.Cu 6500 0 0)
+        )
+        (shape
+          (circle B.Cu 6500 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-3]_500:250_um"
+        (shape
+          (circle F.Cu 5000 0 0)
+        )
+        (shape
+          (circle In1.Cu 5000 0 0)
+        )
+        (shape
+          (circle In2.Cu 5000 0 0)
+        )
+        (shape
+          (circle B.Cu 5000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+    )
+  )
+)

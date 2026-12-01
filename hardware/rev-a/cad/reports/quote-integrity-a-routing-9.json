@@ -1,0 +1,13 @@
+{
+  "revision": "A-routing-9",
+  "status": "QUOTE_ONLY_NOT_RELEASED",
+  "boards": 6,
+  "ERC_sheets": 14,
+  "schematic_components": 238,
+  "electrical_pads": 886,
+  "PCB_and_source_hashes_match": true,
+  "ZIP_integrity": true,
+  "BOM_CPL_ref_sets_match": true,
+  "recovery_latch_bypass_detected": true,
+  "order_placed": false
+}

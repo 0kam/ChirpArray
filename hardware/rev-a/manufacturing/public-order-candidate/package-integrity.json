@@ -1,0 +1,54 @@
+{
+  "checked": "2026-09-24T12:39:22+09:00",
+  "placement_review_complete": false,
+  "boards": {
+    "carrier": {
+      "bom_rows": 44,
+      "placements": 128,
+      "bom_cpl_match": true,
+      "all_ids_present": true,
+      "zip_integrity": true,
+      "hashes_match": true
+    },
+    "PWR12": {
+      "bom_rows": 30,
+      "placements": 52,
+      "bom_cpl_match": true,
+      "all_ids_present": true,
+      "zip_integrity": true,
+      "hashes_match": true
+    },
+    "PDM-mic": {
+      "bom_rows": 4,
+      "placements": 4,
+      "bom_cpl_match": true,
+      "all_ids_present": true,
+      "zip_integrity": true,
+      "hashes_match": true
+    },
+    "A-PUI": {
+      "bom_rows": 12,
+      "placements": 20,
+      "bom_cpl_match": true,
+      "all_ids_present": true,
+      "zip_integrity": true,
+      "hashes_match": true
+    },
+    "A-CMC": {
+      "bom_rows": 12,
+      "placements": 20,
+      "bom_cpl_match": true,
+      "all_ids_present": true,
+      "zip_integrity": true,
+      "hashes_match": true
+    },
+    "A-EM272": {
+      "bom_rows": 11,
+      "placements": 17,
+      "bom_cpl_match": true,
+      "all_ids_present": true,
+      "zip_integrity": true,
+      "hashes_match": true
+    }
+  }
+}

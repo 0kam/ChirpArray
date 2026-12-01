@@ -1,0 +1,1881 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/okamoto/NIES/Ecoacoustics/ChirpArray/hardware/rev-a/cad/claude-response-candidate/PWR12.kicad_sch</source>
+    <date>2026-09-25T15:29:11</date>
+    <tool>Eeschema 10.0.5</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>PWR12 - recording schematic review</title>
+        <company>ChirpArray</company>
+        <rev>A19-LDO-ENABLE-STUDY</rev>
+        <date>2026-09-09</date>
+        <source>PWR12.kicad_sch</source>
+        <comment number="1" value="Schematic review only; PCB, PCBA and hardware validation pending"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C101">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL31B106KBHNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL31B106KBHNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL31B106KBHNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL31B106KBHNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40ef9704-9c84-5967-8d60-c54f4b42a7a2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C102">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL31B106KBHNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL31B106KBHNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL31B106KBHNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL31B106KBHNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>06a8b3d1-e39c-5ef0-a7d2-93aaa22df094</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C103">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663</datasheet>
+      <fields>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ae538390-8b25-56ae-890a-c6133afec8e7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C104">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663</datasheet>
+      <fields>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>afe56711-5af5-5e28-bc3a-f812352a1ff0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C105">
+      <value>33nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL10B333KB8NNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL10B333KB8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL10B333KB8NNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10B333KB8NNNC"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f0aed550-bffe-5b4e-9cf8-3d10a26d8b39</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C106">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL32B226KAJNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL32B226KAJNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>803b293a-2fd7-5b63-b528-d7111d9751b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C107">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL32B226KAJNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL32B226KAJNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>88210749-5366-5a9d-8b8a-085b3e8da1fd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C108">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663</datasheet>
+      <fields>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>47ea899f-294b-54b0-a118-558d7410e71f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C109">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663</datasheet>
+      <fields>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>10fa4245-dba0-5f83-951d-100127c0a815</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C120">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL31B106KBHNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL31B106KBHNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL31B106KBHNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL31B106KBHNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>458d3e81-a323-5156-88c5-3852b94d01cd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C121">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663</datasheet>
+      <fields>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>566a194f-d02b-59a3-bac0-abd6dcdfb2bc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C122">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663</datasheet>
+      <fields>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ddf89f4f-df89-58eb-97af-116064927f6d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C123">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL10B105KP8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10B105KP8NNNC"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ffb7e3cb-1667-5372-96ed-85913e3a8d91</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C124">
+      <value>10nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL10B103KB8NNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL10B103KB8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL10B103KB8NNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10B103KB8NNNC"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cee07295-7f81-5a13-b44a-2c0b9f46a03d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C125">
+      <value>10pF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL10C100JB8NNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL10C100JB8NNNC</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL10C100JB8NNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10C100JB8NNNC"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb6bb156-6a02-5b50-9aed-a5997912f3a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C126">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL32B226KAJNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL32B226KAJNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>930aa8a4-4caf-575e-ba20-14e3777a3eff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C127">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663</datasheet>
+      <fields>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e20a64c-714f-5c4e-863e-6e21224c3f5d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C130">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL32B226KAJNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL32B226KAJNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c99d42a2-92d0-5285-a08c-c8161435a85c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C131">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL32B226KAJNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL32B226KAJNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08bea8ac-894f-5a84-9cf1-9e0198b0f83e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C132">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL32B226KAJNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL32B226KAJNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>777b3bf8-2c23-55f1-b04e-e35734dccd7e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C133">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL32B226KAJNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL32B226KAJNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5f1b6b73-27e6-5067-8d21-4dc907d49190</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C134">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL32B226KAJNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL32B226KAJNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea2bb79c-9f7a-5033-8db7-c7f64613e93e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C135">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL32B226KAJNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL32B226KAJNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>130b6e52-609a-5f54-ac43-1f18bfbc8c91</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C136">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL32B226KAJNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL32B226KAJNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6e8d1511-036d-5c75-a8fc-51a7948f1f56</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C137">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL32B226KAJNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL32B226KAJNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b17f6ecd-4e5f-5de1-8853-b2496abdce83</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C138">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL32B226KAJNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL32B226KAJNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8ee6dc2a-e96b-55ca-ada3-65a70b7c6a8b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C139">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</datasheet>
+      <fields>
+        <field name="MPN">CL32B226KAJNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL32B226KAJNNNE"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6c49c85f-cf48-54f0-8c31-8d3da7fa29c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D101">
+      <value>SMBJ16A</value>
+      <footprint>Diode_SMD:D_SMB</footprint>
+      <datasheet>https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smbj/smbj16a</datasheet>
+      <fields>
+        <field name="MPN">SMBJ16A</field>
+        <field name="Footprint">Diode_SMD:D_SMB</field>
+        <field name="Datasheet">https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smbj/smbj16a</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="D_TVS" description="Zener diode"/>
+      <property name="MPN" value="SMBJ16A"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b183d0a3-ca64-5119-9f8a-9149c15e886c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D102">
+      <value>12V</value>
+      <footprint>Diode_SMD:D_SOD-123F</footprint>
+      <datasheet>https://assets.nexperia.com/documents/data-sheet/BZT52H_SER.pdf</datasheet>
+      <fields>
+        <field name="MPN">BZT52H-C12,115</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123F</field>
+        <field name="Datasheet">https://assets.nexperia.com/documents/data-sheet/BZT52H_SER.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="D_Zener" description="Zener diode"/>
+      <property name="MPN" value="BZT52H-C12,115"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>35278a84-cc16-5661-8c77-cc50e1e3b208</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D103">
+      <value>STPS3L40UF</value>
+      <footprint>ChirpArray:D_ST_SMB_Flat</footprint>
+      <datasheet>https://www.st.com/resource/en/datasheet/stps3l40.pdf</datasheet>
+      <fields>
+        <field name="MPN">STPS3L40UF</field>
+        <field name="Footprint">ChirpArray:D_ST_SMB_Flat</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/stps3l40.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="D_Schottky" description="Schottky diode"/>
+      <property name="MPN" value="STPS3L40UF"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>742462b7-299d-5543-a827-21920abc6e2c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F101">
+      <value>1A / 125V</value>
+      <footprint>Fuse:Fuse_Littelfuse-NANO2-451_453</footprint>
+      <datasheet>https://datasheet.lcsc.com/datasheet/pdf/00c9748756ca418792b5b22a2bd74996.pdf?productCode=C3099</datasheet>
+      <fields>
+        <field name="MPN">0451001.MRL</field>
+        <field name="Footprint">Fuse:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet">https://datasheet.lcsc.com/datasheet/pdf/00c9748756ca418792b5b22a2bd74996.pdf?productCode=C3099</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="F" description="Fuse"/>
+      <property name="MPN" value="0451001.MRL"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="fuse"/>
+      <property name="ki_fp_filters" value="*Fuse*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f40928e9-b38c-5183-b41f-7b1af8915287</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J101">
+      <value>B2P-VH(LF)(SN)</value>
+      <footprint>Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical</footprint>
+      <datasheet>https://www.jst-mfg.com/product/pdf/eng/eVH.pdf</datasheet>
+      <fields>
+        <field name="MPN">B2P-VH(LF)(SN)</field>
+        <field name="Footprint">Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical</field>
+        <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/eVH.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="Conn2" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B2P-VH(LF)(SN)"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e6505259-ec9a-5433-992a-4d5fcd058f61</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J102">
+      <value>B2B-PH-K-S(LF)(SN)</value>
+      <footprint>Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</footprint>
+      <datasheet>https://www.jst-mfg.com/product/pdf/eng/ePH.pdf</datasheet>
+      <fields>
+        <field name="MPN">B2B-PH-K-S(LF)(SN)</field>
+        <field name="Footprint">Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical</field>
+        <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/ePH.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="Conn2" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B2B-PH-K-S(LF)(SN)"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>10b81d17-9983-5230-b28a-7d73ddf66761</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J103">
+      <value>B4B-PH-K-S(LF)(SN)</value>
+      <footprint>Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <datasheet>https://www.jst-mfg.com/product/pdf/eng/ePH.pdf</datasheet>
+      <fields>
+        <field name="MPN">B4B-PH-K-S(LF)(SN)</field>
+        <field name="Footprint">Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/ePH.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="Conn4" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B4B-PH-K-S(LF)(SN)"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>da2150d1-690d-5119-8ac1-3a31a8857846</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L101">
+      <value>10uH</value>
+      <footprint>ChirpArray:L_Cjiang_FXL0530</footprint>
+      <datasheet>https://atta.szlcsc.com/upload/public/pdf/source/20230516/4BF6F9C76E81720F52A39ED5FFFA18B4.pdf</datasheet>
+      <fields>
+        <field name="MPN">FXL0530-100-M</field>
+        <field name="Footprint">ChirpArray:L_Cjiang_FXL0530</field>
+        <field name="Datasheet">https://atta.szlcsc.com/upload/public/pdf/source/20230516/4BF6F9C76E81720F52A39ED5FFFA18B4.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="L" description="Inductor"/>
+      <property name="MPN" value="FXL0530-100-M"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7b46c792-42bc-5730-9461-d3e5b83d2dc8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L102">
+      <value>6.8uH</value>
+      <footprint>ChirpArray:L_TDK_VLS3015CX</footprint>
+      <datasheet>https://product.tdk.com/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_power_vls3015cx-1_en.pdf</datasheet>
+      <fields>
+        <field name="MPN">VLS3015CX-6R8M-1</field>
+        <field name="Footprint">ChirpArray:L_TDK_VLS3015CX</field>
+        <field name="Datasheet">https://product.tdk.com/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_power_vls3015cx-1_en.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="L" description="Inductor"/>
+      <property name="MPN" value="VLS3015CX-6R8M-1"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9c4e4e8a-7bb0-57f0-b9bd-d103388116e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q101">
+      <value>AO3407A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.aosmd.com/res/data_sheets/AO3407A.pdf</datasheet>
+      <fields>
+        <field name="MPN">AO3407A</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.aosmd.com/res/data_sheets/AO3407A.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="Q_PMOS" description="P-MOSFET transistor, gate/source/drain"/>
+      <property name="MPN" value="AO3407A"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="transistor PMOS P-MOS P-MOSFET"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c2cacb1a-6f8c-522b-b4eb-ecce95e5351d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R101">
+      <value>536k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/en/Product/Index/rchip/rt</datasheet>
+      <fields>
+        <field name="MPN">RT0603BRD07536KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/en/Product/Index/rchip/rt</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="RT0603BRD07536KL"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3f085e04-2eee-51a6-9b4e-537ccd91fd35</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R102">
+      <value>102k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/en/Product/Index/rchip/rt</datasheet>
+      <fields>
+        <field name="MPN">RT0603BRD07102KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/en/Product/Index/rchip/rt</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="RT0603BRD07102KL"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1cb7134-750c-505f-8c3f-bd095b54e633</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R103">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/C22935</datasheet>
+      <fields>
+        <field name="MPN">0603WAF1004T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/C22935</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="0603WAF1004T5E"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea104327-2ab1-5256-890c-815323ed2ca0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R104">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/en/Product/Index/rchip/rt</datasheet>
+      <fields>
+        <field name="MPN">RT0603BRD071ML</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/en/Product/Index/rchip/rt</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="RT0603BRD071ML"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c4b036ab-23f5-5dbf-acb9-29d56446eb9f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R105">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/en/Product/Index/rchip/rt</datasheet>
+      <fields>
+        <field name="MPN">RT0603BRD07100KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/en/Product/Index/rchip/rt</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="RT0603BRD07100KL"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d22f6de3-c1b4-53cf-93eb-49c86f25700e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R106">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/C25803</datasheet>
+      <fields>
+        <field name="MPN">0603WAF1003T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/C25803</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="0603WAF1003T5E"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b43b95b5-00a4-5ebf-945e-a9dafb68ef88</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R107">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <datasheet>https://www.te.com/en/product-3-2176231-7.html</datasheet>
+      <fields>
+        <field name="MPN">3522330RFT</field>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet">https://www.te.com/en/product-3-2176231-7.html</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="3522330RFT"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>92bf1312-40bd-5ec5-83a7-763f680e46a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R108">
+      <value>909k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L</datasheet>
+      <fields>
+        <field name="MPN">RT0603BRE07909KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="RT0603BRE07909KL"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>abe2def3-a3c4-5080-84e9-85d3ee1f1fca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R120">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://jlcpcb.com/partdetail/C25803</datasheet>
+      <fields>
+        <field name="MPN">0603WAF1003T5E</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://jlcpcb.com/partdetail/C25803</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="0603WAF1003T5E"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1802084d-0dbf-543d-91c4-7538d16dd121</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R121">
+      <value>18.2k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/en/Product/Index/rchip/rc</datasheet>
+      <fields>
+        <field name="MPN">RC0603FR-0718K2L</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/en/Product/Index/rchip/rc</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="RC0603FR-0718K2L"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>79b84403-f705-5811-9e1f-a2dff71905c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R122">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/en/Product/Index/rchip/rt</datasheet>
+      <fields>
+        <field name="MPN">RT0603BRD071ML</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/en/Product/Index/rchip/rt</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="RT0603BRD071ML"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>99001419-d3b1-5b34-92cf-560dbe1c31ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R123">
+      <value>309k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>https://www.yageo.com/en/Product/Index/rchip/rt</datasheet>
+      <fields>
+        <field name="MPN">RT0603BRD07309KL</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">https://www.yageo.com/en/Product/Index/rchip/rt</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="R" description="Resistor"/>
+      <property name="MPN" value="RT0603BRD07309KL"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d981f760-7587-5303-ac01-6be634bcd0c6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U101">
+      <value>TPS62932DRLR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-583-8</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps62932.pdf</datasheet>
+      <fields>
+        <field name="MPN">TPS62932DRLR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-583-8</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps62932.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="TPS62932" description="3.8-30V, 2A  Synchronous Buck Converters with pulse frequency modulation (PFM), SOT583-8"/>
+      <property name="MPN" value="TPS62932DRLR"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <property name="ki_keywords" value="synchronous buck converter pulse frequency modulation"/>
+      <property name="ki_fp_filters" value="SOT?583*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ffa10006-2fdc-5c48-85cf-4d4e6f164cb2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="7"/>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U102">
+      <value>LT8606EMSE#PBF</value>
+      <footprint>Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.88mm</footprint>
+      <datasheet>https://www.analog.com/media/en/technical-documentation/data-sheets/lt8606-8606b.pdf</datasheet>
+      <fields>
+        <field name="MPN">LT8606EMSE#PBF</field>
+        <field name="Footprint">Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.88mm</field>
+        <field name="Datasheet">https://www.analog.com/media/en/technical-documentation/data-sheets/lt8606-8606b.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="LT8606" description=""/>
+      <property name="MPN" value="LT8606EMSE#PBF"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5a0f3134-4f0a-5060-bc67-0ecd520bcf00</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="5"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="11"/>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="8"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U103">
+      <value>TPS3808EG01DBVRQ1</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps3808e-q1.pdf</datasheet>
+      <fields>
+        <field name="MPN">TPS3808EG01DBVRQ1</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps3808e-q1.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ChirpArray" part="TPS3808E" description=""/>
+      <property name="MPN" value="TPS3808EG01DBVRQ1"/>
+      <property name="Sheetname" value="PWR12"/>
+      <property name="Sheetfile" value="PWR12.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6a538407-9c0f-50c3-a7c2-eb580954c090</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="ChirpArray" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="Conn2">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="Conn4">
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="D_Schottky">
+      <description>Schottky diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="D_TVS">
+      <description>Zener diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Zener</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Zener diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="D_Zener">
+      <description>Zener diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Zener</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Zener diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="F">
+      <description>Fuse</description>
+      <footprints>
+        <fp>*Fuse*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Fuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Fuse</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="L">
+      <description>Inductor</description>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="LT8606">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LT8606</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="BST" type="passive"/>
+        <pin num="2" name="SW" type="power_out"/>
+        <pin num="3" name="INTVCC" type="power_out"/>
+        <pin num="4" name="RT" type="passive"/>
+        <pin num="5" name="SYNC" type="input"/>
+        <pin num="6" name="FB" type="input"/>
+        <pin num="7" name="TR/SS" type="passive"/>
+        <pin num="8" name="PG" type="open_collector"/>
+        <pin num="9" name="VIN" type="power_in"/>
+        <pin num="10" name="EN/UV" type="input"/>
+        <pin num="11" name="GND/EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="Q_PMOS">
+      <description>P-MOSFET transistor, gate/source/drain</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_PMOS_GSD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">P-MOSFET transistor, gate/source/drain</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="TPS3808E">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS3808E</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~{RESET}" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="~{MR}" type="input"/>
+        <pin num="4" name="CT" type="input"/>
+        <pin num="5" name="SENSE" type="input"/>
+        <pin num="6" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ChirpArray" part="TPS62932">
+      <description>3.8-30V, 2A  Synchronous Buck Converters with pulse frequency modulation (PFM), SOT583-8</description>
+      <docs>https://www.ti.com/lit/ds/symlink/tps62933.pdf</docs>
+      <footprints>
+        <fp>SOT?583*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS62932</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-583-8</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps62933.pdf</field>
+        <field name="Description">3.8-30V, 2A  Synchronous Buck Converters with pulse frequency modulation (PFM), SOT583-8</field>
+      </fields>
+      <pins>
+        <pin num="1" name="RT" type="passive"/>
+        <pin num="2" name="EN" type="input"/>
+        <pin num="3" name="VIN" type="power_in"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="SW" type="output"/>
+        <pin num="6" name="BST" type="passive"/>
+        <pin num="7" name="SS" type="passive"/>
+        <pin num="8" name="FB" type="input"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="ChirpArray">
+      <uri>${KIPRJMOD}/ChirpArray.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3_AON" class="Default">
+      <node ref="C109" pin="1" pintype="passive"/>
+      <node ref="C125" pin="1" pintype="passive"/>
+      <node ref="C126" pin="1" pintype="passive"/>
+      <node ref="C127" pin="1" pintype="passive"/>
+      <node ref="J103" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="L102" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R106" pin="1" pintype="passive"/>
+      <node ref="R122" pin="1" pintype="passive"/>
+      <node ref="U103" pin="6" pinfunction="VDD_6" pintype="power_in"/>
+    </net>
+    <net code="2" name="/5V_EXT" class="Default">
+      <node ref="C106" pin="1" pintype="passive"/>
+      <node ref="C107" pin="1" pintype="passive"/>
+      <node ref="C108" pin="1" pintype="passive"/>
+      <node ref="J102" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="L101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R101" pin="1" pintype="passive"/>
+    </net>
+    <net code="3" name="/12V_BAT" class="Default">
+      <node ref="F101" pin="1" pintype="passive"/>
+      <node ref="J101" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/BAT_FUSED" class="Default">
+      <node ref="F101" pin="2" pintype="passive"/>
+      <node ref="Q101" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="5" name="/BST_5V" class="Default">
+      <node ref="C104" pin="1" pintype="passive"/>
+      <node ref="U101" pin="6" pinfunction="BST_6" pintype="passive"/>
+    </net>
+    <net code="6" name="/BST_AON" class="Default">
+      <node ref="C122" pin="1" pintype="passive"/>
+      <node ref="U102" pin="1" pinfunction="BST_1" pintype="passive"/>
+    </net>
+    <net code="7" name="/FB_5V" class="Default">
+      <node ref="R101" pin="2" pintype="passive"/>
+      <node ref="R102" pin="1" pintype="passive"/>
+      <node ref="U101" pin="8" pinfunction="FB_8" pintype="input"/>
+    </net>
+    <net code="8" name="/FB_AON" class="Default">
+      <node ref="C125" pin="2" pintype="passive"/>
+      <node ref="R122" pin="2" pintype="passive"/>
+      <node ref="R123" pin="1" pintype="passive"/>
+      <node ref="U102" pin="6" pinfunction="FB_6" pintype="input"/>
+    </net>
+    <net code="9" name="/GND" class="Default">
+      <node ref="C101" pin="2" pintype="passive"/>
+      <node ref="C102" pin="2" pintype="passive"/>
+      <node ref="C103" pin="2" pintype="passive"/>
+      <node ref="C105" pin="2" pintype="passive"/>
+      <node ref="C106" pin="2" pintype="passive"/>
+      <node ref="C107" pin="2" pintype="passive"/>
+      <node ref="C108" pin="2" pintype="passive"/>
+      <node ref="C109" pin="2" pintype="passive"/>
+      <node ref="C120" pin="2" pintype="passive"/>
+      <node ref="C121" pin="2" pintype="passive"/>
+      <node ref="C123" pin="2" pintype="passive"/>
+      <node ref="C124" pin="2" pintype="passive"/>
+      <node ref="C126" pin="2" pintype="passive"/>
+      <node ref="C127" pin="2" pintype="passive"/>
+      <node ref="C130" pin="2" pintype="passive"/>
+      <node ref="C131" pin="2" pintype="passive"/>
+      <node ref="C132" pin="2" pintype="passive"/>
+      <node ref="C133" pin="2" pintype="passive"/>
+      <node ref="C134" pin="2" pintype="passive"/>
+      <node ref="C135" pin="2" pintype="passive"/>
+      <node ref="C136" pin="2" pintype="passive"/>
+      <node ref="C137" pin="2" pintype="passive"/>
+      <node ref="C138" pin="2" pintype="passive"/>
+      <node ref="C139" pin="2" pintype="passive"/>
+      <node ref="D101" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J101" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J102" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J103" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R102" pin="2" pintype="passive"/>
+      <node ref="R103" pin="2" pintype="passive"/>
+      <node ref="R105" pin="2" pintype="passive"/>
+      <node ref="R120" pin="2" pintype="passive"/>
+      <node ref="R121" pin="2" pintype="passive"/>
+      <node ref="R123" pin="2" pintype="passive"/>
+      <node ref="U101" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U102" pin="11" pinfunction="GND/EP_11" pintype="power_in"/>
+      <node ref="U102" pin="5" pinfunction="SYNC_5" pintype="input"/>
+      <node ref="U103" pin="2" pinfunction="GND_2" pintype="power_in"/>
+    </net>
+    <net code="10" name="/INPUT_DIV_MID" class="Default">
+      <node ref="R104" pin="2" pintype="passive"/>
+      <node ref="R108" pin="1" pintype="passive"/>
+    </net>
+    <net code="11" name="/INPUT_OK" class="Default">
+      <node ref="J103" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="R106" pin="2" pintype="passive"/>
+      <node ref="U103" pin="1" pinfunction="~{RESET}_1" pintype="open_collector"/>
+    </net>
+    <net code="12" name="/INPUT_SENSE" class="Default">
+      <node ref="R105" pin="1" pintype="passive"/>
+      <node ref="R108" pin="2" pintype="passive"/>
+      <node ref="U103" pin="5" pinfunction="SENSE_5" pintype="input"/>
+    </net>
+    <net code="13" name="/INTVCC_AON" class="Default">
+      <node ref="C123" pin="1" pintype="passive"/>
+      <node ref="U102" pin="3" pinfunction="INTVCC_3" pintype="power_out"/>
+    </net>
+    <net code="14" name="/MAIN_RUN" class="Default">
+      <node ref="J103" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="R120" pin="1" pintype="passive"/>
+      <node ref="U101" pin="2" pinfunction="EN_2" pintype="input"/>
+    </net>
+    <net code="15" name="/PMOS_GATE" class="Default">
+      <node ref="D102" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="Q101" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R103" pin="1" pintype="passive"/>
+    </net>
+    <net code="16" name="/RT_AON" class="Default">
+      <node ref="R121" pin="1" pintype="passive"/>
+      <node ref="U102" pin="4" pinfunction="RT_4" pintype="passive"/>
+    </net>
+    <net code="17" name="/SS_5V" class="Default">
+      <node ref="C105" pin="1" pintype="passive"/>
+      <node ref="U101" pin="7" pinfunction="SS_7" pintype="passive"/>
+    </net>
+    <net code="18" name="/SS_AON" class="Default">
+      <node ref="C124" pin="1" pintype="passive"/>
+      <node ref="U102" pin="7" pinfunction="TR/SS_7" pintype="passive"/>
+    </net>
+    <net code="19" name="/SW_5V" class="Default">
+      <node ref="C104" pin="2" pintype="passive"/>
+      <node ref="L101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U101" pin="5" pinfunction="SW_5" pintype="output"/>
+    </net>
+    <net code="20" name="/SW_AON" class="Default">
+      <node ref="C122" pin="2" pintype="passive"/>
+      <node ref="L102" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U102" pin="2" pinfunction="SW_2" pintype="power_out"/>
+    </net>
+    <net code="21" name="/VIN_PROTECTED" class="Default">
+      <node ref="C101" pin="1" pintype="passive"/>
+      <node ref="C102" pin="1" pintype="passive"/>
+      <node ref="C103" pin="1" pintype="passive"/>
+      <node ref="C120" pin="1" pintype="passive"/>
+      <node ref="C121" pin="1" pintype="passive"/>
+      <node ref="D101" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D102" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D103" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="Q101" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R104" pin="1" pintype="passive"/>
+      <node ref="R107" pin="1" pintype="passive"/>
+      <node ref="U101" pin="3" pinfunction="VIN_3" pintype="power_in"/>
+      <node ref="U102" pin="10" pinfunction="EN/UV_10" pintype="input"/>
+      <node ref="U102" pin="9" pinfunction="VIN_9" pintype="power_in"/>
+    </net>
+    <net code="22" name="/VIN_RESERVE" class="Default">
+      <node ref="C130" pin="1" pintype="passive"/>
+      <node ref="C131" pin="1" pintype="passive"/>
+      <node ref="C132" pin="1" pintype="passive"/>
+      <node ref="C133" pin="1" pintype="passive"/>
+      <node ref="C134" pin="1" pintype="passive"/>
+      <node ref="C135" pin="1" pintype="passive"/>
+      <node ref="C136" pin="1" pintype="passive"/>
+      <node ref="C137" pin="1" pintype="passive"/>
+      <node ref="C138" pin="1" pintype="passive"/>
+      <node ref="C139" pin="1" pintype="passive"/>
+      <node ref="D103" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R107" pin="2" pintype="passive"/>
+    </net>
+    <net code="23" name="unconnected-(U101-RT-Pad1)" class="Default">
+      <node ref="U101" pin="1" pinfunction="RT_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="24" name="unconnected-(U102-PG-Pad8)" class="Default">
+      <node ref="U102" pin="8" pinfunction="PG_8" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="25" name="unconnected-(U103-CT-Pad4)" class="Default">
+      <node ref="U103" pin="4" pinfunction="CT_4" pintype="input+no_connect"/>
+    </net>
+    <net code="26" name="unconnected-(U103-~{MR}-Pad3)" class="Default">
+      <node ref="U103" pin="3" pinfunction="~{MR}_3" pintype="input+no_connect"/>
+    </net>
+  </nets>
+</export>

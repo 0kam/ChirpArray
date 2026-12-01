@@ -1,0 +1,103 @@
+{
+  "status": "LOCAL_REVIEW_ONLY",
+  "JLC_preview_approved": false,
+  "boards": {
+    "carrier": {
+      "placements_before": 136,
+      "placements_after": 146,
+      "mpns_added": [
+        "0603WAF1001T5E",
+        "0603WAF1203T5E",
+        "TMUX1112PWR"
+      ],
+      "mpns_removed": [
+        "AC0603FR-0733KL",
+        "BAT54S,215"
+      ],
+      "new_raw_CPL_refs": [
+        "C31",
+        "C32",
+        "C33",
+        "CB1",
+        "CB2",
+        "CB3",
+        "CB4",
+        "CF1",
+        "CF2",
+        "CF3",
+        "CF4",
+        "R25",
+        "R26",
+        "R27",
+        "R28",
+        "U24",
+        "U25",
+        "U26"
+      ],
+      "BOM_sha256": "8d47722a683341b216b629d2cc86d71c26b7f1ac4fc475afb9333ee58b485f29",
+      "CPL_sha256": "c3e20901563706a87b315556008f8ed6521b8f90287ba562aaa7795e185d36b6"
+    },
+    "PWR12": {
+      "placements_before": 52,
+      "placements_after": 52,
+      "mpns_added": [],
+      "mpns_removed": [],
+      "new_raw_CPL_refs": [],
+      "BOM_sha256": "6b2b47a93f39baa5a7cc951a3bd0f33d9d138639fe3ea0b73ad3c7880141d1e6",
+      "CPL_sha256": "c0e79cd571f4bf81c852e99081c976c0da5034e51b8e29b5c230e3b3a88ef3ac"
+    },
+    "PDM-mic": {
+      "placements_before": 4,
+      "placements_after": 4,
+      "mpns_added": [],
+      "mpns_removed": [],
+      "new_raw_CPL_refs": [],
+      "BOM_sha256": "de8b3096add0e585a1892d5a358e5ee1f71e5e24f5fd3fbc62851377fb3c1aff",
+      "CPL_sha256": "ce977146a269756cf006836f400cb16de1401629d98f204241d3868af836544d"
+    },
+    "A-PUI": {
+      "placements_before": 20,
+      "placements_after": 22,
+      "mpns_added": [
+        "0603WAF1001T5E"
+      ],
+      "mpns_removed": [],
+      "new_raw_CPL_refs": [
+        "R8",
+        "R9"
+      ],
+      "BOM_sha256": "b64a26ba8996a0147ebfae1516bb40e6361a2497994629c0f6e1c98ea4894622",
+      "CPL_sha256": "6b14c22264277b1ca4c393ece6a71ae41cc9af4895617e610a544587518b4a3a"
+    },
+    "A-CMC": {
+      "placements_before": 20,
+      "placements_after": 22,
+      "mpns_added": [
+        "0603WAF1001T5E"
+      ],
+      "mpns_removed": [],
+      "new_raw_CPL_refs": [
+        "R8",
+        "R9"
+      ],
+      "BOM_sha256": "cbeada015fccb163f024c32a1cdb8d51966e759af79deba17c277141be6b314d",
+      "CPL_sha256": "6b14c22264277b1ca4c393ece6a71ae41cc9af4895617e610a544587518b4a3a"
+    },
+    "A-EM272": {
+      "placements_before": 17,
+      "placements_after": 20,
+      "mpns_added": [
+        "0603WAF1001T5E",
+        "TPS22918DBVR"
+      ],
+      "mpns_removed": [],
+      "new_raw_CPL_refs": [
+        "C3",
+        "R8",
+        "UA3"
+      ],
+      "BOM_sha256": "59d45e1961e9bc04f23b6b65466283bcde6b47b1d55c7db335c6a24c38070f80",
+      "CPL_sha256": "e4e38a664fb177e00cec819140c917eaad69bcc4846fb953f5d6d916daa92f41"
+    }
+  }
+}

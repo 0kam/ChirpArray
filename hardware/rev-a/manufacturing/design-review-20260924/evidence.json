@@ -1,0 +1,474 @@
+{
+  "created_at": "2026-09-24T06:28:01.762513+00:00",
+  "revision": "A15-COST-DFM",
+  "design_frozen": false,
+  "manufacturing_ready": false,
+  "hardware_tested": false,
+  "order_placed": false,
+  "native_check_exit_code": 0,
+  "native_check_log_sha256": "8e6b0d3e092a4860cdf795cc1e78f279f244e2f644ac40e4d5b8c8995f3d7a0d",
+  "board_summary": {
+    "carrier": {
+      "drc": 0,
+      "erc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "pcba_components": 128,
+      "via_count": 389,
+      "contact_or_overlap_count": 0
+    },
+    "PWR12": {
+      "drc": 0,
+      "erc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "pcba_components": 52,
+      "via_count": 70,
+      "contact_or_overlap_count": 0
+    },
+    "PDM-mic": {
+      "drc": 0,
+      "erc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "pcba_components": 4,
+      "via_count": 17,
+      "contact_or_overlap_count": 0
+    },
+    "A-PUI": {
+      "drc": 0,
+      "erc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "pcba_components": 20,
+      "via_count": 23,
+      "contact_or_overlap_count": 0
+    },
+    "A-CMC": {
+      "drc": 0,
+      "erc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "pcba_components": 20,
+      "via_count": 22,
+      "contact_or_overlap_count": 0
+    },
+    "A-EM272": {
+      "drc": 0,
+      "erc": 0,
+      "unconnected": 0,
+      "parity": 0,
+      "pcba_components": 17,
+      "via_count": 24,
+      "contact_or_overlap_count": 0
+    }
+  },
+  "im73_geometry": {
+    "passed": true,
+    "scope": "PCB embedded footprint, local top-view coordinates, not factory stencil or placement approval",
+    "pin_mapping": {
+      "1": [
+        -0.85,
+        1.5,
+        "MIC_DATA"
+      ],
+      "2": [
+        -0.85,
+        0.8,
+        "1V8_PDM"
+      ],
+      "3": [
+        0.85,
+        1.5,
+        "PDM_CLK"
+      ],
+      "4": [
+        0.85,
+        0.8,
+        "LR_SEL"
+      ]
+    },
+    "npth_mm": 0.8,
+    "signal_copper_mm": [
+      0.85,
+      0.55
+    ],
+    "signal_mask_exposed_mm": [
+      0.75,
+      0.45
+    ],
+    "signal_paste_mm": [
+      0.65,
+      0.4
+    ],
+    "ground_copper_radii_mm": [
+      0.58,
+      1.04
+    ],
+    "ground_mask_radii_mm": [
+      0.6,
+      1.0
+    ],
+    "ground_paste_windows": 6,
+    "ground_paste_vertex_radius_min_max_mm": [
+      0.5999991615410808,
+      1.000000466897891
+    ]
+  },
+  "sources": [
+    {
+      "path": "IM73D122-Rev1.00.pdf",
+      "sha256": "1a597dbd8ff794b98d09a8b214eb1f9e864f36ae4a05d4eaf0d9c3ba6211ce36",
+      "origin": "JLC C5563886 manufacturer datasheet download",
+      "reviewed_pages": [
+        11,
+        12
+      ],
+      "version": "1.00 2022-08-12"
+    },
+    {
+      "url": "https://github.com/sonydevworld/spresense/blob/v3.4.7/sdk/modules/audio/objects/media_recorder/media_recorder_obj.cpp",
+      "sha256": "4461292b4ffeacbb5d2a0406b69f09d25d52764d9a1d3a49e851d5c1de28647b",
+      "reviewed_lines": [
+        "578-588",
+        "1611-1670"
+      ],
+      "src_8ch_16khz_pcm16_parameter_path_confirmed": true,
+      "dsp_execution_verified": false
+    }
+  ],
+  "jlc_direct_ui_observations": {
+    "date": "2026-09-24",
+    "C5563886": {
+      "stock_display": 1456,
+      "available_order_qty": 1112,
+      "pcba": "Economic and Standard",
+      "msl": 1,
+      "usd_each_at_30": 3.3445
+    },
+    "C503097": {
+      "stock_display": 3552,
+      "pcba": "Standard Only",
+      "msl": 3
+    },
+    "reserved": false
+  },
+  "files": [
+    {
+      "path": "cad/cost-dfm-candidate/A-CMC.kicad_pcb",
+      "sha256": "4b737a86c7e38e03894ee865d8c43207db4ce85be4029ccd0482264a33c11e18"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/A-CMC.kicad_pro",
+      "sha256": "16b4e725d7f3714160e66a7465b5649bf32f1c3d95cd5e9c0227a521de95d066"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/A-CMC.kicad_sch",
+      "sha256": "cd41c9c22bf6495fd33ec41ef6652e06d18e138c3fc6e7827249d9c10d3d8764"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/A-EM272.kicad_pcb",
+      "sha256": "b900580ba4c0e3af8adeb0a3d0d48690b156547e84b974082618bd16eccb2c08"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/A-EM272.kicad_pro",
+      "sha256": "9e7c7fbef18478ae2623022815ca6c1b65e2552e955a0f8dbb56fae5f5a46ded"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/A-EM272.kicad_sch",
+      "sha256": "e1c7046ee641976942accc327a7bf2454dec41ffc6f3390a179ce3f96a428c21"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/A-PUI.kicad_pcb",
+      "sha256": "b7da9fe3077d94ff2321c04e4f00c0842c51ce9fe8d022cf5fd95047a5552d90"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/A-PUI.kicad_pro",
+      "sha256": "6e9e3e43c60e2b75c98621d0bb1a8afd2c43517ccf757cbee2a189a8ba412ea0"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/A-PUI.kicad_sch",
+      "sha256": "a0f9d0b91053cb9ccb93ec049cbaabe7e1847da9e01912077cec483b23952c38"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/BOM-candidate/A-CMC-BOM.csv",
+      "sha256": "ebb44f0db6889ae5e3546fcf17bf24f2b439fabb5dd3cb5afccc8d2290b65bc0"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/BOM-candidate/A-CMC-CPL.csv",
+      "sha256": "e5f41f4c6cd75eac2054ad0c3cfa8b2c3646191f94911d8b20905c2cb2fd3205"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/BOM-candidate/A-EM272-BOM.csv",
+      "sha256": "54abe694f3a3b4b6cfb3a7184fddb549e082f265714c8efec6dd13754b87a1a1"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/BOM-candidate/A-EM272-CPL.csv",
+      "sha256": "8f9219aba4b954f3612c38daaa7c9dd111152b3f48cd4eddb173462863c85823"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/BOM-candidate/A-PUI-BOM.csv",
+      "sha256": "bfd1b3b9954c73bbdc1b5fcd32b3dc6cbbbf03d14a89d5879b7391e0508e1ed8"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/BOM-candidate/A-PUI-CPL.csv",
+      "sha256": "e5f41f4c6cd75eac2054ad0c3cfa8b2c3646191f94911d8b20905c2cb2fd3205"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/BOM-candidate/PDM-mic-BOM.csv",
+      "sha256": "cc6078a05b90c2c6c310eae3ffa1335493d6f3962318549738fb3859e7918754"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/BOM-candidate/PDM-mic-CPL.csv",
+      "sha256": "ce977146a269756cf006836f400cb16de1401629d98f204241d3868af836544d"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/BOM-candidate/PWR12-BOM.csv",
+      "sha256": "4bd88622309b79974643b5c16272fc115fa72a0246bb59b1cb08051685da73af"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/BOM-candidate/PWR12-CPL.csv",
+      "sha256": "6af88d0154196f3730599e342dadcfecf7e3d2d1a98eb6b1dfade8467a58c51a"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/BOM-candidate/carrier-BOM.csv",
+      "sha256": "41bd1adf6c958dc8e7069646ddd56eb3c9f74f2497547e9589f18fd6a2616313"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/BOM-candidate/carrier-CPL.csv",
+      "sha256": "7e2adbb1bac2687b934460e76fe938197143c1e352fd76cd3afe9179351ffe85"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/ChirpArray.kicad_sym",
+      "sha256": "72181f28b43f2823b2a620b4a55f4e886036a6dabc2044bf9836fba9dd7a31a1"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/ChirpArray.pretty/D_ST_SMB_Flat.kicad_mod",
+      "sha256": "884cddc73452db8396d6d76a22bcaa112517e82bbda93e7ba9af83768d9e4525"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/ChirpArray.pretty/E73_2G4M04S1B_Study.kicad_mod",
+      "sha256": "4ba726c0c9b4ba709d61fbcc2cadc79c5950dc5a751eb8da206e4385c188fbf8"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/ChirpArray.pretty/ECM_Lead_Wire_Pads.kicad_mod",
+      "sha256": "2ef55000ace99c97d681fd2b0e0c28bab51759e832cf6ed1cedbd683ecc51c52"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/ChirpArray.pretty/IM73D122V01.kicad_mod",
+      "sha256": "d040061ce830d3e2c449514e71ef70504b73f32b6b6c7594b86717c892aeedde"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/ChirpArray.pretty/L_Cjiang_FXL0530.kicad_mod",
+      "sha256": "bfb5f5e84f4645da97fe99d303b6a7a37343f607ee666efa142fd3f552bcd482"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/ChirpArray.pretty/L_Coilcraft_XFL3010.kicad_mod",
+      "sha256": "ef965c0ede0fa8c564356104deed65d69429d43b16564f7d1df2b49d360f7073"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/ChirpArray.pretty/L_Murata_DFE201612E.kicad_mod",
+      "sha256": "5fb46d460c61463281f1acd7e84e51470e57e208be67894343460e858d973a5e"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/ChirpArray.pretty/L_TDK_SPM5030T.kicad_mod",
+      "sha256": "6704af0137500d54d0e65af9ca261c89852917deacd32b670653a5bde437781f"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/ChirpArray.pretty/L_TDK_VLS3015CX.kicad_mod",
+      "sha256": "010bf1ffc7bff9b39d04d2869606f962f80344a89bd7c159ad872bc6ce6bbfcd"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/ChirpArray.pretty/Raytac_MDBT42Q_RevA.kicad_mod",
+      "sha256": "3aed3ee2ca1a86f40fcb0ef9efcc8c898b7dccf1645e3a5bc4374a0d3bc901a2"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/ChirpArray.pretty/SWD_Pogo_2x03_P2.54mm.kicad_mod",
+      "sha256": "58fa7853acf6f6ea8fd43b06cff8743a51903b9da53c2292be28e7e86dfc42df"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/ChirpArray.pretty/TI_DCK0006A.kicad_mod",
+      "sha256": "f0c54cf059b9d0727839da3c4b648996a9619f1c7718afaac3a7eea0640b943b"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/ChirpArray.pretty/TI_DCT0008A.kicad_mod",
+      "sha256": "22ecc35683e5485e2b0e96c04f139907ffd0ca061c235ecc8963728a80e012e7"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/PDM-mic.kicad_pcb",
+      "sha256": "a189c65942e6f96d53765f66990c2adc109ab0f50ccc99686f24f38e29dd36d9"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/PDM-mic.kicad_pro",
+      "sha256": "945775438199718f19601287ca5c3d896c5f2b6ed35af9ac66f657a284e3840a"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/PDM-mic.kicad_sch",
+      "sha256": "785f832afeb95ff7e4401b6c6764d804d4270adf4dca17ab39f5c08158fe8c26"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/PWR12.kicad_pcb",
+      "sha256": "5f428c46c7fd0b7fb788a0c3e455e4de90121c3ad8492101072e9ad64c86493c"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/PWR12.kicad_pro",
+      "sha256": "08c3877e71cf99905278f72029619b27fa351cf21fa9d0238b75e42cf899ad97"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/PWR12.kicad_sch",
+      "sha256": "6d9e5b55af1d71e15d0b875657090be9c6cab1ed098a548b02a34e215406f6cd"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/carrier.kicad_pcb",
+      "sha256": "5618f60ffdea651bfd64625a78b2afb329b560d5acf51e65ee96d54eb4e3d35e"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/carrier.kicad_pro",
+      "sha256": "12238c459f528fff027d18c6b634f100d21ad40e3f39e4da8303dae0885df08c"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/carrier.kicad_sch",
+      "sha256": "bec0d44105c7f5e2c954c1199bbb85438e65f48425e0dccaee92405acd4fec66"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/carrier_analog.kicad_sch",
+      "sha256": "362e1135b7c1253fd6ff6a716b5f513d663e84c975036912c0b8e7c96dfd12a5"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/carrier_control.kicad_sch",
+      "sha256": "6909e3311fd86a2e6a695ed26db2f1f5449becdd736a7d644373e19cac38fa6d"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/carrier_mic_guard.kicad_sch",
+      "sha256": "9bc964aeda63dd8910a73d6ffbfc555ed2ede9120f9cf60363b519155ea2342c"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/carrier_mic_mode.kicad_sch",
+      "sha256": "ddc01e14599e76909e7f8770a836a623025d9b8ce9cddf243f9abf4a0b67850a"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/carrier_pdm.kicad_sch",
+      "sha256": "ec613a6cd532f55ba946e2b0336bc0d60ad483eee88e7c261b5ed7787ba90d06"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/carrier_sd_bus.kicad_sch",
+      "sha256": "b6598c0d975048485fdf4a78a9829e053fb7bcb5b95d72fbe23398b9db04c34c"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/carrier_sd_power.kicad_sch",
+      "sha256": "111c507a683052e57f1e91629a663eb76a97774e4602c352ff59b4e87a3e2835"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/carrier_spresense.kicad_sch",
+      "sha256": "377ead95005e897b3707bc6a1b7e44198b98aaf8f34fa98a5d847788c9d89d37"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/fp-lib-table",
+      "sha256": "4226546a5bd2910cd64618f43bca5f7f4cedce5d6500afa3276308cb2a22fcbf"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/placement.csv",
+      "sha256": "b37c061c48370946cb3a64ee17eef523cc748906dcbd299905780c13da707588"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/recording-bom.csv",
+      "sha256": "228f709207437214858e6b9a81ee7d34ec11c057fb1c59a797f066d6346b54ea"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/recording-nets.csv",
+      "sha256": "40ce4ada59e250d323c9aeb5dad4bf7f053e0e2655c9672218e4ec1900be297e"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/A-CMC-drc.json",
+      "sha256": "f275528723d0647593a1f4ea8cf32798523eded500346be26024171b8f21b534"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/A-CMC-erc.json",
+      "sha256": "8dcf632d66388cb832f70da84cb8dd60fe3d5faff6658393510430f37c4609ea"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/A-CMC.xml",
+      "sha256": "cc0929542f9580c98875383b10ec8e38cae31a3a9aaf7f7cd0c52655800fc737"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/A-EM272-drc.json",
+      "sha256": "9d44270ddc03597eee4d7ccd9743d7d05f9190e50791b4be02a50653d8ca6e62"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/A-EM272-erc.json",
+      "sha256": "377f597edeadf940141a0b14670947d1d3f2d701ca08631476e2449534c915c0"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/A-EM272.xml",
+      "sha256": "0aaf950ce619060114d4de73ae41e4cceebbd4c6c9b6b4127dde3c372bb81a0b"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/A-PUI-drc.json",
+      "sha256": "3fb53f832f78192f009c37bf04437bed3ee28fcc4ff2f1340eeff291232f8aa4"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/A-PUI-erc.json",
+      "sha256": "97b20420ab9baf62b95118ed6dac636e142e79c2a9e5c22485ecbbe26f9d011b"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/A-PUI.xml",
+      "sha256": "6ff89f7500825e38fc080f893433c5be4ed8c3e7c08ccd4ef0500434c1943d1a"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/PDM-mic-drc.json",
+      "sha256": "00072ede7a4557f51672418fca47d18407658f65cec377d693eb777495d5710f"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/PDM-mic-erc.json",
+      "sha256": "7b5a9eb35e60d1cbc5481eb42cbcaad169c495a5a3d0dbc2102903d8dec36cb6"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/PDM-mic.xml",
+      "sha256": "fb02e0dc909a1b65a49093cc48a7b3f7154a2d63b8ffce206a315dbffea0c10b"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/PWR12-drc.json",
+      "sha256": "a2c637ba252dba8e01283ad4a93691ac7a07492f7be316e8a3cc620f3f90c55e"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/PWR12-erc.json",
+      "sha256": "8b603e0b1465918b894c9228a520d7518e5c8b63bc7961f1fb9f18f7fe21844c"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/PWR12.xml",
+      "sha256": "0a9d50dcffb541bb0f4b756f79bd07f67da78b43dbaded52a1ce2ddfa5ae3f4d"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/carrier-drc.json",
+      "sha256": "1999991492eb2a1415cb7def2e66d3d5abac1344b259e2d359e4e91086ac7f7b"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/carrier-erc.json",
+      "sha256": "2a393ed51c2e60220441675eaa68a4f382ad64d56e7928ca3ab57a25cbe1dede"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/carrier.xml",
+      "sha256": "e7f2bd7d54a2ddfb7f0b26226ca6a6cc22f3c719c748c40a84fa893ecf3edc12"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/change-record.json",
+      "sha256": "8ebf5d894beb4156a7c790dec6c5f110d4776fcfa873044f5246bfb2304ef8f9"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/cost-dfm-checks.json",
+      "sha256": "dae41a6867db28d4e6b2c4da96552b4ba7099a883ea0596c8e4edfe3bd1144f1"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/public-copper-checks.json",
+      "sha256": "7ecd84047e6c0347cf1ad484a522d4f028ba14d2bfc02b33a3f019e8c857d953"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/reports/rejected-manual-connector-comparison.csv",
+      "sha256": "1f20cb6b2afa5a9d451bac7cd9826bf4afa934c95dcfd45a987123d81075d09f"
+    },
+    {
+      "path": "cad/cost-dfm-candidate/sym-lib-table",
+      "sha256": "56992a303fb11dbba7730e43eb8005950dd9802f1518c32cc2302825cfb77795"
+    }
+  ]
+}

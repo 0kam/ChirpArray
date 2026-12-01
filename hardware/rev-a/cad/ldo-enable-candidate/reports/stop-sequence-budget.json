@@ -1,0 +1,75 @@
+{
+  "revision": "A19-LDO-ENABLE-STUDY",
+  "status": "CONDITIONAL_NORMAL_STOP_ALLOCATION",
+  "netlist_sha256": "4d78dfe051825c94e41ebaa62f5b61dccf6c3faf7a270b0e85899d76deddf5c0",
+  "phases": [
+    {
+      "action": "Isolate U11 and engage U24 shunt",
+      "allocation_s": 0.001
+    },
+    {
+      "action": "Drive AN_LDO_EN low; keep 5V_AN, 5V_SYS and 1V8_IO alive",
+      "allocation_s": 10,
+      "bias_residual_limit_V": 2e-06
+    },
+    {
+      "action": "Keep sources off and allow passive analog tail",
+      "allocation_s": 5,
+      "worst_initial_all_nodes_V": 5.5,
+      "passive_tail_V": {
+        "CA_CB_source": 0.0054090171783800125,
+        "VREF": 0.005193327628778426,
+        "3V3_AMP": 0.005297961264588206,
+        "AMP_IN": 0.006329803057329634
+      }
+    },
+    {
+      "action": "Drive AN_PWR low; keep main power alive for QOD",
+      "allocation_s": 1,
+      "directly_connected_capacitors": {
+        "carrier": [
+          "C17"
+        ],
+        "A-PUI": [
+          "C1",
+          "C3"
+        ],
+        "A-CMC": [
+          "C1",
+          "C3"
+        ],
+        "A-EM272": [
+          "C1",
+          "C3"
+        ]
+      },
+      "direct_capacitance_upper_F": 1.1385000000000002e-05,
+      "QOD_RPD_max_ohm_at_VIN_5V": 30,
+      "R25_upper_ohm": 1020,
+      "direct_rail_tau_s": 0.011954250000000001,
+      "direct_rail_residual_upper_V": 2.3402170814535948e-36
+    }
+  ],
+  "scope": [
+    "The first 10s assumes EN LOW has removed active LDO and microphone-bias drive; the remaining source is finite capacitor charge.",
+    "The following 5s uses the A18 passive topology from a deliberately high 5.5V on every node. It does not model powered OPA dynamics or clamp injection.",
+    "R25/QOD calculation covers direct 5V_AN capacitance only after LDO and microphone-bias outputs have settled.",
+    "TPS22918 RPD<=30ohm applies at VIN=5V with ON=0V; the one-second rail estimate is conditional on that source condition.",
+    "OPA input resistor bounds a single ordinary transition under its 9.1V allocation, but it does not establish an all-waveform rail-voltage guarantee.",
+    "The 9.286mA R8 bound is below the OPA 10mA input limit and the TPS7A20 15mA short-duration reverse-current advice (5% of 300mA); pulse length and rail behavior still require measurement.",
+    "Practical firmware must treat any failure to achieve isolated/shunted and EN-low states as an abnormal stop."
+  ],
+  "input_injection": {
+    "allocation_voltage_V": 9.1,
+    "R8_min_ohm": 980,
+    "limit_A": 0.009285714285714286,
+    "OPA_input_abs_A": 0.01,
+    "LDO_short_reverse_advice_A": 0.015
+  },
+  "hardware_acceptance": [
+    "Probe 5V_AN, 3V3_AMP, VREF, BIAS_FILTER, ANA_IN and MIC_PATH_EN_N during cold and warm stop.",
+    "Before AN_PWR falls, require 3V3_AMP and microphone bias <10mV for the prototype sequence.",
+    "Repeat with PUI, CMC, EM272, and disconnected microphone; reject abnormal ringing/backfeed.",
+    "Measure elapsed shutdown power and revise the 10+5+1s allocations only after validation."
+  ]
+}

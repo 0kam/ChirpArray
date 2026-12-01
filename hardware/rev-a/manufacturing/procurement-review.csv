@@ -1,0 +1,82 @@
+﻿mpn,references,quantity_without_attrition,candidate_supplier_code,registration_url,status,source
+0451001.MRL,PWR12:F101,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://datasheet.lcsc.com/datasheet/pdf/00c9748756ca418792b5b22a2bd74996.pdf?productCode=C3099
+3522330RFT,PWR12:R107,5,C4041241,https://jlcpcb.com/partdetail/C4041241,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://www.te.com/en/product-3-2176231-7.html
+ABS07-32.768KHZ-7-T,carrier:Y1,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://abracon.com/Resonators/ABS07.pdf
+AC0603FR-0733KL,carrier:RA1;carrier:RA2;carrier:RA3;carrier:RA4,20,C138282,https://jlcpcb.com/partdetail/C138282,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://yageogroup.com/component-documentation/download/specsheet/AC0603FR-0733KL
+AO3400A,carrier:Q1;carrier:Q2,10,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.aosmd.com/res/data_sheets/AO3400A.pdf
+AO3407A,PWR12:Q101,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.aosmd.com/res/data_sheets/AO3407A.pdf
+AOM-5024L-HD-R,A-PUI:MA1,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://puiaudio.com/file/specs-AOM-5024L-HD-R.pdf
+B2B-PH-K-S(LF)(SN),PWR12:J102;carrier:J2,10,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf
+B2P-VH(LF)(SN),PWR12:J101,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.jst-mfg.com/product/pdf/eng/eVH.pdf
+B4B-PH-K-S(LF)(SN),PWR12:J103;carrier:J4,10,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf
+"BAT54S,215",carrier:DA1;carrier:DA2;carrier:DA3;carrier:DA4,20,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://assets.nexperia.com/documents/data-sheet/BAT54S.pdf
+BM04B-GHS-TBT(LF)(SN),carrier:JA1;carrier:JA2;carrier:JA3;carrier:JA4;A-PUI:JA0;A-CMC:JA0;A-EM272:JA0,35,C161692,https://jlcpcb.com/partdetail/C161692,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+BM06B-GHS-TBT(LF)(SN),carrier:JD1;carrier:JD2;carrier:JD3;carrier:JD4;carrier:JD5;carrier:JD6;carrier:JD7;carrier:JD8;PDM-mic:JD0,80,C189892,https://jlcpcb.com/partdetail/C189892,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf
+"BZT52H-C12,115",PWR12:D102,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://assets.nexperia.com/documents/data-sheet/BZT52H_SER.pdf
+CC0603CRNPO9BN9R1,carrier:C143;carrier:C144,10,C513588,https://jlcpcb.com/partdetail/C513588,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://yageogroup.com/download/specsheet/CC0603CRNPO9BN9R1
+CC1210MKX7R6BB476,A-PUI:C5;A-PUI:C7;A-CMC:C5;A-CMC:C7;A-EM272:C5;A-EM272:C7,30,C5185456,https://jlcpcb.com/partdetail/C5185456,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V
+CL10B102KB8NNNC,carrier:C8;carrier:C18,10,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://product.samsungsem.com/mlcc/CL10B102KB8NNN.do
+CL10B103KB8NNNC,PWR12:C124,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://product.samsungsem.com/mlcc/CL10B103KB8NNN.do
+CL10B104KB8NNNC,PWR12:C121;PWR12:C122;PWR12:C127;carrier:C141;carrier:C145;carrier:C146;carrier:C147;carrier:C148;carrier:C149;PWR12:C103;PWR12:C104;PWR12:C108;PWR12:C109;carrier:C5;carrier:C9;carrier:C10;carrier:C11;carrier:C12;carrier:C13;carrier:C14;carrier:C15;carrier:C21;carrier:C22;carrier:C23;carrier:C24;carrier:C25;carrier:C26;carrier:C27;carrier:C28;A-PUI:C8;A-CMC:C8;A-EM272:C8,160,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do
+CL10B105KP8NNNC,PWR12:C123;carrier:C142;carrier:C150;carrier:C151;carrier:C6;carrier:C7;carrier:C16;carrier:C17;carrier:C19;carrier:CA1;carrier:CA2;carrier:CA3;carrier:CA4;PDM-mic:CD1;A-PUI:C1;A-PUI:C2;A-PUI:C3;A-PUI:C4;A-PUI:C6;A-CMC:C1;A-CMC:C2;A-CMC:C3;A-CMC:C4;A-CMC:C6;A-EM272:C1;A-EM272:C2;A-EM272:C6,170,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do
+CL10B333KB8NNNC,PWR12:C105,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://product.samsungsem.com/mlcc/CL10B333KB8NNN.do
+CL10C100JB8NNNC,PWR12:C125,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://product.samsungsem.com/mlcc/CL10C100JB8NNN.do
+CL21B475KAFNNNE,carrier:C20,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://product.samsungsem.com/mlcc/CL21B475KAFNNN.do
+CL31B106KBHNNNE,PWR12:C120;carrier:C140;PWR12:C101;PWR12:C102;carrier:C3,25,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://product.samsungsem.com/mlcc/CL31B106KBHNNN.do
+CL32B226KAJNNNE,PWR12:C126;PWR12:C106;PWR12:C107;PWR12:C130;PWR12:C131;PWR12:C132;PWR12:C133;PWR12:C134;PWR12:C135;PWR12:C136;PWR12:C137;PWR12:C138;PWR12:C139;carrier:C4,70,C309062,https://www.lcsc.com/product-detail/C309062.html,LCSC_MPN_PACKAGE_REGISTRATION_VERIFIED_2026-09-20; JLC_STOCK_PRICE_AND_ASSEMBLY_PENDING,https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do
+CMC-6035-130T,A-CMC:MA1,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.sameskydevices.com/product/audio/microphones/electret-condenser-microphones/cmc-6035-130t
+DF40HC(3.0)-100DS-0.4V(51),carrier:J1,5,C424649,https://jlcpcb.com/partdetail/C424649,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://github.com/sonydevworld/spresense-hw-design-files/blob/master/Pin/Spresense_pin_function_en.pdf
+DFE201612E-2R2M=P2,carrier:L3,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://datasheet.lcsc.com/datasheet/pdf/9a2227c0960d033e774a76ebdabff58d.pdf?productCode=C337892
+DM3AT-SF-PEJM5,carrier:J3,5,C114218,https://lcsc.com/product-detail/Card-Sockets_HRS_DM3AT-SF-PEJM5_DM3AT-SF-PEJM5_C114218.html,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.hirose.com/product/download/?distributor=mouser&lang=en&num=DM3AT-SF-PEJM5&type=catalogue
+EM272J,A-EM272:MA1,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.primocorp.co.jp/product-corp/fileview/11/EM272J.pdf
+FXL0530-100-M,PWR12:L101,5,C177248,https://jlcpcb.com/partdetail/C177248,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://atta.szlcsc.com/upload/public/pdf/source/20230516/4BF6F9C76E81720F52A39ED5FFFA18B4.pdf
+IM73D122V01XTMA1,PDM-mic:UD1,40,C5563886,https://jlcpcb.com/partdetail/C5563886,JLC_MPN_PACKAGE_SMT_LISTING_VERIFIED_2026-09-20; STOCK_ALLOCATION_PRICE_AND_BOARD_ASSEMBLY_PENDING,https://www.infineon.com/assets/row/public/documents/24/49/infineon-im73d122-datasheet-en.pdf
+JS102011SAQN,carrier:SW1,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ckswitches.com/media/1422/js.pdf
+LM66100DCKR,carrier:U2,5,C2869734,https://jlcpcb.com/partdetail/TexasInstruments-LM66100DCKR/C2869734,MPN_REGISTRATION_VERIFIED_2026-09-20; STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/lm66100.pdf
+LQG15HS15NJ02D,carrier:L15,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.murata.com/-/media/webrenewal/support/referencedesign/nrf/200416-referencedesign-nordic-nrf5-flyer.ashx?la=en
+LQM18DN100M70L,carrier:L14,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.murata.com/products/inductor/power/overview/lineup/info/lqm
+LT8606EMSE#PBF,PWR12:U102,5,C580294,https://jlcpcb.com/partdetail/C580294,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://www.analog.com/media/en/technical-documentation/data-sheets/lt8606-8606b.pdf
+MDBT42Q-512KV2,carrier:U14,5,C2828282,https://jlcpcb.com/partdetail/RAYTAC-MDBT42Q512KV2/C2828282,2026-09-21_CHIP1STOP_GLOBAL_CART_CONFIRMED_7PCS_107.10USD; NOT_RESERVED,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+OPA376AIDBVR,A-PUI:UA1;A-CMC:UA1;A-EM272:UA1,15,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/opa376.pdf
+RC0603FR-07100KL,PWR12:R120;carrier:R140;carrier:R141;carrier:R142;carrier:R143;carrier:R148;PWR12:R106;carrier:R4;carrier:R5;carrier:R7;carrier:R8;carrier:R9;carrier:R15;carrier:R16;carrier:R17;carrier:R18;carrier:R20;A-PUI:R2;A-CMC:R2;A-EM272:R2,100,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rc
+RC0603FR-07100RL,PDM-mic:RD0;A-PUI:R1;A-PUI:R3;A-CMC:R1;A-CMC:R3;A-EM272:R1;A-EM272:R3,70,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rc
+RC0603FR-0710KL,carrier:R149;A-PUI:R4;A-PUI:R5;A-PUI:R6;A-CMC:R4;A-CMC:R5;A-CMC:R6;A-EM272:R4;A-EM272:R5;A-EM272:R6,50,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rc
+RC0603FR-0718K2L,PWR12:R121,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rc
+RC0603FR-071ML,carrier:R144;carrier:R145;PWR12:R103;carrier:R6;carrier:RB1;carrier:RB2;carrier:RB3;carrier:RB4,40,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rc
+RC0603FR-07267KL,carrier:R3,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rc
+RC0603FR-072K2L,A-PUI:RL1;A-CMC:RL1,10,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rc
+RC0603FR-0730K1L,A-PUI:R7;A-CMC:R7;A-EM272:R7,15,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rc
+RC0603FR-07330KL,carrier:R19,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rc
+RC0603FR-0733RL,carrier:RD1;carrier:RD2;carrier:RD3;carrier:RD4;carrier:RD5;carrier:RD6;carrier:RD7;carrier:RD8,40,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rc
+RC0603FR-073K9L,A-EM272:RL1,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rc
+RC0603FR-074K7L,carrier:R146;carrier:R147,10,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rc
+RC0805FR-071KL,carrier:R151,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rc
+RC0805FR-07470RL,carrier:R150,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rc
+RT0603BRD07100KL,PWR12:R105,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rt
+RT0603BRD07102KL,PWR12:R102,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rt
+RT0603BRD071ML,PWR12:R122;PWR12:R104,10,C326730,https://jlcpcb.com/partdetail/C326730,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://www.yageo.com/en/Product/Index/rchip/rt
+RT0603BRD07309KL,PWR12:R123,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rt
+RT0603BRD07536KL,PWR12:R101,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.yageo.com/en/Product/Index/rchip/rt
+RT0603BRE07909KL,PWR12:R108,5,C3014193,https://jlcpcb.com/partdetail/C3014193,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://yageogroup.com/content/datasheet/asset/file/PYU-RT_1-TO-0-01_ROHS_L
+RV-3028-C7-32.768KHZ-1PPM-TA-QA,carrier:U15,5,C3304278,https://jlcpcb.com/partdetail/C3304278,2026-09-21_QA_MOUSER_GLOBAL_CART_CONFIRMED_6PCS_23.45USD; NOT_RESERVED,https://www.microcrystal.com/fileadmin/Media/Products/RTC/App.Manual/RV-3028-C7_App-Manual.pdf
+SMBJ16A,PWR12:D101,5,C151254,https://jlcpcb.com/partdetail/C151254,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smbj/smbj16a
+SN74AUP1G126DBVR,carrier:U8,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/sn74aup1g126.pdf
+SN74AUP1G14DBVR,carrier:U22,5,C2682131,https://www.lcsc.com/product-detail/C2682131.html,LCSC_MPN_PACKAGE_REGISTRATION_VERIFIED_2026-09-20; JLC_STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/sn74aup1g14.pdf
+SN74AUP1G17DBVR,carrier:U21,5,C183012,https://www.lcsc.com/product-detail/C183012.html,LCSC_MPN_PACKAGE_REGISTRATION_VERIFIED_2026-09-20; JLC_STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/sn74aup1g17.pdf
+SN74AUP1G74DCUR,carrier:U17;carrier:U20,10,C140267,https://www.lcsc.com/product-detail/C140267.html,LCSC_MPN_PACKAGE_REGISTRATION_VERIFIED_2026-09-20; JLC_STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/sn74aup1g74.pdf
+SN74AUP1G97DCKR,carrier:U19,5,C2682139,https://jlcpcb.com/partdetail/C2682139,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://www.ti.com/lit/ds/symlink/sn74aup1g97.pdf
+SN74LVC2G125DCTR,carrier:U12;carrier:U13,10,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/sn74lvc2g125.pdf
+STPS3L40UF,PWR12:D103,5,C167446,https://www.lcsc.com/product-detail/C167446.html,LCSC_MPN_PACKAGE_REGISTRATION_VERIFIED_2026-09-20; JLC_STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.st.com/resource/en/datasheet/stps3l40.pdf
+TMUX1574PWR,carrier:U5;carrier:U6;carrier:U11,15,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/tmux1574.pdf
+TPS22918DBVR,carrier:U4;carrier:U9,10,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/tps22918.pdf
+TPS3808EG01DBVRQ1,PWR12:U103,5,C33829012,https://jlcpcb.com/partdetail/C33829012,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://www.ti.com/lit/ds/symlink/tps3808e-q1.pdf
+TPS3839K33DBZR,carrier:U18,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/tps3839.pdf
+TPS62840DLCR,carrier:U3,5,C2071859,https://www.lcsc.com/product-detail/C2071859.html,MPN_REGISTRATION_VERIFIED_2026-09-20; STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/tps62840.pdf
+TPS62932DRLR,PWR12:U101,5,C3032935,https://jlcpcb.com/partdetail/TexasInstruments-TPS62932DRLR/C3032935,MPN_REGISTRATION_VERIFIED_2026-09-20; STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/tps62932.pdf
+TPS7A0220PDBVR,A-CMC:UA3,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/tps7a02.pdf
+TPS7A2018PDBVR,carrier:U10,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/tps7a20.pdf
+TPS7A2030PDBVR,A-PUI:UA3,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/tps7a20.pdf
+TPS7A2033PDBVR,A-PUI:UA2;A-CMC:UA2;A-EM272:UA2,15,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/tps7a20.pdf
+TXS02612RTWR,carrier:U7,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/txs02612.pdf
+TXU0202DCUR,carrier:U16,5,,,STOCK_PRICE_AND_ASSEMBLY_PENDING,https://www.ti.com/lit/ds/symlink/txu0202.pdf
+VLS3015CX-6R8M-1,PWR12:L102,5,C3222329,https://jlcpcb.com/partdetail/C3222329,2026-09-21_ASSEMBLY_STOCK_OBSERVED_NOT_RESERVED; A-routing-11 CAD; 2026-09-21_ONLINE_MATCH_CONFIRMED_NOT_RESERVED,https://product.tdk.com/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_power_vls3015cx-1_en.pdf

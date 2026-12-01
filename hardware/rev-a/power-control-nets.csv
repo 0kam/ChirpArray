@@ -1,0 +1,170 @@
+﻿board,reference,pin,signal,net,value,notes,source
+PWR12,U101,1,RT,NC_U101_RT,,OPEN 500kHz,https://www.ti.com/lit/ds/symlink/tps62932.pdf
+PWR12,U101,2,EN,MAIN_RUN,,100k to GND; remove VIN pullup,https://www.ti.com/lit/ds/symlink/tps62932.pdf
+PWR12,U101,3,VIN,VIN_PROTECTED,,shared input with U102,https://www.ti.com/lit/ds/symlink/tps62932.pdf
+PWR12,U101,4,GND,GND,,,https://www.ti.com/lit/ds/symlink/tps62932.pdf
+PWR12,U101,5,SW,SW_5V,,existing L101,https://www.ti.com/lit/ds/symlink/tps62932.pdf
+PWR12,U101,6,BST,BST_5V,,existing100nF to SW,https://www.ti.com/lit/ds/symlink/tps62932.pdf
+PWR12,U101,7,SS,SS_5V,,existing33nF to GND,https://www.ti.com/lit/ds/symlink/tps62932.pdf
+PWR12,U101,8,FB,FB_5V,,existing536k/102k,https://www.ti.com/lit/ds/symlink/tps62932.pdf
+PWR12,U102,1,BST,BST_AON,,,https://www.analog.com/media/en/technical-documentation/data-sheets/lt8606-8606b.pdf
+PWR12,U102,2,SW,SW_AON,,,https://www.analog.com/media/en/technical-documentation/data-sheets/lt8606-8606b.pdf
+PWR12,U102,3,INTVCC,INTVCC_AON,,no external load,https://www.analog.com/media/en/technical-documentation/data-sheets/lt8606-8606b.pdf
+PWR12,U102,4,RT,RT_AON,,,https://www.analog.com/media/en/technical-documentation/data-sheets/lt8606-8606b.pdf
+PWR12,U102,5,SYNC,GND,,Burst Mode,https://www.analog.com/media/en/technical-documentation/data-sheets/lt8606-8606b.pdf
+PWR12,U102,6,FB,FB_AON,,,https://www.analog.com/media/en/technical-documentation/data-sheets/lt8606-8606b.pdf
+PWR12,U102,7,TR/SS,SS_AON,,,https://www.analog.com/media/en/technical-documentation/data-sheets/lt8606-8606b.pdf
+PWR12,U102,8,PG,NC_U102_PG,,NC; no test pad or pullup,https://www.analog.com/media/en/technical-documentation/data-sheets/lt8606-8606b.pdf
+PWR12,U102,9,VIN,VIN_PROTECTED,,,https://www.analog.com/media/en/technical-documentation/data-sheets/lt8606-8606b.pdf
+PWR12,U102,10,EN/UV,VIN_PROTECTED,,always ON,https://www.analog.com/media/en/technical-documentation/data-sheets/lt8606-8606b.pdf
+PWR12,U102,11,EP,GND,,MSE exposed pad,https://www.analog.com/media/en/technical-documentation/data-sheets/lt8606-8606b.pdf
+PWR12,R120,1,passive,MAIN_RUN,100k,U101 EN local pulldown,power-control.md
+PWR12,R120,2,passive,GND,100k,U101 EN local pulldown,power-control.md
+PWR12,R121,1,passive,RT_AON,18.2k,,power-control.md
+PWR12,R121,2,passive,GND,18.2k,,power-control.md
+PWR12,R122,1,passive,3V3_AON,1M,0.1%,power-control.md
+PWR12,R122,2,passive,FB_AON,1M,0.1%,power-control.md
+PWR12,R123,1,passive,FB_AON,309k,0.1%,power-control.md
+PWR12,R123,2,passive,GND,309k,0.1%,power-control.md
+PWR12,L102,1,passive,SW_AON,6.8uH,VLS3015CX-6R8M-1,power-control.md
+PWR12,L102,2,passive,3V3_AON,6.8uH,VLS3015CX-6R8M-1,power-control.md
+PWR12,C120,1,passive,VIN_PROTECTED,10uF,50V,power-control.md
+PWR12,C120,2,passive,GND,10uF,50V,power-control.md
+PWR12,C121,1,passive,VIN_PROTECTED,100nF,50V,power-control.md
+PWR12,C121,2,passive,GND,100nF,50V,power-control.md
+PWR12,C122,1,passive,BST_AON,100nF,16V,power-control.md
+PWR12,C122,2,passive,SW_AON,100nF,16V,power-control.md
+PWR12,C123,1,passive,INTVCC_AON,1uF,10V,power-control.md
+PWR12,C123,2,passive,GND,1uF,10V,power-control.md
+PWR12,C124,1,passive,SS_AON,10nF,50V,power-control.md
+PWR12,C124,2,passive,GND,10nF,50V,power-control.md
+PWR12,C125,1,passive,3V3_AON,10pF,C0G,power-control.md
+PWR12,C125,2,passive,FB_AON,10pF,C0G,power-control.md
+PWR12,C126,1,passive,3V3_AON,22uF,25V X7R; effective >=10uF pending DC-bias check,power-control.md
+PWR12,C126,2,passive,GND,22uF,25V X7R; effective >=10uF pending DC-bias check,power-control.md
+PWR12,C127,1,passive,3V3_AON,100nF,50V,power-control.md
+PWR12,C127,2,passive,GND,100nF,50V,power-control.md
+carrier,U14,1,GND,GND,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,2,P0.25,NC_U14_2,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,3,P0.26,RTC_SCL,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,4,P0.27,RTC_SDA,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,5,P0.28/AIN4,NC_U14_5,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,6,P0.29/AIN5,NC_U14_6,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,7,P0.30/AIN6,NC_U14_7,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,8,P0.31/AIN7,NC_U14_8,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,9,DEC4,BLE_DEC4,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,10,DCC,BLE_DCC,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,11,VDD,3V3_AON,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,12,GND,GND,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,13,P0.00/XL1,BLE_XL1,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,14,P0.01/XL2,BLE_XL2,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,15,P0.02/AIN0,NC_U14_15,,battery ADC reserve; no frontend,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,16,P0.03/AIN1,NC_U14_16,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,17,P0.04/AIN2,NC_U14_17,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,18,P0.05/AIN3,NC_U14_18,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,19,P0.06,RTC_INT_N,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,20,P0.07,BLE_TX,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,21,P0.08,BLE_RX,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,22,P0.09/NFC1,NC_U14_22,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,23,P0.10/NFC2,NC_U14_23,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,24,GND,GND,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,25,P0.11,BLE_RUN_DATA,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,26,P0.12,BLE_RUN_CLK,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,27,P0.13,MAIN_RUN,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,28,P0.14,BLE_LINK_EN,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,29,P0.15,NC_U14_29,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,30,P0.16,NC_U14_30,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,31,P0.17,NC_U14_31,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,32,P0.18,NC_U14_32,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,33,P0.19,NC_U14_33,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,34,P0.20,NC_U14_34,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,35,P0.21/RESET,BLE_RESET_N,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,36,SWCLK,SWCLK,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,37,SWDIO,SWDIO,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,38,P0.22,NC_U14_38,,RF近傍;高速信号禁止,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,39,GND,GND,,,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,40,P0.24,NC_U14_40,,RF近傍;高速信号禁止,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U14,41,P0.23,NC_U14_41,,RF近傍;高速信号禁止,https://www.raytac.com/upload/download_files/38a8a4a0aff945d8484507d60058109b.pdf
+carrier,U15,1,CLKOUT,NC_U15_CLKOUT,,disabled,https://www.microcrystal.com/fileadmin/Media/Products/RTC/App.Manual/RV-3028-C7_App-Manual.pdf
+carrier,U15,2,INT_N,RTC_INT_N,,,https://www.microcrystal.com/fileadmin/Media/Products/RTC/App.Manual/RV-3028-C7_App-Manual.pdf
+carrier,U15,3,SCL,RTC_SCL,,,https://www.microcrystal.com/fileadmin/Media/Products/RTC/App.Manual/RV-3028-C7_App-Manual.pdf
+carrier,U15,4,SDA,RTC_SDA,,,https://www.microcrystal.com/fileadmin/Media/Products/RTC/App.Manual/RV-3028-C7_App-Manual.pdf
+carrier,U15,5,VSS,GND,,,https://www.microcrystal.com/fileadmin/Media/Products/RTC/App.Manual/RV-3028-C7_App-Manual.pdf
+carrier,U15,6,VBACKUP,RTC_VBACKUP,,10k to GND,https://www.microcrystal.com/fileadmin/Media/Products/RTC/App.Manual/RV-3028-C7_App-Manual.pdf
+carrier,U15,7,VDD,3V3_AON,,,https://www.microcrystal.com/fileadmin/Media/Products/RTC/App.Manual/RV-3028-C7_App-Manual.pdf
+carrier,U15,8,EVI,GND,,,https://www.microcrystal.com/fileadmin/Media/Products/RTC/App.Manual/RV-3028-C7_App-Manual.pdf
+carrier,U16,1,B2,SPR_UART2_TX,,1.8V input,https://www.ti.com/lit/ds/symlink/txu0202.pdf
+carrier,U16,2,GND,GND,,,https://www.ti.com/lit/ds/symlink/txu0202.pdf
+carrier,U16,3,VCCA,3V3_AON,,,https://www.ti.com/lit/ds/symlink/txu0202.pdf
+carrier,U16,4,A2Y,BLE_RX,,3.3V output,https://www.ti.com/lit/ds/symlink/txu0202.pdf
+carrier,U16,5,A1,BLE_TX,,3.3V input,https://www.ti.com/lit/ds/symlink/txu0202.pdf
+carrier,U16,6,OE,BLE_LINK_EN,,active HIGH,https://www.ti.com/lit/ds/symlink/txu0202.pdf
+carrier,U16,7,VCCB,1V8_IO,,OFF <100mV,https://www.ti.com/lit/ds/symlink/txu0202.pdf
+carrier,U16,8,B1Y,SPR_UART2_RX,,1.8V output,https://www.ti.com/lit/ds/symlink/txu0202.pdf
+carrier,U17,1,CLK,BLE_RUN_CLK,,rising edge,https://www.ti.com/lit/ds/symlink/sn74aup1g74.pdf
+carrier,U17,2,D,BLE_RUN_DATA,,,https://www.ti.com/lit/ds/symlink/sn74aup1g74.pdf
+carrier,U17,3,Q_N,MAIN_OFF,,discharge,https://www.ti.com/lit/ds/symlink/sn74aup1g74.pdf
+carrier,U17,4,GND,GND,,,https://www.ti.com/lit/ds/symlink/sn74aup1g74.pdf
+carrier,U17,5,Q,MAIN_RUN,,retained across BLE reset,https://www.ti.com/lit/ds/symlink/sn74aup1g74.pdf
+carrier,U17,6,CLR_N,AON_POR_N,,U18 only,https://www.ti.com/lit/ds/symlink/sn74aup1g74.pdf
+carrier,U17,7,PRE_N,3V3_AON,,inactive,https://www.ti.com/lit/ds/symlink/sn74aup1g74.pdf
+carrier,U17,8,VCC,3V3_AON,,,https://www.ti.com/lit/ds/symlink/sn74aup1g74.pdf
+carrier,U18,1,GND,GND,,,https://www.ti.com/lit/ds/symlink/tps3839.pdf
+carrier,U18,2,RESET_N,AON_POR_N,,push-pull; not BLE reset,https://www.ti.com/lit/ds/symlink/tps3839.pdf
+carrier,U18,3,VDD,3V3_AON,,,https://www.ti.com/lit/ds/symlink/tps3839.pdf
+carrier,Q1,1,G,MAIN_OFF,,,https://www.aosmd.com/res/data_sheets/AO3400A.pdf
+carrier,Q1,2,S,GND,,,https://www.aosmd.com/res/data_sheets/AO3400A.pdf
+carrier,Q1,3,D,DISCHARGE_5V,,series resistor to rail,https://www.aosmd.com/res/data_sheets/AO3400A.pdf
+carrier,Q2,1,G,MAIN_OFF,,,https://www.aosmd.com/res/data_sheets/AO3400A.pdf
+carrier,Q2,2,S,GND,,,https://www.aosmd.com/res/data_sheets/AO3400A.pdf
+carrier,Q2,3,D,DISCHARGE_1V8,,series resistor to rail,https://www.aosmd.com/res/data_sheets/AO3400A.pdf
+carrier,R140,1,passive,BLE_RUN_DATA,100k,,power-control.md
+carrier,R140,2,passive,GND,100k,,power-control.md
+carrier,R141,1,passive,BLE_RUN_CLK,100k,,power-control.md
+carrier,R141,2,passive,GND,100k,,power-control.md
+carrier,R142,1,passive,BLE_LINK_EN,100k,,power-control.md
+carrier,R142,2,passive,GND,100k,,power-control.md
+carrier,R143,1,passive,SPR_UART2_RX,100k,idle HIGH on switched side,power-control.md
+carrier,R143,2,passive,1V8_IO,100k,idle HIGH on switched side,power-control.md
+carrier,R144,1,passive,BLE_RX,1M,,power-control.md
+carrier,R144,2,passive,GND,1M,,power-control.md
+carrier,R145,1,passive,RTC_INT_N,1M,,power-control.md
+carrier,R145,2,passive,3V3_AON,1M,,power-control.md
+carrier,R146,1,passive,RTC_SCL,4.7k,,power-control.md
+carrier,R146,2,passive,3V3_AON,4.7k,,power-control.md
+carrier,R147,1,passive,RTC_SDA,4.7k,,power-control.md
+carrier,R147,2,passive,3V3_AON,4.7k,,power-control.md
+carrier,R148,1,passive,BLE_RESET_N,100k,,power-control.md
+carrier,R148,2,passive,3V3_AON,100k,,power-control.md
+carrier,R149,1,passive,RTC_VBACKUP,10k,manufacturer recommendation,power-control.md
+carrier,R149,2,passive,GND,10k,manufacturer recommendation,power-control.md
+carrier,R150,1,passive,5V_SYS,470,>=0.125W,power-control.md
+carrier,R150,2,passive,DISCHARGE_5V,470,>=0.125W,power-control.md
+carrier,R151,1,passive,1V8_IO,1k,>=0.125W,power-control.md
+carrier,R151,2,passive,DISCHARGE_1V8,1k,>=0.125W,power-control.md
+carrier,L14,1,passive,BLE_DCC,10uH,LQM18DN100M70L; 0603,power-control.md
+carrier,L14,2,passive,BLE_LC_MID,10uH,LQM18DN100M70L; 0603,power-control.md
+carrier,L15,1,passive,BLE_LC_MID,15nH,LQG15HS15NJ02D; 0402,power-control.md
+carrier,L15,2,passive,BLE_DEC4,15nH,LQG15HS15NJ02D; 0402,power-control.md
+carrier,Y1,1,passive,BLE_XL1,32.768kHz,ABS07-32.768KHZ-7-T,power-control.md
+carrier,Y1,2,passive,BLE_XL2,32.768kHz,ABS07-32.768KHZ-7-T,power-control.md
+carrier,C140,1,passive,3V3_AON,10uF,near U14;50V,power-control.md
+carrier,C140,2,passive,GND,10uF,near U14;50V,power-control.md
+carrier,C141,1,passive,3V3_AON,100nF,near U14;50V,power-control.md
+carrier,C141,2,passive,GND,100nF,near U14;50V,power-control.md
+carrier,C142,1,passive,BLE_DEC4,1uF,external; Raytac C14;6.3V,power-control.md
+carrier,C142,2,passive,GND,1uF,external; Raytac C14;6.3V,power-control.md
+carrier,C143,1,passive,BLE_XL1,9.1pF,C0G; tune CL,power-control.md
+carrier,C143,2,passive,GND,9.1pF,C0G; tune CL,power-control.md
+carrier,C144,1,passive,BLE_XL2,9.1pF,C0G; tune CL,power-control.md
+carrier,C144,2,passive,GND,9.1pF,C0G; tune CL,power-control.md
+carrier,C145,1,passive,3V3_AON,100nF,U15,power-control.md
+carrier,C145,2,passive,GND,100nF,U15,power-control.md
+carrier,C146,1,passive,3V3_AON,100nF,U16 VCCA,power-control.md
+carrier,C146,2,passive,GND,100nF,U16 VCCA,power-control.md
+carrier,C147,1,passive,1V8_IO,100nF,U16 VCCB,power-control.md
+carrier,C147,2,passive,GND,100nF,U16 VCCB,power-control.md
+carrier,C148,1,passive,3V3_AON,100nF,U17,power-control.md
+carrier,C148,2,passive,GND,100nF,U17,power-control.md
+carrier,C149,1,passive,3V3_AON,100nF,U18,power-control.md
+carrier,C149,2,passive,GND,100nF,U18,power-control.md

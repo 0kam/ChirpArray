@@ -1,0 +1,732 @@
+{
+  "revision": "A15-COST-DFM",
+  "manufacturing_ready": false,
+  "method": "Conservative copper pad bbox expanded by configured mask expansion versus via drill circle. Excludes intentional component PTH/NPTH. Does not model factory mask expansion/registration. Tent flags are not a guarantee of finished mask integrity.",
+  "boards": {
+    "carrier": {
+      "before": {
+        "via_count": 389,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 83,
+          "0.650/0.250": 2,
+          "0.500/0.250": 304
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.075,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [
+          {
+            "via_uuid": "13d4b21a-4e21-407c-a8f7-025849075731",
+            "via_mm": [
+              66.6,
+              9.9
+            ],
+            "pad": "JD3.4",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "373063c2-0691-47cf-93d1-88fca836a68f",
+            "via_mm": [
+              66.6,
+              18.9
+            ],
+            "pad": "JD7.4",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "4b4c29a5-f73f-4118-a8f7-8dfb1bcc53f8",
+            "via_mm": [
+              83.9,
+              71.4
+            ],
+            "pad": "JA4.3",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "4ca1cf5c-9035-4a0f-93b9-4d01206e8306",
+            "via_mm": [
+              64.1,
+              18.9
+            ],
+            "pad": "JD7.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "5f19b7f2-1574-4503-b431-6a94c73d9c5b",
+            "via_mm": [
+              53.6,
+              18.9
+            ],
+            "pad": "JD6.4",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "603c3af1-ea11-4d9f-9692-984fece8f748",
+            "via_mm": [
+              77.1,
+              9.9
+            ],
+            "pad": "JD4.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "694b6901-65f9-48ac-b784-0ad8faf3cc4c",
+            "via_mm": [
+              53.6,
+              9.9
+            ],
+            "pad": "JD2.4",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "6c8d9a78-99d4-45b1-b760-0569b02eaab3",
+            "via_mm": [
+              64.1,
+              9.9
+            ],
+            "pad": "JD3.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "707a7291-4c2d-4290-a075-5086bb18f411",
+            "via_mm": [
+              83.9,
+              41.4
+            ],
+            "pad": "JA1.3",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "721e2f8f-e2ae-46f1-94a8-cc585ca97706",
+            "via_mm": [
+              83.9,
+              61.4
+            ],
+            "pad": "JA3.3",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "7c43ea16-5176-4a6e-b080-33052adac09a",
+            "via_mm": [
+              48.0,
+              33.0
+            ],
+            "pad": "U10.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "98b7971b-9f57-4876-a0c7-adf6015ea329",
+            "via_mm": [
+              13.4,
+              49.0
+            ],
+            "pad": "J1.99",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "a0d41b97-cf4e-42ba-b408-874ee2f19030",
+            "via_mm": [
+              50.0,
+              42.95
+            ],
+            "pad": "Q1.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "ac355aac-3dc0-4488-aeb6-04b0ab429bba",
+            "via_mm": [
+              77.1,
+              18.9
+            ],
+            "pad": "JD8.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "ace1d2e7-2f1d-45eb-9958-df68c4a00cd1",
+            "via_mm": [
+              79.6,
+              9.9
+            ],
+            "pad": "JD4.4",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "b30a7878-6f05-4817-853c-00b1b8730839",
+            "via_mm": [
+              83.9,
+              51.4
+            ],
+            "pad": "JA2.3",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "c5c49bf0-2f57-465a-af3b-486ec9772580",
+            "via_mm": [
+              10.4,
+              49.0
+            ],
+            "pad": "J1.100",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "e213f926-4a56-4183-89fd-7eadf2541f53",
+            "via_mm": [
+              79.6,
+              18.9
+            ],
+            "pad": "JD8.4",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "e9e5b197-ff90-4a89-9680-34cc77df5cad",
+            "via_mm": [
+              51.1,
+              9.9
+            ],
+            "pad": "JD2.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "fbaf0e4e-461b-4acf-b306-1f3d0ba8517f",
+            "via_mm": [
+              59.0,
+              36.0
+            ],
+            "pad": "U9.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "fcee352b-2b0c-480b-92b3-b312bf197b61",
+            "via_mm": [
+              51.1,
+              18.9
+            ],
+            "pad": "JD6.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "23679a1a-1ec4-4e3d-8bf8-ae72d6deca68",
+            "via_mm": [
+              52.0,
+              32.4
+            ],
+            "pad": "U10.5",
+            "mask_bbox_to_hole_mm": 0.081155
+          },
+          {
+            "via_uuid": "ba0eae2a-095e-42e3-a540-6c1ee401d3e0",
+            "via_mm": [
+              52.4,
+              9.9
+            ],
+            "pad": "JD2.3",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "442107b3-1ebf-4cde-9b5f-e6406e362646",
+            "via_mm": [
+              58.0,
+              73.0
+            ],
+            "pad": "U8.1",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "a9206437-5f57-4410-b682-9fa685e61c2e",
+            "via_mm": [
+              78.4,
+              18.9
+            ],
+            "pad": "JD8.3",
+            "mask_bbox_to_hole_mm": 0.075
+          }
+        ],
+        "footprints_back_side": 0
+      },
+      "after": {
+        "via_count": 389,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 83,
+          "0.650/0.250": 2,
+          "0.500/0.250": 304
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.075,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [
+          {
+            "via_uuid": "13d4b21a-4e21-407c-a8f7-025849075731",
+            "via_mm": [
+              66.6,
+              9.9
+            ],
+            "pad": "JD3.4",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "373063c2-0691-47cf-93d1-88fca836a68f",
+            "via_mm": [
+              66.6,
+              18.9
+            ],
+            "pad": "JD7.4",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "4b4c29a5-f73f-4118-a8f7-8dfb1bcc53f8",
+            "via_mm": [
+              83.9,
+              71.4
+            ],
+            "pad": "JA4.3",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "4ca1cf5c-9035-4a0f-93b9-4d01206e8306",
+            "via_mm": [
+              64.1,
+              18.9
+            ],
+            "pad": "JD7.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "5f19b7f2-1574-4503-b431-6a94c73d9c5b",
+            "via_mm": [
+              53.6,
+              18.9
+            ],
+            "pad": "JD6.4",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "603c3af1-ea11-4d9f-9692-984fece8f748",
+            "via_mm": [
+              77.1,
+              9.9
+            ],
+            "pad": "JD4.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "694b6901-65f9-48ac-b784-0ad8faf3cc4c",
+            "via_mm": [
+              53.6,
+              9.9
+            ],
+            "pad": "JD2.4",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "6c8d9a78-99d4-45b1-b760-0569b02eaab3",
+            "via_mm": [
+              64.1,
+              9.9
+            ],
+            "pad": "JD3.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "707a7291-4c2d-4290-a075-5086bb18f411",
+            "via_mm": [
+              83.9,
+              41.4
+            ],
+            "pad": "JA1.3",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "721e2f8f-e2ae-46f1-94a8-cc585ca97706",
+            "via_mm": [
+              83.9,
+              61.4
+            ],
+            "pad": "JA3.3",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "7c43ea16-5176-4a6e-b080-33052adac09a",
+            "via_mm": [
+              48.0,
+              33.0
+            ],
+            "pad": "U10.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "98b7971b-9f57-4876-a0c7-adf6015ea329",
+            "via_mm": [
+              13.4,
+              49.0
+            ],
+            "pad": "J1.99",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "a0d41b97-cf4e-42ba-b408-874ee2f19030",
+            "via_mm": [
+              50.0,
+              42.95
+            ],
+            "pad": "Q1.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "ac355aac-3dc0-4488-aeb6-04b0ab429bba",
+            "via_mm": [
+              77.1,
+              18.9
+            ],
+            "pad": "JD8.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "ace1d2e7-2f1d-45eb-9958-df68c4a00cd1",
+            "via_mm": [
+              79.6,
+              9.9
+            ],
+            "pad": "JD4.4",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "b30a7878-6f05-4817-853c-00b1b8730839",
+            "via_mm": [
+              83.9,
+              51.4
+            ],
+            "pad": "JA2.3",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "c5c49bf0-2f57-465a-af3b-486ec9772580",
+            "via_mm": [
+              10.4,
+              49.0
+            ],
+            "pad": "J1.100",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "e213f926-4a56-4183-89fd-7eadf2541f53",
+            "via_mm": [
+              79.6,
+              18.9
+            ],
+            "pad": "JD8.4",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "e9e5b197-ff90-4a89-9680-34cc77df5cad",
+            "via_mm": [
+              51.1,
+              9.9
+            ],
+            "pad": "JD2.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "fbaf0e4e-461b-4acf-b306-1f3d0ba8517f",
+            "via_mm": [
+              59.0,
+              36.0
+            ],
+            "pad": "U9.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "fcee352b-2b0c-480b-92b3-b312bf197b61",
+            "via_mm": [
+              51.1,
+              18.9
+            ],
+            "pad": "JD6.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "23679a1a-1ec4-4e3d-8bf8-ae72d6deca68",
+            "via_mm": [
+              52.0,
+              32.4
+            ],
+            "pad": "U10.5",
+            "mask_bbox_to_hole_mm": 0.081155
+          },
+          {
+            "via_uuid": "ba0eae2a-095e-42e3-a540-6c1ee401d3e0",
+            "via_mm": [
+              52.4,
+              9.9
+            ],
+            "pad": "JD2.3",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "442107b3-1ebf-4cde-9b5f-e6406e362646",
+            "via_mm": [
+              58.0,
+              73.0
+            ],
+            "pad": "U8.1",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "a9206437-5f57-4410-b682-9fa685e61c2e",
+            "via_mm": [
+              78.4,
+              18.9
+            ],
+            "pad": "JD8.3",
+            "mask_bbox_to_hole_mm": 0.075
+          }
+        ],
+        "footprints_back_side": 0,
+        "drc": 0,
+        "erc": 0,
+        "unconnected": 0,
+        "parity": 0,
+        "pcba_components": 128,
+        "pcb_sha256": "5618f60ffdea651bfd64625a78b2afb329b560d5acf51e65ee96d54eb4e3d35e"
+      }
+    },
+    "PWR12": {
+      "before": {
+        "via_count": 70,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 51,
+          "0.500/0.250": 7,
+          "0.650/0.250": 12
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.0,
+        "contact_or_overlap_count": 2,
+        "less_than_0_10_mm": [
+          {
+            "via_uuid": "b2608357-784b-4633-b6d2-4006d1dc1860",
+            "via_mm": [
+              25.8,
+              11.5
+            ],
+            "pad": "C101.1",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "e05763a2-15b9-4346-800d-e287005bd451",
+            "via_mm": [
+              20.0,
+              20.0
+            ],
+            "pad": "C133.2",
+            "mask_bbox_to_hole_mm": 0.0
+          },
+          {
+            "via_uuid": "efe9d6d5-f422-4dc2-9fda-a3beb4204bf1",
+            "via_mm": [
+              10.0,
+              20.0
+            ],
+            "pad": "C131.2",
+            "mask_bbox_to_hole_mm": 0.0
+          },
+          {
+            "via_uuid": "6b523b0e-02e0-4350-b7d2-4166434b00ae",
+            "via_mm": [
+              21.78,
+              28.5
+            ],
+            "pad": "U102.4",
+            "mask_bbox_to_hole_mm": 0.08
+          }
+        ],
+        "footprints_back_side": 0
+      },
+      "after": {
+        "via_count": 70,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 51,
+          "0.500/0.250": 7,
+          "0.650/0.250": 12
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.075,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [
+          {
+            "via_uuid": "b2608357-784b-4633-b6d2-4006d1dc1860",
+            "via_mm": [
+              25.8,
+              11.5
+            ],
+            "pad": "C101.1",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "6b523b0e-02e0-4350-b7d2-4166434b00ae",
+            "via_mm": [
+              21.78,
+              28.5
+            ],
+            "pad": "U102.4",
+            "mask_bbox_to_hole_mm": 0.08
+          }
+        ],
+        "footprints_back_side": 0,
+        "drc": 0,
+        "erc": 0,
+        "unconnected": 0,
+        "parity": 0,
+        "pcba_components": 52,
+        "pcb_sha256": "5f428c46c7fd0b7fb788a0c3e455e4de90121c3ad8492101072e9ad64c86493c"
+      }
+    },
+    "PDM-mic": {
+      "before": {
+        "via_count": 17,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 17
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.175,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0
+      },
+      "after": {
+        "via_count": 17,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 17
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.175,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0,
+        "drc": 0,
+        "erc": 0,
+        "unconnected": 0,
+        "parity": 0,
+        "pcba_components": 4,
+        "pcb_sha256": "a189c65942e6f96d53765f66990c2adc109ab0f50ccc99686f24f38e29dd36d9"
+      }
+    },
+    "A-PUI": {
+      "before": {
+        "via_count": 23,
+        "via_sizes_diameter_drill_mm": {
+          "0.500/0.250": 23
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.075,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [
+          {
+            "via_uuid": "19f4d51d-fb36-4b08-876a-762dbcc9cd56",
+            "via_mm": [
+              7.0,
+              18.0
+            ],
+            "pad": "UA3.2",
+            "mask_bbox_to_hole_mm": 0.075
+          }
+        ],
+        "footprints_back_side": 0
+      },
+      "after": {
+        "via_count": 23,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 23
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.107391,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0,
+        "drc": 0,
+        "erc": 0,
+        "unconnected": 0,
+        "parity": 0,
+        "pcba_components": 20,
+        "pcb_sha256": "b7da9fe3077d94ff2321c04e4f00c0842c51ce9fe8d022cf5fd95047a5552d90"
+      }
+    },
+    "A-CMC": {
+      "before": {
+        "via_count": 22,
+        "via_sizes_diameter_drill_mm": {
+          "0.500/0.250": 22
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.075,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [
+          {
+            "via_uuid": "1cd564ff-13d4-4d76-b6d0-f50bb5af6fa4",
+            "via_mm": [
+              7.0,
+              18.0
+            ],
+            "pad": "UA3.2",
+            "mask_bbox_to_hole_mm": 0.075
+          },
+          {
+            "via_uuid": "91827942-86c1-44f8-87c9-16b0560fba32",
+            "via_mm": [
+              16.0,
+              8.4
+            ],
+            "pad": "UA1.5",
+            "mask_bbox_to_hole_mm": 0.081155
+          }
+        ],
+        "footprints_back_side": 0
+      },
+      "after": {
+        "via_count": 22,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 22
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.107391,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0,
+        "drc": 0,
+        "erc": 0,
+        "unconnected": 0,
+        "parity": 0,
+        "pcba_components": 20,
+        "pcb_sha256": "4b737a86c7e38e03894ee865d8c43207db4ce85be4029ccd0482264a33c11e18"
+      }
+    },
+    "A-EM272": {
+      "before": {
+        "via_count": 24,
+        "via_sizes_diameter_drill_mm": {
+          "0.500/0.250": 24
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.1,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0
+      },
+      "after": {
+        "via_count": 24,
+        "via_sizes_diameter_drill_mm": {
+          "0.600/0.300": 24
+        },
+        "all_vias_tented_top_bottom": true,
+        "minimum_mask_bbox_to_via_hole_mm": 0.11,
+        "contact_or_overlap_count": 0,
+        "less_than_0_10_mm": [],
+        "footprints_back_side": 0,
+        "drc": 0,
+        "erc": 0,
+        "unconnected": 0,
+        "parity": 0,
+        "pcba_components": 17,
+        "pcb_sha256": "b900580ba4c0e3af8adeb0a3d0d48690b156547e84b974082618bd16eccb2c08"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-09-24 JST",
+  "source": "JLCPCB live part-detail UI, no reservation",
+  "parts": [
+    {
+      "mpn": "SN74AXC4T245PWR",
+      "jlc_id": "C2867798",
+      "stock": 3977,
+      "available": 3949,
+      "assembly": "Economic and Standard",
+      "msl": 1,
+      "class": "Extended",
+      "unit_usd_quantity_1": 0.3114,
+      "url": "https://jlcpcb.com/partdetail/TexasInstruments-SN74AXC4T245PWR/C2867798"
+    },
+    {
+      "mpn": "M50-3600542",
+      "jlc_id": "C7297889",
+      "stock": 125,
+      "available": 125,
+      "assembly": "Economic and Standard",
+      "msl": 1,
+      "class": "Extended",
+      "unit_usd_quantity_1": 1.8826,
+      "unit_usd_quantity_10": 1.5789,
+      "url": "https://jlcpcb.com/partdetail/Harwin-M503600542/C7297889"
+    }
+  ],
+  "new_passives": "C29/C30 and R21-R24 reuse existing MPNs; no new feeder MPN",
+  "pricing": "Two new Extended MPNs; nominal $6 additional feeder fee per carrier order if $3/MPN applies. PCB area +11.11%; actual panel/assembly/fixture/shipping cost not re-quoted.",
+  "order_ready": false
+}

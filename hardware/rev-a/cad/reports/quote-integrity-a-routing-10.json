@@ -1,0 +1,139 @@
+{
+  "revision": "A-routing-10",
+  "status": "QUOTE_ONLY_NOT_RELEASED",
+  "boards": 6,
+  "ERC_sheets": 14,
+  "schematic_components": 250,
+  "electrical_pads": 910,
+  "PCB_and_source_hashes_match": true,
+  "ZIP_integrity": true,
+  "ZIP_contents_match_exported_Gerbers_and_drills": true,
+  "BOM_CPL_ref_sets_match": true,
+  "DRC_all_severities_and_parity_zero": true,
+  "ERC_configured_checks_zero": true,
+  "ERC_ignored_checks": {
+    "carrier": [
+      {
+        "description": "Global label only appears once in the schematic",
+        "key": "single_global_label"
+      },
+      {
+        "description": "Four connection points are joined together",
+        "key": "four_way_junction"
+      },
+      {
+        "description": "SPICE model issue",
+        "key": "simulation_model_issue"
+      },
+      {
+        "description": "Assigned footprint doesn't match footprint filters",
+        "key": "footprint_filter"
+      }
+    ],
+    "PWR12": [
+      {
+        "description": "Global label only appears once in the schematic",
+        "key": "single_global_label"
+      },
+      {
+        "description": "Four connection points are joined together",
+        "key": "four_way_junction"
+      },
+      {
+        "description": "SPICE model issue",
+        "key": "simulation_model_issue"
+      },
+      {
+        "description": "Assigned footprint doesn't match footprint filters",
+        "key": "footprint_filter"
+      }
+    ],
+    "PDM-mic": [
+      {
+        "description": "Global label only appears once in the schematic",
+        "key": "single_global_label"
+      },
+      {
+        "description": "Four connection points are joined together",
+        "key": "four_way_junction"
+      },
+      {
+        "description": "SPICE model issue",
+        "key": "simulation_model_issue"
+      },
+      {
+        "description": "Assigned footprint doesn't match footprint filters",
+        "key": "footprint_filter"
+      }
+    ],
+    "A-PUI": [
+      {
+        "description": "Global label only appears once in the schematic",
+        "key": "single_global_label"
+      },
+      {
+        "description": "Four connection points are joined together",
+        "key": "four_way_junction"
+      },
+      {
+        "description": "SPICE model issue",
+        "key": "simulation_model_issue"
+      },
+      {
+        "description": "Assigned footprint doesn't match footprint filters",
+        "key": "footprint_filter"
+      }
+    ],
+    "A-CMC": [
+      {
+        "description": "Global label only appears once in the schematic",
+        "key": "single_global_label"
+      },
+      {
+        "description": "Four connection points are joined together",
+        "key": "four_way_junction"
+      },
+      {
+        "description": "SPICE model issue",
+        "key": "simulation_model_issue"
+      },
+      {
+        "description": "Assigned footprint doesn't match footprint filters",
+        "key": "footprint_filter"
+      }
+    ],
+    "A-EM272": [
+      {
+        "description": "Global label only appears once in the schematic",
+        "key": "single_global_label"
+      },
+      {
+        "description": "Four connection points are joined together",
+        "key": "four_way_junction"
+      },
+      {
+        "description": "SPICE model issue",
+        "key": "simulation_model_issue"
+      },
+      {
+        "description": "Assigned footprint doesn't match footprint filters",
+        "key": "footprint_filter"
+      }
+    ]
+  },
+  "manifest_sha256": "3cad69847412b81ffe79802bcd780f326211b50879c7b4e00e532dd5a5cab1e3",
+  "order_placed": false,
+  "supplier_metadata_update": {
+    "only_BOM_supplier_ID_fields_changed": true,
+    "changed_rows_by_board": {
+      "carrier": 5,
+      "PWR12": 4,
+      "PDM-mic": 1,
+      "A-PUI": 0,
+      "A-CMC": 0,
+      "A-EM272": 0
+    },
+    "quote_BOM_supplier_IDs": 18,
+    "PCB_ZIP_CPL_and_sources_unchanged": true
+  }
+}

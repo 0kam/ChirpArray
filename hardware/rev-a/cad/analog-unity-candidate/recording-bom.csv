@@ -1,0 +1,64 @@
+board,reference,value,mpn,footprint,source,sheet,dnp,pcb_feature
+A-PUI,JA0,Cable to carrier JA1..4,BM04B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,A-PUI,False,False
+A-PUI,UA2,TPS7A2033PDBVR,TPS7A2033PDBVR,Package_TO_SOT_SMD:SOT-23-5,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,A-PUI,False,False
+A-PUI,C1,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,A-PUI,False,False
+A-PUI,C2,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,A-PUI,False,False
+A-PUI,UA3,TPS7A2030PDBVR,TPS7A2030PDBVR,Package_TO_SOT_SMD:SOT-23-5,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,A-PUI,False,False
+A-PUI,C3,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,A-PUI,False,False
+A-PUI,C4,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,A-PUI,False,False
+A-PUI,R1,100,RC0603FR-07100RL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-PUI,False,False
+A-PUI,C5,47uF,CC1210MKX7R6BB476,Capacitor_SMD:C_1210_3225Metric,https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V,A-PUI,False,False
+A-PUI,RL1,2.2k,RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-PUI,False,False
+A-PUI,MA1,AOM-5024L-HD-R,AOM-5024L-HD-R,ChirpArray:ECM_Lead_Wire_Pads,https://puiaudio.com/file/specs-AOM-5024L-HD-R.pdf,A-PUI,False,False
+A-PUI,C6,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,A-PUI,False,False
+A-PUI,R2,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-PUI,False,False
+A-PUI,UA1,OPA376AIDBVR,OPA376AIDBVR,Package_TO_SOT_SMD:SOT-23-5,https://www.ti.com/lit/ds/symlink/opa376.pdf,A-PUI,False,False
+A-PUI,R3,100,RC0603FR-07100RL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-PUI,False,False
+A-PUI,R4,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-PUI,False,False
+A-PUI,R5,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-PUI,False,False
+A-PUI,C7,47uF,CC1210MKX7R6BB476,Capacitor_SMD:C_1210_3225Metric,https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V,A-PUI,False,False
+A-PUI,R6,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-PUI,False,False
+A-PUI,R7,0,0603WAF0000T5E,Resistor_SMD:R_0603_1608Metric,https://jlcpcb.com/partdetail/C21189,A-PUI,False,False
+A-PUI,JP1,Optional bypass; R7 sets gain,PCB solder bridge,Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm,,A-PUI,False,True
+A-PUI,C8,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,A-PUI,False,False
+A-CMC,JA0,Cable to carrier JA1..4,BM04B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,A-CMC,False,False
+A-CMC,UA2,TPS7A2033PDBVR,TPS7A2033PDBVR,Package_TO_SOT_SMD:SOT-23-5,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,A-CMC,False,False
+A-CMC,C1,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,A-CMC,False,False
+A-CMC,C2,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,A-CMC,False,False
+A-CMC,UA3,TPS7A0220PDBVR,TPS7A0220PDBVR,Package_TO_SOT_SMD:SOT-23-5,https://www.ti.com/lit/ds/symlink/tps7a02.pdf,A-CMC,False,False
+A-CMC,C3,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,A-CMC,False,False
+A-CMC,C4,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,A-CMC,False,False
+A-CMC,R1,100,RC0603FR-07100RL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-CMC,False,False
+A-CMC,C5,47uF,CC1210MKX7R6BB476,Capacitor_SMD:C_1210_3225Metric,https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V,A-CMC,False,False
+A-CMC,RL1,2.2k,RC0603FR-072K2L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-CMC,False,False
+A-CMC,MA1,CMC-6035-130T,CMC-6035-130T,ChirpArray:ECM_Lead_Wire_Pads,https://www.sameskydevices.com/product/audio/microphones/electret-condenser-microphones/cmc-6035-130t,A-CMC,False,False
+A-CMC,C6,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,A-CMC,False,False
+A-CMC,R2,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-CMC,False,False
+A-CMC,UA1,OPA376AIDBVR,OPA376AIDBVR,Package_TO_SOT_SMD:SOT-23-5,https://www.ti.com/lit/ds/symlink/opa376.pdf,A-CMC,False,False
+A-CMC,R3,100,RC0603FR-07100RL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-CMC,False,False
+A-CMC,R4,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-CMC,False,False
+A-CMC,R5,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-CMC,False,False
+A-CMC,C7,47uF,CC1210MKX7R6BB476,Capacitor_SMD:C_1210_3225Metric,https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V,A-CMC,False,False
+A-CMC,R6,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-CMC,False,False
+A-CMC,R7,0,0603WAF0000T5E,Resistor_SMD:R_0603_1608Metric,https://jlcpcb.com/partdetail/C21189,A-CMC,False,False
+A-CMC,JP1,Optional bypass; R7 sets gain,PCB solder bridge,Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm,,A-CMC,False,True
+A-CMC,C8,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,A-CMC,False,False
+A-EM272,JA0,Cable to carrier JA1..4,BM04B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,A-EM272,False,False
+A-EM272,UA2,TPS7A2033PDBVR,TPS7A2033PDBVR,Package_TO_SOT_SMD:SOT-23-5,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,A-EM272,False,False
+A-EM272,C1,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,A-EM272,False,False
+A-EM272,C2,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,A-EM272,False,False
+A-EM272,R1,100,RC0603FR-07100RL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-EM272,False,False
+A-EM272,C5,47uF,CC1210MKX7R6BB476,Capacitor_SMD:C_1210_3225Metric,https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V,A-EM272,False,False
+A-EM272,RL1,3.9k,RC0603FR-073K9L,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-EM272,False,False
+A-EM272,MA1,EM272J,EM272J,ChirpArray:ECM_Lead_Wire_Pads,https://www.primocorp.co.jp/product-corp/fileview/11/EM272J.pdf,A-EM272,False,False
+A-EM272,C6,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,A-EM272,False,False
+A-EM272,R2,100k,RC0603FR-07100KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-EM272,False,False
+A-EM272,UA1,OPA376AIDBVR,OPA376AIDBVR,Package_TO_SOT_SMD:SOT-23-5,https://www.ti.com/lit/ds/symlink/opa376.pdf,A-EM272,False,False
+A-EM272,R3,100,RC0603FR-07100RL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-EM272,False,False
+A-EM272,R4,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-EM272,False,False
+A-EM272,R5,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-EM272,False,False
+A-EM272,C7,47uF,CC1210MKX7R6BB476,Capacitor_SMD:C_1210_3225Metric,https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V,A-EM272,False,False
+A-EM272,R6,10k,RC0603FR-0710KL,Resistor_SMD:R_0603_1608Metric,https://www.yageo.com/en/Product/Index/rchip/rc,A-EM272,False,False
+A-EM272,R7,0,0603WAF0000T5E,Resistor_SMD:R_0603_1608Metric,https://jlcpcb.com/partdetail/C21189,A-EM272,False,False
+A-EM272,JP1,Optional bypass; R7 sets gain,PCB solder bridge,Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm,,A-EM272,False,True
+A-EM272,C8,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,A-EM272,False,False

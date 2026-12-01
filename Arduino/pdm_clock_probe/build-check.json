@@ -1,0 +1,15 @@
+{
+  "date": "2026-09-24",
+  "fqbn": "SPRESENSE:spresense:spresense:Memory=768",
+  "arduino_core": "3.4.7",
+  "cli": "1.4.1",
+  "compile_passed": true,
+  "cli_reported_size_bytes": 358816,
+  "flashed": false,
+  "hardware_tested": false,
+  "sha256": {
+    "Arduino/pdm_clock_probe/pdm_clock_probe.ino": "5b08e4c5ee0c42d7dadfd1373b1473623f02915a732221cba1ba0a2a85f0e6b9",
+    "/Users/okamoto/Library/Arduino15/packages/SPRESENSE/hardware/spresense/3.4.7/libraries/Audio/Audio.cpp": "082d76cbd029f2d267447811df0b4a5a36d8af592b829b9f4300dd5dde06dbba",
+    "/Users/okamoto/Library/Arduino15/packages/SPRESENSE/hardware/spresense/3.4.7/libraries/Audio/Audio.h": "347f46c2dbad1b36e34404af97ba39a82d0e36d72d549fbf508fe1e5579ea072"
+  }
+}

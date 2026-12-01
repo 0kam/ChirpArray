@@ -1,0 +1,52 @@
+{
+  "source_commit": "4c12b9d1164641708699f168da94a9fb41533ed1",
+  "source_repository": "https://github.com/sonydevworld/spresense-hw-design-files",
+  "main_dimensions_mm": [
+    20.6,
+    50.0
+  ],
+  "main_mounting_holes_top_view_mm": [
+    [
+      2,
+      2
+    ],
+    [
+      18.6,
+      2
+    ],
+    [
+      2,
+      48
+    ],
+    [
+      18.6,
+      48
+    ]
+  ],
+  "main_connector_center_bottom_origin_mm": [
+    4.9,
+    20.9
+  ],
+  "main_connector_center_top_origin_mm": [
+    4.9,
+    29.1
+  ],
+  "DXF_resist_rows": {
+    "x_mm": [
+      3.5,
+      6.3
+    ],
+    "y_first_last_mm": [
+      11.1,
+      30.7
+    ],
+    "pads_each_row": 50,
+    "pitch_mm": 0.4
+  },
+  "files": {
+    "main-a.dxf": "0829bad6e08b0d35fdb6a92fd93bde53b92509679cab0f93efbc0cbc9e550865",
+    "main-b.dxf": "9a5a2970468d10290bbb1f50db088494577fa006fde4f8873ac582a45f025f5f",
+    "ext-dim.pdf": "726ecbe83420bf76ba0e6731bbbad575e42b55d4e61d2ef5302c8a09217f3131"
+  },
+  "limits": "Nominal 2D dimensions; mechanical tolerance stack and actual mating unverified."
+}

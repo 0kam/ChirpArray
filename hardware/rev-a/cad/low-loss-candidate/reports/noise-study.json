@@ -1,0 +1,291 @@
+{
+  "status": "ANALYTICAL_BUDGET_NOT_MEASURED",
+  "boards_unchanged": true,
+  "source_BOM_sha256": "7cd99d58028968d1105a461aeb57bc41f5058e28980df5ce635d545c62beca26",
+  "ADC_PGA0_input_noise_Vrms_A_20_to_20k": 1.0062305898749054e-05,
+  "microphones": {
+    "PUI": {
+      "gain_1k_dB": -0.38581131103571376,
+      "electronics_noise_at_ADC_Vrms_A_20_to_20k": {
+        "OPA_voltage_white": 8.174649353595917e-07,
+        "OPA_current_white": 4.695158651696417e-10,
+        "R2_100k": 9.525972375803249e-08,
+        "R4_R5_parallel": 6.813603256481479e-12,
+        "R3_100_RA_1k": 4.6386676345800887e-07,
+        "U11_20ohm_model": 6.267728377401592e-08
+      },
+      "electronics_total_at_ADC_Vrms_A_20_to_20k": 9.467969012131312e-07,
+      "electronics_noise_at_ADC_Vrms_A_20_to_8k": {
+        "OPA_voltage_white": 6.695184209059602e-07,
+        "OPA_current_white": 3.846424032481925e-10,
+        "R2_100k": 7.803981016717134e-08,
+        "R4_R5_parallel": 6.772833526753728e-12,
+        "R3_100_RA_1k": 3.7991518601901783e-07,
+        "U11_20ohm_model": 5.127834015773969e-08
+      },
+      "electronics_noise_at_ADC_Vrms_A_20_to_20k_85C": {
+        "OPA_voltage_white": 8.174649353595917e-07,
+        "OPA_current_white": 4.695158651696417e-10,
+        "R2_100k": 1.044057430758384e-07,
+        "R4_R5_parallel": 7.467786835324738e-12,
+        "R3_100_RA_1k": 5.084032602281597e-07,
+        "U11_20ohm_model": 6.869501745589054e-08
+      },
+      "microphone_noise_at_ADC_Vrms_A_1k_gain_approximation": 6.03544691536273e-06,
+      "gain_sensitivity": [
+        {
+          "PGA_dB": 0,
+          "ADC_nominal_fullscale_input_Vrms": 0.31819805153394637,
+          "nominal_sine_fullscale_SPL": 108.43976162990278,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 74.19740112285771,
+          "fixed_ADC_input_noise_SNR_dBA": 74.19740112285771
+        },
+        {
+          "PGA_dB": 6,
+          "ADC_nominal_fullscale_input_Vrms": 0.1594768011938868,
+          "nominal_sine_fullscale_SPL": 102.43976162990278,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 77.63764348403708,
+          "fixed_ADC_input_noise_SNR_dBA": 74.19740112285771
+        },
+        {
+          "PGA_dB": 9,
+          "ADC_nominal_fullscale_input_Vrms": 0.11290092911227942,
+          "nominal_sine_fullscale_SPL": 99.43976162990278,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 78.61844195054417,
+          "fixed_ADC_input_noise_SNR_dBA": 74.19740112285771
+        },
+        {
+          "PGA_dB": 12,
+          "ADC_nominal_fullscale_input_Vrms": 0.07992773681809061,
+          "nominal_sine_fullscale_SPL": 96.43976162990278,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 79.20823288566173,
+          "fixed_ADC_input_noise_SNR_dBA": 74.19740112285771
+        },
+        {
+          "PGA_dB": 15,
+          "ADC_nominal_fullscale_input_Vrms": 0.056584504335732096,
+          "nominal_sine_fullscale_SPL": 93.43976162990278,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 79.53697453192979,
+          "fixed_ADC_input_noise_SNR_dBA": 74.19740112285771
+        }
+      ]
+    },
+    "CMC": {
+      "gain_1k_dB": -0.38581131103571376,
+      "electronics_noise_at_ADC_Vrms_A_20_to_20k": {
+        "OPA_voltage_white": 8.174649353595917e-07,
+        "OPA_current_white": 4.695158651696417e-10,
+        "R2_100k": 9.525972375803249e-08,
+        "R4_R5_parallel": 6.813603256481479e-12,
+        "R3_100_RA_1k": 4.6386676345800887e-07,
+        "U11_20ohm_model": 6.267728377401592e-08
+      },
+      "electronics_total_at_ADC_Vrms_A_20_to_20k": 9.467969012131312e-07,
+      "electronics_noise_at_ADC_Vrms_A_20_to_8k": {
+        "OPA_voltage_white": 6.695184209059602e-07,
+        "OPA_current_white": 3.846424032481925e-10,
+        "R2_100k": 7.803981016717134e-08,
+        "R4_R5_parallel": 6.772833526753728e-12,
+        "R3_100_RA_1k": 3.7991518601901783e-07,
+        "U11_20ohm_model": 5.127834015773969e-08
+      },
+      "electronics_noise_at_ADC_Vrms_A_20_to_20k_85C": {
+        "OPA_voltage_white": 8.174649353595917e-07,
+        "OPA_current_white": 4.695158651696417e-10,
+        "R2_100k": 1.044057430758384e-07,
+        "R4_R5_parallel": 7.467786835324738e-12,
+        "R3_100_RA_1k": 5.084032602281597e-07,
+        "U11_20ohm_model": 6.869501745589054e-08
+      },
+      "microphone_noise_at_ADC_Vrms_A_1k_gain_approximation": 2.402754694500888e-06,
+      "gain_sensitivity": [
+        {
+          "PGA_dB": 0,
+          "ADC_nominal_fullscale_input_Vrms": 0.31819805153394637,
+          "nominal_sine_fullscale_SPL": 126.43976162990278,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 57.283183226286994,
+          "fixed_ADC_input_noise_SNR_dBA": 57.283183226286994
+        },
+        {
+          "PGA_dB": 6,
+          "ADC_nominal_fullscale_input_Vrms": 0.1594768011938868,
+          "nominal_sine_fullscale_SPL": 120.43976162990278,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 62.54879951842737,
+          "fixed_ADC_input_noise_SNR_dBA": 57.283183226286994
+        },
+        {
+          "PGA_dB": 9,
+          "ADC_nominal_fullscale_input_Vrms": 0.11290092911227942,
+          "nominal_sine_fullscale_SPL": 117.43976162990278,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 64.73252970367338,
+          "fixed_ADC_input_noise_SNR_dBA": 57.283183226286994
+        },
+        {
+          "PGA_dB": 12,
+          "ADC_nominal_fullscale_input_Vrms": 0.07992773681809061,
+          "nominal_sine_fullscale_SPL": 114.43976162990278,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 66.45538958341919,
+          "fixed_ADC_input_noise_SNR_dBA": 57.283183226286994
+        },
+        {
+          "PGA_dB": 15,
+          "ADC_nominal_fullscale_input_Vrms": 0.056584504335732096,
+          "nominal_sine_fullscale_SPL": 111.43976162990278,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 67.67037451338128,
+          "fixed_ADC_input_noise_SNR_dBA": 57.283183226286994
+        }
+      ]
+    },
+    "EM272": {
+      "gain_1k_dB": -0.5291040043695671,
+      "electronics_noise_at_ADC_Vrms_A_20_to_20k": {
+        "OPA_voltage_white": 8.174649353595917e-07,
+        "OPA_current_white": 8.183959034889639e-10,
+        "R2_100k": 1.6604373459626722e-07,
+        "R4_R5_parallel": 1.1672881828124774e-11,
+        "R3_100_RA_1k": 4.6386676345800887e-07,
+        "U11_20ohm_model": 6.267728377401592e-08
+      },
+      "electronics_total_at_ADC_Vrms_A_20_to_20k": 9.56514991200632e-07,
+      "electronics_noise_at_ADC_Vrms_A_20_to_8k": {
+        "OPA_voltage_white": 6.695184209059602e-07,
+        "OPA_current_white": 6.703366372873025e-10,
+        "R2_100k": 1.360041001563966e-07,
+        "R4_R5_parallel": 1.1600517765100976e-11,
+        "R3_100_RA_1k": 3.7991518601901783e-07,
+        "U11_20ohm_model": 5.127834015773969e-08
+      },
+      "electronics_noise_at_ADC_Vrms_A_20_to_20k_85C": {
+        "OPA_voltage_white": 8.174649353595917e-07,
+        "OPA_current_white": 8.183959034889639e-10,
+        "R2_100k": 1.8198582580026357e-07,
+        "R4_R5_parallel": 1.2793611539305464e-11,
+        "R3_100_RA_1k": 5.084032602281597e-07,
+        "U11_20ohm_model": 6.869501745589054e-08
+      },
+      "microphone_noise_at_ADC_Vrms_A_1k_gain_approximation": 3.745801849779769e-06,
+      "gain_sensitivity": [
+        {
+          "PGA_dB": 0,
+          "ADC_nominal_fullscale_input_Vrms": 0.31819805153394637,
+          "nominal_sine_fullscale_SPL": 112.58305432323662,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 70.81898599474138,
+          "fixed_ADC_input_noise_SNR_dBA": 70.81898599474138
+        },
+        {
+          "PGA_dB": 6,
+          "ADC_nominal_fullscale_input_Vrms": 0.1594768011938868,
+          "nominal_sine_fullscale_SPL": 106.58305432323662,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 75.40936163997172,
+          "fixed_ADC_input_noise_SNR_dBA": 70.81898599474138
+        },
+        {
+          "PGA_dB": 9,
+          "ADC_nominal_fullscale_input_Vrms": 0.11290092911227942,
+          "nominal_sine_fullscale_SPL": 103.58305432323662,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 77.04726302562884,
+          "fixed_ADC_input_noise_SNR_dBA": 70.81898599474138
+        },
+        {
+          "PGA_dB": 12,
+          "ADC_nominal_fullscale_input_Vrms": 0.07992773681809061,
+          "nominal_sine_fullscale_SPL": 100.58305432323662,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 78.18009256926726,
+          "fixed_ADC_input_noise_SNR_dBA": 70.81898599474138
+        },
+        {
+          "PGA_dB": 15,
+          "ADC_nominal_fullscale_input_Vrms": 0.056584504335732096,
+          "nominal_sine_fullscale_SPL": 97.58305432323662,
+          "optimistic_fixed_ADC_output_noise_SNR_dBA": 78.88266606906335,
+          "fixed_ADC_input_noise_SNR_dBA": 70.81898599474138
+        }
+      ]
+    }
+  },
+  "assumptions": [
+    "A-weighting normalized at 1kHz; midpoint integration, independently repeated at half step.",
+    "OPA376 1kHz typical densities are held white over the band; 1/f excess is omitted.",
+    "Unity feedback R7=0 means no R6 feedback voltage-noise gain. R4/R5 and R2 coupling are included.",
+    "Microphone A-weighted noise is multiplied by the 1kHz gain; its unknown noise spectrum is not reconstructed.",
+    "ADC 90dBA and 50k are typical, PGA0 at 48kHz with 20Hz-20kHz bandwidth.",
+    "20Hz-8kHz electronics integrals are given separately; no total 16kHz system SNR is inferred.",
+    "Nonzero PGA rows are sensitivity scenarios, not guaranteed bounds or achieved SNR.",
+    "LDO/bias rail noise, ADC preamplifier split, EMI, leakage shot noise, dielectric noise and microphonics are omitted."
+  ],
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/opa376.pdf",
+    "https://www.sony-semicon.com/files/62/pdf/p-28_CXD5247GF_technical_manual_rev1p3.pdf",
+    "https://ws-bos.comsol.com/blogs/computing-transient-sound-pressure-levels-in-comsol/"
+  ],
+  "DC_sensitivity": {
+    "rows": [
+      {
+        "capacitor_test": "initial_test",
+        "each_cap_IR_ohm": 100000000.0,
+        "assumed_ADC_DC_ohm": 50000,
+        "positive_DC_shift_V": 0.003261721850269025
+      },
+      {
+        "capacitor_test": "initial_test",
+        "each_cap_IR_ohm": 100000000.0,
+        "assumed_ADC_DC_ohm": 500000,
+        "positive_DC_shift_V": 0.03232657635180224
+      },
+      {
+        "capacitor_test": "initial_test",
+        "each_cap_IR_ohm": 100000000.0,
+        "assumed_ADC_DC_ohm": 1000000,
+        "positive_DC_shift_V": 0.06401931193640922
+      },
+      {
+        "capacitor_test": "endurance_test",
+        "each_cap_IR_ohm": 25000000.0,
+        "assumed_ADC_DC_ohm": 50000,
+        "positive_DC_shift_V": 0.005492766888957939
+      },
+      {
+        "capacitor_test": "endurance_test",
+        "each_cap_IR_ohm": 25000000.0,
+        "assumed_ADC_DC_ohm": 500000,
+        "positive_DC_shift_V": 0.05302648737414527
+      },
+      {
+        "capacitor_test": "endurance_test",
+        "each_cap_IR_ohm": 25000000.0,
+        "assumed_ADC_DC_ohm": 1000000,
+        "positive_DC_shift_V": 0.10212540681870368
+      },
+      {
+        "capacitor_test": "moisture_test",
+        "each_cap_IR_ohm": 12500000.0,
+        "assumed_ADC_DC_ohm": 50000,
+        "positive_DC_shift_V": 0.008446384996270493
+      },
+      {
+        "capacitor_test": "moisture_test",
+        "each_cap_IR_ohm": 12500000.0,
+        "assumed_ADC_DC_ohm": 500000,
+        "positive_DC_shift_V": 0.07883384411429249
+      },
+      {
+        "capacitor_test": "moisture_test",
+        "each_cap_IR_ohm": 12500000.0,
+        "assumed_ADC_DC_ohm": 1000000,
+        "positive_DC_shift_V": 0.1467957041000676
+      }
+    ],
+    "initial_source_V": 1.65,
+    "ADC_bias_V": 0.9,
+    "status": "PARTIAL_SENSITIVITY_NOT_DC_QUALIFICATION",
+    "source": "https://datasheet.ciiva.com/25788/cl10b105kp8nnnc-25788304.pdf",
+    "limitations": [
+      "Manufacturer-authored two-page CL10B105KP8NNNC sheet hosted by a third party; revision not shown.",
+      "Initial/endurance/moisture IR test criteria are not interchangeable operating-temperature limits.",
+      "Resistance model extrapolates rated-voltage insulation tests to the low working voltage.",
+      "50nA U11 and 0.3nA U24 use their specified test conditions, not guaranteed actual-bias leakage.",
+      "CF, PCB leakage, ADC intrinsic offset and temperature/contamination effects are omitted.",
+      "ADC DC resistance is an independent sensitivity variable, not its 50kohm typical AC impedance."
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+﻿board,reference,value,mpn,footprint,source,sheet
+PDM-MP34,JD0,Cable to carrier JD1..8,BM06B-GHS-TBT(LF)(SN),Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,PDM-MP34
+PDM-MP34,UD1,MP34DT06JTR,MP34DT06JTR,ChirpArray:MP34DT06J_ST_Fig12,https://www.st.com/resource/en/datasheet/mp34dt06j.pdf,PDM-MP34
+PDM-MP34,CD1,1uF,CL10B105KP8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do,PDM-MP34
+PDM-MP34,CD2,100nF,CL10B104KB8NNNC,Capacitor_SMD:C_0603_1608Metric,https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do,PDM-MP34
+PDM-MP34,RD0,100,0603WAF1000T5E,Resistor_SMD:R_0603_1608Metric,https://jlcpcb.com/partdetail/C22775,PDM-MP34

@@ -1,0 +1,49 @@
+{
+  "revision": "A19-LDO-ENABLE-STUDY",
+  "status": "PASSIVE_BIAS_ONLY",
+  "netlist_sha256": "4d78dfe051825c94e41ebaa62f5b61dccf6c3faf7a270b0e85899d76deddf5c0",
+  "boards": {
+    "A-PUI": {
+      "nominal_bias_source_V": 3.0,
+      "no_capsule_filter_V": 2.9702970297029703,
+      "extra_filter_drop_mV": 29.70297029702973,
+      "added_nominal_current_mA": 0.297029702970297,
+      "cap_upper_F": 6.623999999999999e-05,
+      "passive_tau_upper_s": 0.6824044799999999,
+      "residual_after_10s_upper_V": 1.297004363423226e-06
+    },
+    "A-CMC": {
+      "nominal_bias_source_V": 2.0,
+      "no_capsule_filter_V": 1.9801980198019802,
+      "extra_filter_drop_mV": 19.80198019801982,
+      "added_nominal_current_mA": 0.198019801980198,
+      "cap_upper_F": 6.623999999999999e-05,
+      "passive_tau_upper_s": 0.6824044799999999,
+      "residual_after_10s_upper_V": 8.64669575615484e-07
+    }
+  },
+  "design_delay_after_EN_LOW_before_AN_PWR_LOW_s": 10,
+  "assumptions": [
+    "EN LOW stops the bias LDO from sourcing current while 5V_AN is held.",
+    "No capacitor exceeds its nominal value times 1.20 tolerance and 1.15 temperature allocation.",
+    "The microphone may be absent, so its draw is zero.",
+    "The R1+R9 series value times both bias capacitors overestimates a passive two-node slow time constant."
+  ],
+  "EM272_path": {
+    "switch": "UA3 TPS22918DBVR",
+    "maximum_RON_ohm_at_5V_105C": 0.079,
+    "maximum_extra_drop_mV_at_mic_max_0p6mA": 0.04739999999999999,
+    "maximum_QOD_ohm_at_VIN_5V": 30,
+    "C5_upper_F": 6.485999999999999e-05,
+    "tau_upper_s": 0.008561519999999998,
+    "residual_after_0p1s_at_initial_5V_V": 4.229968031399037e-05,
+    "CT": "no-connect allowed by datasheet",
+    "conditions": "RPD maximum is specified for VIN=5V with ON=0V; not an all-VIN bound."
+  },
+  "excluded": [
+    "OPA input clamp, C6 charge transfer, amplifier output and VREF dynamics.",
+    "Full LDO output discharge under all transients and the 5V_AN QOD stage.",
+    "Bias-voltage-dependent microphone sensitivity and actual microphone current.",
+    "Unexpected battery interruption or powered microphone hot-plug."
+  ]
+}

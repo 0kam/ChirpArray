@@ -1,0 +1,74 @@
+{
+  "revision": "A18-LOW-LOSS-STUDY",
+  "status": "CONDITIONAL_PROTOTYPE_BUDGET_NOT_HARDWARE_PASS",
+  "source_netlist_sha256": "0368ff290fa4a4d2a4cc1fbf198dc642906cce47e83e6cf4c8f820ffc34d08de",
+  "inherited_DC_ideal_margins_V": {
+    "A15_direct_high_margin_at_nominal_DVDD_V": -0.028000000000000025,
+    "A15_direct_low_margin_at_nominal_DVDD_V": -0.01200000000000001,
+    "A16_IM73_to_AXC_ideal_high_margin_V": 0.08799999999999988,
+    "A16_IM73_to_AXC_ideal_low_margin_V": 0.08799999999999998,
+    "A16_AXC_to_CXD_high_margin_V": 0.18499999999999983,
+    "A16_AXC_to_CXD_low_margin_V": 0.3949999999999999,
+    "CXD_to_LVC_clock_high_margin_V": 0.2539999999999998,
+    "CXD_to_LVC_clock_low_margin_V": 0.416,
+    "LVC_to_IM73_clock_high_margin_V": 0.5159999999999998,
+    "LVC_to_IM73_clock_low_margin_V": 0.516
+  },
+  "inherited_timing_terms_ns": {
+    "IM73_tDV_max_ns_at_100pF_100kohm": 100,
+    "LVC_clock_tpd_max_ns_at_30pF_minus40_to85C": 9.1,
+    "AXC_data_tpd_max_ns_at_15pF": 7,
+    "CXD_setup_min_ns": 5
+  },
+  "inherited_half_cycle_budgets_ns": [
+    {
+      "shorter_half_cycle_fraction": 0.4,
+      "remaining_for_cable_RC_mux_thresholds_ns": 9.108333333333348
+    },
+    {
+      "shorter_half_cycle_fraction": 0.48,
+      "remaining_for_cable_RC_mux_thresholds_ns": 35.14999999999998
+    },
+    {
+      "shorter_half_cycle_fraction": 0.5,
+      "remaining_for_cable_RC_mux_thresholds_ns": 41.66041666666666
+    }
+  ],
+  "load_cases": {
+    "external_pull_min_allocated_ohm": 98000,
+    "AXC_rail_endpoint_input_current_max_A_to85C": 4e-06,
+    "mic_HIGH_external_plus_endpoint_current_A": 2.277551020408163e-05,
+    "RD0_max_allocated_ohm": 102,
+    "RD0_drop_endpoint_case_V": 0.0023231020408163265,
+    "constant_71k_sensitivity_current_A": 4.4691003161828116e-05,
+    "constant_71k_sensitivity_RD0_drop_V": 0.004558482322506468,
+    "constant_71k_parallel_external_ohm": 41520.46783625731,
+    "other_mic_high_Z_current": "not specified; not assumed zero for qualification",
+    "internal_pulldown_model": "dynamic per TI family FAQ; 71k is typical, not a fixed all-state bound",
+    "double_counting": "Do not sum the 71k scenario and the input-current specification as independent guaranteed currents."
+  },
+  "decisions": [
+    "Keep existing R21-R24 for this prototype; no additional PDM_RX resistors.",
+    "IM73 retained and MP34 comparison retained under the user-authorized waveform-validation prototype scope.",
+    "Do not certify IM73 100ns delay: its 100pF/100k test load differs from the complete shared-data net.",
+    "The 100uA VOH/VOL test condition belongs to AXC output, not IM73 output.",
+    "Before PDM power removal or audio DVDD disable, isolate U11; no valid capture is expected while rails ramp."
+  ],
+  "prototype_acceptance": [
+    "Measure actual IO and DVDD against the 1.65..1.95V budget envelope under recording load.",
+    "At all eight attached microphones, verify 3.072MHz clock, duty 48..52%, and rise/fall <=13ns for IM73.",
+    "At AXC inputs verify HIGH >=0.65*VCCA, LOW <=0.35*VCCA, and transition <=10ns/V over the datasheet-defined voltage interval.",
+    "At CXD verify HIGH >=0.7*DVDD, LOW <=0.3*DVDD, setup >=5ns and hold >=0ns at both DDR edges (Sony p.38).",
+    "Repeat with shortest and 20cm cables, both microphones sharing every DATA net, and intended supply/temperature corners.",
+    "Record probe loading and actual clock/data arrival times; do not pass on a typical mux propagation delay alone."
+  ],
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/sn74axc4t245.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74lvc2g125.pdf",
+    "https://www.ti.com/lit/ds/symlink/tmux1574.pdf",
+    "https://www.sony-semicon.com/files/62/pdf/p-28_CXD5247GF_technical_manual_rev1p3.pdf",
+    "../manufacturing/design-review-20260924/IM73D122-Rev1.00.pdf",
+    "https://e2e.ti.com/support/logic-group/logic/f/logic-forum/1101096/faq-why-is-there-a-voltage-offset-at-the-input-of-the-sn74axcxtxxx-device",
+    "https://e2e.ti.com/support/logic-group/logic/f/logic-forum/788628/faq-what-should-be-done-with-unused-i-o-pins-of-the-level-translator-devices"
+  ]
+}

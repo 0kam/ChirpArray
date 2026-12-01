@@ -1,0 +1,17 @@
+{
+  "revision": "A12-BLE-RTC-STUDY",
+  "placement_drc_violations": 0,
+  "schematic_parity_violations": 0,
+  "unconnected_items": 409,
+  "board_mm": [
+    90,
+    80
+  ],
+  "antenna_overhang_mm": 5.8,
+  "routed": false,
+  "manufacturing_ready": false,
+  "board_plus_ble_body_mm": [
+    90,
+    85.8
+  ]
+}

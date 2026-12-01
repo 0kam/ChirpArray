@@ -1,0 +1,10 @@
+(footprint "L_Murata_DFE201612E" (version 20241229) (generator "chirparray") (layer "F.Cu")
+(descr "DFE201612E body2.0x1.6; proposed land1.0x1.9 centres1.7; PCBA land acceptance pending") (attr smd)
+(property "Reference" "REF**" (at 0 -1.9000000000000001 0) (layer "F.SilkS") (effects (font (size 0.8 0.8)(thickness 0.12))))
+(property "Value" "L_Murata_DFE201612E" (at 0 1.9000000000000001 0) (layer "F.Fab") (effects (font (size 0.7 0.7)(thickness 0.1))))
+(fp_rect (start -1.0 -0.8)(end 1.0 0.8)(stroke (width 0.1)(type default))(fill none)(layer "F.Fab"))
+(fp_rect (start -1.6 -1.2)(end 1.6 1.2)(stroke (width 0.05)(type default))(fill none)(layer "F.CrtYd"))
+(pad "1" smd roundrect (at -0.85 0)(size 1 1.9)(layers "F.Cu" "F.Paste" "F.Mask")(roundrect_rratio 0.1))
+(pad "2" smd roundrect (at 0.85 0)(size 1 1.9)(layers "F.Cu" "F.Paste" "F.Mask")(roundrect_rratio 0.1))
+
+)

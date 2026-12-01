@@ -1,0 +1,143 @@
+{
+  "source": "/Users/okamoto/Music/ChirpArray48kHz/20250101_0800.wav",
+  "sha256": "77a904c6298413e8bcbcdf2c312965edcb3f9e7e5c6c1fa51ecd3b7725691441",
+  "bytes": 111415340,
+  "riff_size_matches_file": true,
+  "chunks": [
+    {
+      "id": "fmt ",
+      "offset": 20,
+      "bytes": 16
+    },
+    {
+      "id": "data",
+      "offset": 44,
+      "bytes": 111415296
+    }
+  ],
+  "sample_rate": 48000,
+  "channels": 4,
+  "bits": 16,
+  "frames": 13926912,
+  "duration_seconds": 290.144,
+  "channel_stats": [
+    {
+      "channel": 1,
+      "min": -86,
+      "max": 93,
+      "mean": -0.48117299800558805,
+      "rms_pcm_units": 16.466771111657533,
+      "rms_dbfs": -65.97682972231385,
+      "rail_samples": 0
+    },
+    {
+      "channel": 2,
+      "min": -94,
+      "max": 110,
+      "mean": -0.47844848879636775,
+      "rms_pcm_units": 17.408780810219866,
+      "rms_dbfs": -65.49363155477339,
+      "rail_samples": 0
+    },
+    {
+      "channel": 3,
+      "min": -101,
+      "max": 136,
+      "mean": -0.48129068382136686,
+      "rms_pcm_units": 18.662077645023896,
+      "rms_dbfs": -64.8897988589586,
+      "rail_samples": 0
+    },
+    {
+      "channel": 4,
+      "min": -77,
+      "max": 93,
+      "mean": -0.4820252328728723,
+      "rms_pcm_units": 14.427003103642553,
+      "rms_dbfs": -67.12547619475258,
+      "rail_samples": 0
+    }
+  ],
+  "all_zero_frames": 32,
+  "analysis": {
+    "one_second_spectral_windows": 290,
+    "spectral_unprocessed_tail_seconds": 0.14400000000000546,
+    "lag_windows": 1700,
+    "lag_unprocessed_tail_seconds": 0.010666666666666666,
+    "welch_segment_samples": 8192,
+    "welch_overlap_samples": 4096,
+    "lag_window_samples": 8192,
+    "lag_band_hz": [
+      500,
+      7000
+    ],
+    "lag_search_ms": 10
+  },
+  "lag_summary": [
+    {
+      "channel": 2,
+      "windows_abs_correlation_ge_0.5": 1666,
+      "lag_quantiles_samples_min_p10_p50_p90_max": [
+        -151.0,
+        -1.0,
+        0.0,
+        0.0,
+        8.0
+      ]
+    },
+    {
+      "channel": 3,
+      "windows_abs_correlation_ge_0.5": 294,
+      "lag_quantiles_samples_min_p10_p50_p90_max": [
+        -17.0,
+        4.0,
+        6.0,
+        7.0,
+        128.0
+      ]
+    },
+    {
+      "channel": 4,
+      "windows_abs_correlation_ge_0.5": 1029,
+      "lag_quantiles_samples_min_p10_p50_p90_max": [
+        -214.0,
+        5.0,
+        6.0,
+        7.0,
+        420.0
+      ]
+    }
+  ],
+  "global_median_magnitude_squared_coherence": {
+    "100-400_Hz": [
+      0.8211354508384301,
+      0.7951784088501245,
+      0.7651781047304638
+    ],
+    "500-1000_Hz": [
+      0.6735436052878933,
+      0.37364868940723195,
+      0.49890366170807177
+    ],
+    "1000-2000_Hz": [
+      0.4120743949767021,
+      0.16345344203444373,
+      0.2349931785129351
+    ],
+    "2000-4000_Hz": [
+      0.05370738692949731,
+      0.026130958393392717,
+      0.016775128036885675
+    ],
+    "4000-7000_Hz": [
+      0.009394938888285166,
+      0.009455491122470622,
+      0.007669779461268667
+    ]
+  },
+  "median_one_second_coherence_2000_7000_Hz": [
+    0.09229108456173382,
+    0.09134673407972732,
+    0.08761910298071621
+  ]
+}
