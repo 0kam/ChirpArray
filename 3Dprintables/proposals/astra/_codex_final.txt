@@ -1,0 +1,20 @@
+[設計書 DESIGN.md](/Users/okamoto/orca/workspaces/ChirpArray/starfish/3Dprintables/proposals/astra/DESIGN.md) に、解析用のマイク座標、部品表、組立・交換手順をまとめました。両案とも蓋の加工は中央の1穴で、8個のマイクカセットを個別に交換できます。成果物は `3Dprintables/proposals/astra/` 内の14ファイルです。コミットはしていません。
+
+| 案 | マイク配置 | 最大開口 | 全28ペアの空間エイリアシング上限 | 印刷部品 |
+|---|---|---:|---:|---:|
+| [A・平面型](/Users/okamoto/orca/workspaces/ChirpArray/starfish/3Dprintables/proposals/astra/A-assembly.png) | 半径46 mmの円に45°間隔。方位推定用 | 92.00 mm | 1.864 kHz | 4種類・11点 |
+| [B・立体型](/Users/okamoto/orca/workspaces/ChirpArray/starfish/3Dprintables/proposals/astra/B-assembly.png) | 半径42 mmの正方形を上下に59.4 mm離し、上段を45°回転。方位・仰角推定用 | 97.73 mm | 1.755 kHz | 5種類・13点 |
+
+**作成ファイル**
+
+| 種別 | ファイル名 |
+|---|---|
+| 設計書・モデル | `DESIGN.md`、`tower.scad` |
+| 印刷用STL | `foot.stl`、`crown8.stl`、`crown4.stl`、`spacer.stl`、`cap.stl`、`cassette.stl` |
+| Aの組立・分解・断面図 | `A-assembly.png`、`A-exploded.png`、`A-section.png` |
+| Bの組立・分解・断面図 | `B-assembly.png`、`B-exploded.png`、`B-section.png` |
+
+6種類のSTLはCGALで警告なく出力し、閉じた単一メッシュであることを確認しました。0.20 mm積層・サポートなしで全品をスライスし、断面検査で空中から始まる島は0個でした。PNGは直接出力時に描画コンテキストを取得できなかったため、OpenSCADで評価した形状をCPUで描画し、全6枚を目視確認しました。
+
+**実機で残る確認**は、印刷後の嵌合、蓋裏グランドと基板配線の干渉、散水・結露後の浸水、濡れた防風材を含む振幅・位相応答、8ch PDMの同期です。指定箱の公称仕様はABS製・IP65で、加工後の防水性能は未検証です。[タカチ製品仕様](https://www.takachi-enclosure.com/products/BCAP)
+
